@@ -98,10 +98,11 @@ const firebase = {
     trailingSlash: false,
     ignore: ['firebase.json', '**/.*'],
     redirects: legacyRedirects().map(([source, destination]) => ({ source, destination, type: 301 })),
+    // Later matching rules override earlier ones: pages revalidate, hashed assets cache for a year.
     headers: [
+      { source: '**', headers: [{ key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' }] },
       { source: '/assets/**', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
       { source: '/brand/**', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
-      { source: '**/*.html', headers: [{ key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' }] },
       { source: '**', headers: [
         { key: 'X-Content-Type-Options', value: 'nosniff' },
         { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
