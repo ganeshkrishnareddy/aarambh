@@ -6,13 +6,29 @@ import { PHOTO_SPECS, type PhotoSpec } from '../data/guides/cutoffs';
 /** Encodes the canvas as JPEG, lowering quality until it fits the size limit (in-browser, nothing uploaded). */
 async function fit(canvas: HTMLCanvasElement, spec: PhotoSpec): Promise<Blob> {
   const at = (q: number) => new Promise<Blob>((res) => canvas.toBlob((b) => res(b!), 'image/jpeg', q));
-  let lo = 0.3, hi = 0.95, best = await at(lo);
+  let lo = 0.3, hi = 1, best = await at(lo);
   for (let i = 0; i < 7; i++) {
     const q = (lo + hi) / 2;
     const b = await at(q);
     if (b.size / 1024 <= spec.maxKB) { best = b; lo = q; } else hi = q;
   }
-  return best;
+  return best.size / 1024 < spec.minKB ? padTo(best, spec.minKB + 1) : best;
+}
+
+/**
+ * Small, clean images (signatures) can compress below a portal's minimum KB. A JPEG comment
+ * (COM) segment right after the start marker adds bytes without changing a single pixel.
+ */
+async function padTo(jpeg: Blob, targetKB: number): Promise<Blob> {
+  const bytes = new Uint8Array(await jpeg.arrayBuffer());
+  const need = Math.min(65533, Math.ceil(targetKB * 1024 - bytes.length));
+  if (need <= 4) return jpeg;
+  const seg = new Uint8Array(need);
+  seg[0] = 0xff; seg[1] = 0xfe; // COM marker
+  const len = need - 2;
+  seg[2] = len >> 8; seg[3] = len & 0xff;
+  seg.fill(0x20, 4); // spaces
+  return new Blob([bytes.subarray(0, 2), seg, bytes.subarray(2)], { type: 'image/jpeg' });
 }
 
 export default function PhotoResizer() {

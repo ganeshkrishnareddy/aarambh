@@ -60,7 +60,7 @@ export default function Scholarships() {
               {s.eligibility.states?.length ? <div><dt className="inline text-muted">State </dt><dd className="inline font-semibold">{s.eligibility.states.join(', ')}</dd></div> : null}
             </dl>
             <details className="mt-3">
-              <summary className="cursor-pointer text-sm font-bold text-ink-2">How to apply and rules</summary>
+              <summary className="flex min-h-11 cursor-pointer items-center text-sm font-bold text-ink-2">How to apply and rules</summary>
               <div className="mt-3 space-y-3">
                 <Steps items={s.how_to_apply} />
                 {s.restrictions.length > 0 && <ul className="list-disc space-y-1 pl-5 text-sm">{s.restrictions.map((r) => <li key={r}>{r}</li>)}</ul>}

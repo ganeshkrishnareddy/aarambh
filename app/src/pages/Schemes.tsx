@@ -29,13 +29,13 @@ export default function Schemes() {
       <div className="mt-6 grid gap-3 md:grid-cols-[1fr_220px_220px]">
         <input
           value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search in any language: kisan, पेंशन, పింఛన్…"
-          aria-label="Search schemes" className="rounded-full border-[1.5px] border-line bg-white px-5 py-3 outline-none focus:border-ink"
+          aria-label="Search schemes" className="w-full min-w-0 rounded-full border-[1.5px] border-line bg-white px-5 py-3 outline-none focus:border-ink"
         />
-        <select value={state} onChange={(e) => setState(e.target.value)} aria-label="State" className="rounded-full border-[1.5px] border-line bg-white px-4 py-3">
+        <select value={state} onChange={(e) => setState(e.target.value)} aria-label="State" className="w-full min-w-0 rounded-full border-[1.5px] border-line bg-white px-4 py-3">
           <option value="">All states</option>
           {states.map((s) => <option key={s}>{s}</option>)}
         </select>
-        <select value={bucket} onChange={(e) => setBucket(e.target.value as Bucket | '')} aria-label="Benefit type" className="rounded-full border-[1.5px] border-line bg-white px-4 py-3">
+        <select value={bucket} onChange={(e) => setBucket(e.target.value as Bucket | '')} aria-label="Benefit type" className="w-full min-w-0 rounded-full border-[1.5px] border-line bg-white px-4 py-3">
           <option value="">All benefit types</option>
           {(Object.keys(BUCKET_LABEL) as Bucket[]).map((b) => <option key={b} value={b}>{BUCKET_LABEL[b].title}</option>)}
         </select>

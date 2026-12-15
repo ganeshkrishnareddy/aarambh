@@ -36,7 +36,7 @@ export function DocumentDetail() {
   const unlocked = d.schemes_unlocked.map((sid) => SCHEMES.find((s) => s.id === sid)).filter((s): s is NonNullable<typeof s> => !!s);
   return (
     <article className="mx-auto max-w-3xl px-4 pt-6">
-      <Link to="/documents" className="text-sm font-semibold text-muted hover:text-ink">← All documents</Link>
+      <Link to="/documents" className="-ml-1 inline-flex min-h-11 items-center px-1 text-sm font-semibold text-muted hover:text-ink">← All documents</Link>
       <p className="mt-4 text-sm font-semibold text-muted">{d.category}</p>
       <h1 className="mt-1 text-3xl font-extrabold leading-tight sm:text-4xl">{d.name.en}</h1>
       {(d.name.hi || d.name.te) && <p className="mt-1 text-muted">{[d.name.hi, d.name.te].filter(Boolean).join(' · ')}</p>}

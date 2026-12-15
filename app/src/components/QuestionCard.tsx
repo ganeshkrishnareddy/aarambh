@@ -25,7 +25,7 @@ export function QuestionCard({
           </span>
         )}
       </div>
-      <h2 className="mt-4 text-2xl font-bold leading-tight sm:text-[1.7rem]">{q.text}</h2>
+      <h1 className="mt-4 text-2xl font-bold leading-tight sm:text-[1.7rem]">{q.text}</h1>
       {q.help && <p className="mt-1 text-sm text-muted">{q.help}</p>}
       <div className="mt-5">
         {q.kind === 'state' && <StatePicker onPick={onAnswer} />}

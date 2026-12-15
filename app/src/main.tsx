@@ -29,6 +29,7 @@ const router = createBrowserRouter([
       { path: '/exams/:id', lazy: () => import('./pages/Exams').then((m) => ({ Component: m.ExamDetail })) },
       { path: '/tools/photo-resizer', lazy: () => import('./pages/PhotoResizer').then((m) => ({ Component: m.default })) },
       { path: '/how-we-verify', lazy: () => import('./pages/HowWeVerify').then((m) => ({ Component: m.default })) },
+      { path: '/passport', lazy: () => import('./pages/Passport').then((m) => ({ Component: m.default })) },
       { path: '/about', lazy: () => import('./pages/About').then((m) => ({ Component: m.default })) },
       // Old URLs from the first Aarambh (also 301-redirected by Firebase Hosting).
       { path: '/legal/*', element: to('/about#privacy') },

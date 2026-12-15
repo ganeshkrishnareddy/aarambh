@@ -219,7 +219,7 @@
         "type": 301
       },
       {
-        "source": "/legal/:rest*",
+        "source": "/legal/**",
         "destination": "/about",
         "type": 301
       }

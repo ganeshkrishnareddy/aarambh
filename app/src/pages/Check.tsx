@@ -55,7 +55,7 @@ export default function Check() {
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
                 {skipped.length > 0 && <button className="btn btn-primary" onClick={() => setSkipped([])}>Answer skipped questions</button>}
-                <button className="btn btn-ghost" onClick={() => window.print()}>Print my list</button>
+                <Link to="/passport" className="btn btn-sun">Get my Benefit Passport</Link>
                 <button className="btn btn-ghost" onClick={startOver}>Start over</button>
               </div>
             </div>
@@ -124,7 +124,7 @@ function Answers({ profile, onEdit }: { profile: Profile; onEdit: (f: Fact) => v
   };
   return (
     <details className="mt-4 rounded-2xl border border-line bg-white/60 px-5 py-3">
-      <summary className="cursor-pointer text-sm font-semibold">Your answers ({entries.length}), tap to change</summary>
+      <summary className="flex min-h-11 cursor-pointer items-center text-sm font-semibold">Your answers ({entries.length}), tap to change</summary>
       <ul className="mt-3 divide-y divide-line text-sm">
         {entries.map(([f, v]) => (
           <li key={f} className="flex items-center justify-between gap-3 py-2">

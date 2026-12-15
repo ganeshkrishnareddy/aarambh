@@ -143,7 +143,7 @@ export function ExamDetail() {
   const specs = (PHOTO_FOR[e.id] ?? []).map((pid) => PHOTO_SPECS.find((p) => p.id === pid)!);
   return (
     <article className="mx-auto max-w-4xl px-4 pt-6">
-      <Link to="/exams" className="text-sm font-semibold text-muted hover:text-ink">← All exams</Link>
+      <Link to="/exams" className="-ml-1 inline-flex min-h-11 items-center px-1 text-sm font-semibold text-muted hover:text-ink">← All exams</Link>
       <p className="mt-4 text-sm font-semibold text-muted">{e.category} · {e.conducting_body}</p>
       <h1 className="mt-1 text-3xl font-extrabold leading-tight sm:text-4xl">{e.name}</h1>
 

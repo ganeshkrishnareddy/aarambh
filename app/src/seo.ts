@@ -113,6 +113,11 @@ export function metaFor(path: string): Meta {
     title: `How we verify every scheme | ${BRAND}`,
     description: 'Every amount is checked against an official or well-sourced public page, with the date we checked it. Where sources disagree, we show the lower amount.',
   };
+  if (p === '/passport') return {
+    title: `Benefit Passport | ${BRAND}`,
+    description: 'A one-page summary of the schemes a family can claim, the papers to carry and where to apply, with QR codes. Print it or show it at the CSC.',
+    noindex: true, // personal page
+  };
   if (p === '/about') return {
     title: `About Aarambh, privacy and disclaimer`,
     description: 'Aarambh is an independent, free citizen help tool by ProgVision. Not a government website. Your answers stay on your device.',
@@ -138,7 +143,7 @@ export function legacyRedirects(): [string, string][] {
   for (const [from, toSlug] of Object.entries(SLUG_REDIRECTS)) out.push([`/schemes/${from}`, `/schemes/${toSlug}`]);
   out.push(['/schemes/lakshmir-bhandar', '/schemes/annapurna-yojana-west-bengal']);
   for (const p of ['/jobs', '/tracker', '/community']) out.push([p, '/']);
-  out.push(['/my-data', '/about'], ['/help', '/about'], ['/feedback', '/about'], ['/legal/:rest*', '/about']);
+  out.push(['/my-data', '/about'], ['/help', '/about'], ['/feedback', '/about'], ['/legal/**', '/about']);
   // Dedupe by source.
   return [...new Map(out).entries()];
 }

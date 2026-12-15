@@ -166,11 +166,11 @@ export default function Sahayak() {
       {!open && (
         <button
           onClick={() => setOpen(true)}
-          className={`fixed right-4 z-40 flex items-center gap-2 rounded-full bg-ink py-2 pl-2 pr-4 font-bold text-white shadow-lg shadow-ink/30 ring-4 ring-white transition hover:-translate-y-0.5 bottom-20 md:bottom-6`}
+          className="fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] right-3 z-40 flex items-center gap-2 rounded-full bg-ink p-1.5 font-bold text-white shadow-lg shadow-ink/30 ring-4 ring-white/90 transition hover:-translate-y-0.5 md:bottom-6 md:right-4 md:py-2 md:pl-2 md:pr-4"
           aria-label="Ask Sahayak, the scheme helper"
         >
-          <img src="/brand/sahayak.svg" alt="" className="h-9 w-9" />
-          <span>Ask Sahayak</span>
+          <img src="/brand/sahayak.svg" alt="" className="h-11 w-11 md:h-9 md:w-9" />
+          <span className="hidden md:inline">Ask Sahayak</span>
         </button>
       )}
 

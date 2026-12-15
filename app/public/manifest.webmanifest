@@ -1,0 +1,14 @@
+{
+  "name": "Aarambh: government schemes your family can claim",
+  "short_name": "Aarambh",
+  "description": "Free, honest check of central and state government schemes for Indian families.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FBF7EE",
+  "theme_color": "#1F1C5C",
+  "lang": "en-IN",
+  "icons": [
+    { "src": "/brand/aarambh-mark.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }
+  ]
+}

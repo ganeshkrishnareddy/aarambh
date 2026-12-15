@@ -21,7 +21,7 @@ const nav = [
 export function Header() {
   const location = useLocation();
   return (
-    <header className="sticky top-0 z-30 border-b border-line/70 bg-paper/90 backdrop-blur">
+    <header data-noprint className="sticky top-0 z-30 border-b border-line/70 bg-paper/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2.5">
         <Link to="/" aria-label="Aarambh by ProgVision, home" className="shrink-0">
           <img src="/brand/aarambh-logo.png" alt="Aarambh by ProgVision" className="h-10 w-auto sm:h-11" width={132} height={44} />
@@ -39,7 +39,7 @@ export function Header() {
             </NavLink>
           ))}
         </nav>
-        <Link to="/check" className="btn btn-sun px-4 py-2 text-sm md:hidden">Check now</Link>
+        <Link to="/check" className="btn btn-sun min-h-11 px-4 py-2 text-sm md:hidden">Check now</Link>
       </div>
     </header>
   );
@@ -60,7 +60,7 @@ export function MobileNav() {
 
 export function Footer() {
   return (
-    <footer className="mt-20 bg-ink pb-24 text-white/80 md:pb-0">
+    <footer data-noprint className="mt-20 bg-ink pb-24 text-white/80 md:pb-0">
       <Ribbon className="-mt-px h-4 w-full" />
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3">
         <div>

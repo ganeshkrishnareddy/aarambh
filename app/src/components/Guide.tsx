@@ -17,7 +17,7 @@ export function GuideHead({ kicker, title, intro, children }: { kicker: string; 
         {TABS.map((t) => (
           <NavLink
             key={t.to} to={t.to}
-            className={({ isActive }) => `shrink-0 rounded-full border px-3.5 py-1.5 text-sm font-semibold ${isActive ? 'border-ink bg-ink text-white' : 'border-line bg-white text-ink hover:border-ink-2'}`}
+            className={({ isActive }) => `shrink-0 rounded-full border px-4 py-2.5 text-sm font-semibold ${isActive ? 'border-ink bg-ink text-white' : 'border-line bg-white text-ink hover:border-ink-2'}`}
           >
             {t.label}
           </NavLink>

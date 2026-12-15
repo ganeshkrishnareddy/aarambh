@@ -37,6 +37,11 @@ for (const r of routes) {
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, page(r, metaFor(r)));
 }
+// Pages that must exist as files but stay out of the sitemap (personal / no-index).
+for (const r of ['/passport']) {
+  mkdirSync(join(DIST, r.slice(1)), { recursive: true });
+  writeFileSync(join(DIST, r.slice(1), 'index.html'), page(r, metaFor(r)));
+}
 writeFileSync(join(DIST, '404.html'), page('/404', metaFor('/__missing__')));
 
 const today = new Date().toISOString().slice(0, 10);

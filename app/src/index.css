@@ -83,3 +83,13 @@
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .rise { animation: rise .35s ease both; }
 @media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
+
+/* Print: only the page content (Benefit Passport prints on one or two A4 sheets). */
+@media print {
+  @page { size: A4; margin: 12mm; }
+  html, body { background: #fff !important; }
+  [data-noprint], body > #root > header, body > #root footer, nav[aria-label="Quick"], [aria-label^="Ask Sahayak"], a[href="#main"] { display: none !important; }
+  .card { box-shadow: none !important; }
+  .passport-row, section { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

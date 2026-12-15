@@ -47,7 +47,7 @@ export function MatchCard({ m }: { m: Match }) {
         {m.checks.length === 0 && <li className="text-muted">Open to any adult with a bank account.</li>}
       </ul>
       <div className="mt-auto flex flex-wrap gap-2 pt-1">
-        <Link to={`/schemes/${s.slug}`} className="btn btn-ghost px-4 py-2 text-sm">How to apply</Link>
+        <Link to={`/schemes/${s.slug}`} className="btn btn-ghost min-h-11 px-4 py-2 text-sm">How to apply</Link>
         <a href={s.officialUrl} target="_blank" rel="noopener noreferrer" className="btn px-4 py-2 text-sm text-ink-2 hover:underline">
           Official portal ↗
         </a>

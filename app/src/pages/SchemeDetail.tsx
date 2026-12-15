@@ -5,16 +5,8 @@ import { describeRule } from '../engine/describe';
 import { evaluateScheme, inScope } from '../engine/eligibility';
 import { useProfile } from '../state/profile';
 import NotFound from './NotFound';
+import { DOC_LABEL } from '../data/docLabels';
 
-const DOC_LABEL: Record<string, string> = {
-  aadhaar: 'Aadhaar card', land_records: 'Land records (pattadar passbook / RoR)', bank_account: 'Bank account linked to Aadhaar',
-  ration_card: 'Ration card', caste_certificate: 'Caste certificate', income_certificate: 'Income certificate',
-  voter_id: 'Voter ID', birth_certificate: 'Birth certificate', disability_certificate: 'Disability certificate / UDID',
-  pan_card: 'PAN card', ayushman_card: 'Ayushman card', mother_child_card: 'Mother & child protection card',
-  electricity_bill: 'Electricity bill', marksheet: 'Marksheet', bonafide_certificate: 'Study certificate from school / college',
-  vending_certificate: 'Vending certificate / letter from the municipality', swasthya_sathi: 'Swasthya Sathi card',
-  death_certificate: "Husband's death certificate",
-};
 
 export default function SchemeDetail() {
   const { slug } = useParams();
@@ -27,7 +19,7 @@ export default function SchemeDetail() {
 
   return (
     <article className="mx-auto max-w-4xl px-4 pt-8">
-      <Link to="/schemes" className="text-sm font-semibold text-muted hover:text-ink">← All schemes</Link>
+      <Link to="/schemes" className="-ml-1 inline-flex min-h-11 items-center px-1 text-sm font-semibold text-muted hover:text-ink">← All schemes</Link>
       <div className="mt-4 flex flex-wrap gap-2">
         <span className="chip bg-ink-soft text-ink">{s.level === 'central' ? 'Central government' : `${s.state} government`}</span>
         <span className="chip border border-line text-muted">{s.category}</span>
@@ -50,7 +42,7 @@ export default function SchemeDetail() {
               {m.status === 'eligible' ? 'You qualify' : m.status === 'no' ? 'Not for you' : 'Likely, check these'}
             </p>
             <Rules m={m} />
-            <Link to="/check" className="mt-4 inline-block text-sm font-semibold text-ink-2 underline">Update my answers</Link>
+            <Link to="/check" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-ink-2 underline">Update my answers</Link>
           </div>
         ) : (
           <div className="card p-6">
