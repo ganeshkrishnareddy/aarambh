@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "nsp-central-sector",
+    "slug": "central-sector-scheme-scholarship-college-university",
+    "name": {
+      "en": "Central Sector Scheme of Scholarships for College and University Students",
+      "te": "సెంట్రల్ సెక్టార్ కాలేజీ & యూనివర్సిటీ స్కాలర్‌షిప్ (కేంద్ర ప్రభుత్వం)",
+      "hi": "कॉलेज और विश्वविद्यालय के छात्रों के लिए केंद्रीय क्षेत्र छात्रवृत्ति योजना"
+    },
+    "provider": "central",
+    "provider_name": "Department of Higher Education, Ministry of Education, Govt of India",
+    "levels": [
+      "UG",
+      "PG"
+    ],
+    "courses_fields": [
+      "Engineering",
+      "Medicine",
+      "Commerce",
+      "Science",
+      "Arts",
+      "All Regular"
+    ],
+    "amount_label": "₹12,000 / year (UG) & ₹20,000 / year (PG)",
+    "amount_value": 20000,
+    "number_of_awards": "82,000 fresh scholarships every year (50% reserved for girls)",
+    "eligibility": {
+      "min_marks_percent": 80,
+      "annual_income_cap": 450000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Must be enrolled in a regular (non-correspondence/distance) degree course in a recognized university or college.",
+      "Cannot hold any other central government scholarship or state fee reimbursement simultaneously."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "income_certificate",
+      "bank_account",
+      "12th_marksheet",
+      "bonafide_certificate"
+    ],
+    "how_to_apply": [
+      "Register for One-Time Registration (OTR) on scholarships.gov.in using Aadhaar face auth or biometric.",
+      "Log in with OTR ID, select \"Department of Higher Education\" -> \"Central Sector Scheme\".",
+      "Upload 12th Board marksheet and income certificate (< ₹4.5L).",
+      "Institute Nodal Officer (INO) and State Nodal Officer (SNO) verify application online."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Renewable every year up to post-graduation provided student secures 50%+ marks and 75%+ attendance.",
+    "official_portal_name": "National Scholarship Portal (NSP)",
+    "official_url": "https://scholarships.gov.in",
+    "source_url": "https://www.education.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "post-matric-sc",
+    "slug": "post-matric-scholarship-for-sc-students",
+    "name": {
+      "en": "Post-Matric Scholarship for SC Students (Centrally Sponsored)",
+      "te": "ఎస్సీ విద్యార్థులకు పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ & ఫీజు రీయింబర్స్‌మెంట్",
+      "hi": "अनुसूचित जाति (एससी) छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति"
+    },
+    "provider": "central",
+    "provider_name": "Ministry of Social Justice and Empowerment, Govt of India",
+    "levels": [
+      "UG",
+      "PG",
+      "diploma",
+      "ITI",
+      "PhD"
+    ],
+    "courses_fields": [
+      "All Professional & Non-Professional Courses"
+    ],
+    "amount_label": "100% compulsory tuition fee + up to ₹13,500/year allowance",
+    "amount_value": 13500,
+    "number_of_awards": "Universal coverage for all eligible SC applicants",
+    "eligibility": {
+      "annual_income_cap": 250000,
+      "categories": [
+        "SC"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Applicable only for post-matriculation or post-secondary stage courses.",
+      "Only two boys of the same parents can claim benefit (rule relaxed for girls)."
+    ],
+    "documents_required": [
+      "caste_certificate",
+      "income_certificate",
+      "aadhaar",
+      "bank_account",
+      "admission_fee_receipt"
+    ],
+    "how_to_apply": [
+      "Apply on National Scholarship Portal or respective state scholarship portal (e.g. ePass in AP/Telangana).",
+      "Submit digital Caste and Income certificates verified by Tahsildar.",
+      "Host institution verifies course, fee structure, and biometric attendance."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Annual renewal upon successful promotion to next academic year.",
+    "official_portal_name": "National / State Scholarship Portal",
+    "official_url": "https://scholarships.gov.in",
+    "source_url": "https://socialjustice.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "post-matric-st",
+    "slug": "post-matric-scholarship-for-st-students",
+    "name": {
+      "en": "Post-Matric Scholarship for ST Students",
+      "te": "ఎస్టీ విద్యార్థులకు పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్",
+      "hi": "अनुसूचित जनजाति (एसटी) छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति"
+    },
+    "provider": "central",
+    "provider_name": "Ministry of Tribal Affairs, Govt of India",
+    "levels": [
+      "UG",
+      "PG",
+      "diploma",
+      "ITI",
+      "PhD"
+    ],
+    "courses_fields": [
+      "Engineering",
+      "Medicine",
+      "General Degree",
+      "Vocational"
+    ],
+    "amount_label": "Full Tuition Fee Reimbursement + up to ₹12,000/year maintenance allowance",
+    "amount_value": 12000,
+    "number_of_awards": "Universal coverage for all eligible ST students",
+    "eligibility": {
+      "annual_income_cap": 250000,
+      "categories": [
+        "ST"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Must belong to Scheduled Tribe community recognized by the President under Article 342.",
+      "Cannot combine with another simultaneous central scholarship."
+    ],
+    "documents_required": [
+      "tribal_caste_certificate",
+      "income_certificate",
+      "aadhaar",
+      "admission_letter",
+      "bank_account"
+    ],
+    "how_to_apply": [
+      "Apply online on scholarships.gov.in under Ministry of Tribal Affairs.",
+      "Upload digital Tribe Certificate from authorized Sub-Collector/Tahsildar.",
+      "State Tribal Welfare Department disburses direct DBT to Aadhaar-seeded bank account."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Renewable every academic year until course completion upon promotion.",
+    "official_portal_name": "National Scholarship Portal (NSP)",
+    "official_url": "https://scholarships.gov.in",
+    "source_url": "https://tribal.nic.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "pm-yasasvi-obc-ebc",
+    "slug": "pm-yasasvi-post-matric-scholarship-obc-ebc-dnt",
+    "name": {
+      "en": "PM-YASASVI Post-Matric Scholarship for OBC, EBC & DNT Students",
+      "te": "పీఎం యశస్వి పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (ఓబీసీ, ఈబీసీ & డీఎన్‌టీ)",
+      "hi": "पीएम यशस्वी पोस्ट-मैट्रिक छात्रवृत्ति योजना (ओबीसी, ईबीसी एवं डीएनटी)"
+    },
+    "provider": "central",
+    "provider_name": "Ministry of Social Justice and Empowerment, Govt of India",
+    "levels": [
+      "UG",
+      "PG",
+      "diploma",
+      "ITI"
+    ],
+    "courses_fields": [
+      "All Approved Post-Matric & Higher Education Courses"
+    ],
+    "amount_label": "Up to ₹20,000/year maintenance allowance + non-refundable course fees",
+    "amount_value": 20000,
+    "number_of_awards": "Over 2.5 Lakh students funded annually across India",
+    "eligibility": {
+      "annual_income_cap": 250000,
+      "categories": [
+        "OBC",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Student must belong to Other Backward Classes (OBC), Economically Backward Classes (EBC), or De-Notified Tribes (DNT).",
+      "Cannot receive double benefit with other central/state post-matric schemes."
+    ],
+    "documents_required": [
+      "caste_certificate",
+      "income_certificate",
+      "aadhaar",
+      "bonafide_certificate",
+      "bank_passbook"
+    ],
+    "how_to_apply": [
+      "Register on scholarships.gov.in with valid OTR ID.",
+      "Select PM-YASASVI under Ministry of Social Justice.",
+      "State Welfare Department verifies income and caste credentials."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Annual renewal on NSP based on semester grade progression.",
+    "official_portal_name": "National Scholarship Portal (NSP)",
+    "official_url": "https://scholarships.gov.in",
+    "source_url": "https://socialjustice.gov.in/schemes/pm-yasasvi",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "aicte-pragati-scholarship",
+    "slug": "aicte-pragati-scholarship-for-girl-students",
+    "name": {
+      "en": "AICTE Pragati Scholarship Scheme for Girl Students (Technical Degree/Diploma)",
+      "te": "ఏఐసీటీఈ ప్రగతి స్కాలర్‌షిప్ (టెక్నికల్ డిగ్రీ & డిప్లొమా అమ్మాయిలకు)",
+      "hi": "छात्राओं के लिए एआईसीटीई प्रगति छात्रवृत्ति (तकनीकी शिक्षा)"
+    },
+    "provider": "central",
+    "provider_name": "All India Council for Technical Education (AICTE), Ministry of Education",
+    "levels": [
+      "UG",
+      "diploma"
+    ],
+    "courses_fields": [
+      "Engineering",
+      "Technology",
+      "Architecture",
+      "Pharmacy"
+    ],
+    "amount_label": "₹50,000 / year for every year of study",
+    "amount_value": 50000,
+    "number_of_awards": "10,000 scholarships annually across India",
+    "eligibility": {
+      "annual_income_cap": 800000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "female"
+      ]
+    },
+    "restrictions": [
+      "Admitted to 1st year of Degree/Diploma or 2nd year through lateral entry in an AICTE approved college.",
+      "Maximum two girl children per family."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "income_certificate",
+      "10th_12th_marksheet",
+      "aicte_admission_proof",
+      "bank_account"
+    ],
+    "how_to_apply": [
+      "Register on scholarships.gov.in under AICTE scheme section.",
+      "Enter AICTE institute permanent ID and course allotment letter.",
+      "Institute head endorses student admission and fee verification."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Passing all subjects and good conduct certificate from Principal annually.",
+    "official_portal_name": "AICTE / NSP Portal",
+    "official_url": "https://aicte-india.org",
+    "source_url": "https://scholarships.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "aicte-saksham-scholarship",
+    "slug": "aicte-saksham-scholarship-specially-abled",
+    "name": {
+      "en": "AICTE Saksham Scholarship Scheme for Specially-Abled (Divyang) Students",
+      "te": "ఏఐసీటీఈ సక్షమ్ స్కాలర్‌షిప్ (దివ్యాంగ విద్యార్థులకు)",
+      "hi": "दिव्यांग छात्रों के लिए एआईसीटीई सक्षम छात्रवृत्ति योजना"
+    },
+    "provider": "central",
+    "provider_name": "AICTE, Ministry of Education, Govt of India",
+    "levels": [
+      "UG",
+      "diploma"
+    ],
+    "courses_fields": [
+      "Engineering",
+      "Pharmacy",
+      "Architecture",
+      "Applied Arts"
+    ],
+    "amount_label": "₹50,000 / year for every year of study",
+    "amount_value": 50000,
+    "number_of_awards": "All eligible specially-abled students admitted to AICTE approved institutes",
+    "eligibility": {
+      "annual_income_cap": 800000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ],
+      "disability_specific": true
+    },
+    "restrictions": [
+      "Must have disability of not less than 40% certified by competent medical authority / UDID card.",
+      "Must be admitted to 1st year of degree/diploma or lateral entry 2nd year in AICTE institution."
+    ],
+    "documents_required": [
+      "disability_certificate_udid",
+      "income_certificate",
+      "admission_proof",
+      "aadhaar",
+      "bank_account"
+    ],
+    "how_to_apply": [
+      "Register on National Scholarship Portal (scholarships.gov.in) under AICTE Schemes.",
+      "Provide UDID disability certificate number and upload medical certificate.",
+      "College Principal verifies physical verification and course registration."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Annual renewal upon clearing academic examinations.",
+    "official_portal_name": "National Scholarship Portal (NSP)",
+    "official_url": "https://scholarships.gov.in",
+    "source_url": "https://aicte-india.org/schemes/students-development-schemes/Saksham",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "nmmss-class-8-merit",
+    "slug": "national-means-cum-merit-scholarship-nmmss",
+    "name": {
+      "en": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+      "te": "నేషనల్ మీన్స్-కమ్-మెరిట్ స్కాలర్‌షిప్ (8వ తరగతి నుంచి 12వ తరగతి వరకు)",
+      "hi": "राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति योजना (एनएमएमएसएस)"
+    },
+    "provider": "central",
+    "provider_name": "Department of School Education & Literacy, Ministry of Education",
+    "levels": [
+      "school"
+    ],
+    "courses_fields": [
+      "Secondary School (Classes 9, 10, 11, and 12)"
+    ],
+    "amount_label": "₹12,000 / year (₹1,000 per month) for 4 years (Class 9 to 12)",
+    "amount_value": 12000,
+    "number_of_awards": "1,00,000 fresh scholarships awarded every year",
+    "eligibility": {
+      "min_marks_percent": 55,
+      "annual_income_cap": 350000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Student must study in Government, Local Body, or Government-aided school.",
+      "Students of Navodaya Vidyalaya, Kendriya Vidyalaya, and Sainik Schools are not eligible.",
+      "Must qualify the State-level NMMSS examination conducted in Class 8."
+    ],
+    "documents_required": [
+      "class_7_8_marksheet",
+      "nmmss_selection_certificate",
+      "income_certificate",
+      "aadhaar",
+      "student_bank_account"
+    ],
+    "how_to_apply": [
+      "Appear for the State NMMSS selection exam in Class 8.",
+      "Qualified candidates register on scholarships.gov.in under School Education.",
+      "Monthly scholarship credited via DBT directly to student Aadhaar-linked account."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Minimum 55% marks in Class 9 & 11, and 60% in Class 10 board exams for renewal.",
+    "official_portal_name": "National Scholarship Portal (NSP)",
+    "official_url": "https://scholarships.gov.in",
+    "source_url": "https://dsel.education.gov.in/nmmss",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "begum-hazrat-mahal",
+    "slug": "begum-hazrat-mahal-national-scholarship-minority-girls",
+    "name": {
+      "en": "Begum Hazrat Mahal National Scholarship for Meritorious Minority Girls",
+      "te": "బేగం హజ్రత్ మహల్ నేషనల్ స్కాలర్‌షిప్ (మైనారిటీ అమ్మాయిలకు)",
+      "hi": "बेगम हज़रत महल राष्ट्रीय छात्रवृत्ति (अल्पसंख्यक मेधावी छात्राएं)"
+    },
+    "provider": "central",
+    "provider_name": "Maulana Azad Education Foundation, Ministry of Minority Affairs",
+    "levels": [
+      "school"
+    ],
+    "courses_fields": [
+      "Classes 9, 10, 11, and 12"
+    ],
+    "amount_label": "₹5,000 / year (Class 9-10) & ₹6,000 / year (Class 11-12)",
+    "amount_value": 6000,
+    "number_of_awards": "Over 1,50,000 minority girl students annually",
+    "eligibility": {
+      "min_marks_percent": 50,
+      "annual_income_cap": 200000,
+      "categories": [
+        "Minority"
+      ],
+      "genders": [
+        "female"
+      ],
+      "minority_specific": true
+    },
+    "restrictions": [
+      "Must belong to 6 notified minority communities (Muslims, Christians, Sikhs, Buddhists, Jains, Parsis).",
+      "Minimum 50% marks in the preceding final examination."
+    ],
+    "documents_required": [
+      "minority_community_declaration",
+      "income_certificate",
+      "previous_marksheet",
+      "aadhaar",
+      "school_verification_form"
+    ],
+    "how_to_apply": [
+      "Apply online on scholarships.gov.in or MAEF portal.",
+      "Submit self-declaration of minority community signed by parent.",
+      "Principal/Headmaster verifies school enrollment status."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Annual reapplication on promotion to next higher class.",
+    "official_portal_name": "National Scholarship Portal (NSP)",
+    "official_url": "https://scholarships.gov.in",
+    "source_url": "https://minorityaffairs.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "ap-vidya-deevena",
+    "slug": "ap-jagananna-vidya-deevena-fee-reimbursement",
+    "name": {
+      "en": "Jagananna Vidya Deevena & Vasathi Deevena (AP Post-Matric)",
+      "te": "జగనన్న విద్యా దీవెన & వసతి దీవెన (ఆంధ్రప్రదేశ్ ఫీజు రీయింబర్స్‌మెంట్)",
+      "hi": "जगन्नना विद्या दीवेना (आंध्र प्रदेश पूर्ण शुल्क प्रतिपूर्ति)"
+    },
+    "provider": "state",
+    "provider_name": "Government of Andhra Pradesh (Higher Education Department)",
+    "state": "Andhra Pradesh",
+    "levels": [
+      "UG",
+      "PG",
+      "diploma",
+      "ITI"
+    ],
+    "courses_fields": [
+      "B.Tech",
+      "MBBS",
+      "B.Pharm",
+      "MBA",
+      "MCA",
+      "Degree",
+      "All Professional"
+    ],
+    "amount_label": "100% Full College Fee + ₹20,000/yr hostel food/room assistance",
+    "amount_value": 75000,
+    "number_of_awards": "All eligible college students in Andhra Pradesh (~11 Lakh students)",
+    "eligibility": {
+      "annual_income_cap": 250000,
+      "categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "Minority"
+      ],
+      "genders": [
+        "all"
+      ],
+      "states": [
+        "Andhra Pradesh"
+      ]
+    },
+    "restrictions": [
+      "Must maintain 75% biometric attendance in college.",
+      "Total agricultural land holding of family must be less than 10 acres wet or 25 acres dry.",
+      "No four-wheeler in family (except tractor/taxi/auto)."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "ap_rice_card",
+      "mother_bank_account",
+      "admission_allotment_order",
+      "caste_certificate"
+    ],
+    "how_to_apply": [
+      "Submit admission details to College Welfare Assistant or Grama/Ward Sachivalayam.",
+      "Verify mother Aadhaar and bank account NPCI mapping for direct DBT credit.",
+      "Check sanction status via JnanaBhumi / GSWS portal."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Quarterly disbursements credited directly to mother bank account based on attendance.",
+    "official_portal_name": "AP JnanaBhumi / GSWS Portal",
+    "official_url": "https://jnanabhumi.ap.gov.in",
+    "source_url": "https://cse.ap.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "telangana-epass",
+    "slug": "telangana-epass-post-matric-scholarship",
+    "name": {
+      "en": "Telangana ePASS Post-Matric Scholarship & RTF / MTF",
+      "te": "తెలంగాణ ఈపాస్ పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (ఫీజు రీయింబర్స్‌మెంట్)",
+      "hi": "तेलंगाना ई-पास पोस्ट मैट्रिक छात्रवृत्ति"
+    },
+    "provider": "state",
+    "provider_name": "Government of Telangana (Welfare Departments)",
+    "state": "Telangana",
+    "levels": [
+      "UG",
+      "PG",
+      "diploma"
+    ],
+    "courses_fields": [
+      "Engineering",
+      "Medicine",
+      "Management",
+      "Arts & Science"
+    ],
+    "amount_label": "Full Tuition Fee Reimbursement (RTF) + Monthly Mess Charges (MTF)",
+    "amount_value": 50000,
+    "number_of_awards": "Universal for eligible SC/ST/BC/EBC/Minority students",
+    "eligibility": {
+      "annual_income_cap": 200000,
+      "categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "Minority"
+      ],
+      "genders": [
+        "all"
+      ],
+      "states": [
+        "Telangana"
+      ]
+    },
+    "restrictions": [
+      "Students admitted under Management Quota / NRI quota are not eligible.",
+      "Minimum 75% college attendance is strictly enforced."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "caste_certificate",
+      "income_certificate",
+      "ssc_memo",
+      "bonafide_certificate",
+      "bank_account"
+    ],
+    "how_to_apply": [
+      "Visit telanganaepass.cgg.gov.in and click \"Post-Matric Scholarship Services\".",
+      "Fill fresh application using SSC Hall Ticket number and year of pass.",
+      "Upload MeeSeva Caste, Income certificate, and college allotment order."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Annual renewal on Telangana ePASS after semester promotion.",
+    "official_portal_name": "Telangana ePASS Portal",
+    "official_url": "https://telanganaepass.cgg.gov.in",
+    "source_url": "https://telangana.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "karnataka-ssp-post-matric",
+    "slug": "karnataka-ssp-post-matric-scholarship",
+    "name": {
+      "en": "Karnataka State Scholarship Portal (SSP) Post-Matric Scholarship",
+      "te": "కర్ణాటక ఎస్‌ఎస్‌పీ పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్",
+      "hi": "कर्नाटक स्टेट स्कॉलरशिप पोर्टल (एसएसपी) पोस्ट-मैट्रिक"
+    },
+    "provider": "state",
+    "provider_name": "Department of Social Welfare & Backward Classes, Govt of Karnataka",
+    "state": "Karnataka",
+    "levels": [
+      "UG",
+      "PG",
+      "diploma",
+      "ITI",
+      "PhD"
+    ],
+    "courses_fields": [
+      "All Post-Matric, Engineering, Medical, Degree Courses"
+    ],
+    "amount_label": "100% Tuition Fee Reimbursement + Monthly Maintenance Allowance",
+    "amount_value": 45000,
+    "number_of_awards": "All eligible students domiciled in Karnataka",
+    "eligibility": {
+      "annual_income_cap": 250000,
+      "categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "Minority"
+      ],
+      "genders": [
+        "all"
+      ],
+      "states": [
+        "Karnataka"
+      ]
+    },
+    "restrictions": [
+      "Must have valid Karnataka Kutumba / SATS ID.",
+      "Must be enrolled in recognized college in Karnataka."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "rd_caste_income_certificate",
+      "hostel_bonafide",
+      "fee_receipt",
+      "sats_id"
+    ],
+    "how_to_apply": [
+      "Create account on ssp.postmatric.karnataka.gov.in using Aadhaar and Kutumba ID.",
+      "Fetch automated RD certificate numbers for Caste and Income verification.",
+      "Submit for e-Attestation through college verification officer."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Automated renewal through SSP portal upon year-end promotion.",
+    "official_portal_name": "Karnataka SSP Portal",
+    "official_url": "https://ssp.postmatric.karnataka.gov.in",
+    "source_url": "https://karnataka.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "mahadbt-post-matric",
+    "slug": "mahadbt-post-matric-scholarship-maharashtra",
+    "name": {
+      "en": "MahaDBT Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulk Shishyavrutti",
+      "te": "మహారాష్ట్ర మహా-డీబీటీ ఫీజు రీయింబర్స్‌మెంట్ స్కాలర్‌షిప్",
+      "hi": "महाडीबीटी छत्रपति शाहू महाराज शिक्षण शुल्क छात्रवृत्ति योजना"
+    },
+    "provider": "state",
+    "provider_name": "Directorate of Higher Education, Govt of Maharashtra",
+    "state": "Maharashtra",
+    "levels": [
+      "UG",
+      "PG",
+      "diploma"
+    ],
+    "courses_fields": [
+      "Engineering",
+      "Architecture",
+      "Pharmacy",
+      "Medicine",
+      "Law",
+      "Degree"
+    ],
+    "amount_label": "50% to 100% Tuition & Exam Fee Reimbursement",
+    "amount_value": 60000,
+    "number_of_awards": "Over 8 Lakh students across Maharashtra every year",
+    "eligibility": {
+      "annual_income_cap": 800000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ],
+      "states": [
+        "Maharashtra"
+      ]
+    },
+    "restrictions": [
+      "Must be domiciled in Maharashtra state.",
+      "Admission must be through CAP (Centralized Admission Process) round for professional courses."
+    ],
+    "documents_required": [
+      "domicile_certificate",
+      "income_certificate",
+      "cap_allotment_letter",
+      "aadhaar",
+      "previous_year_marksheet"
+    ],
+    "how_to_apply": [
+      "Register on mahadbt.maharashtra.gov.in with Aadhaar verification.",
+      "Select scheme under Higher Education / Social Justice Department.",
+      "Upload Tahsildar certified income certificate and CAP allotment order."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Submit renewal application on MahaDBT with passing marksheet.",
+    "official_portal_name": "MahaDBT Official Portal",
+    "official_url": "https://mahadbt.maharashtra.gov.in",
+    "source_url": "https://dhe.maharashtra.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "tn-pudhumai-penn",
+    "slug": "tamil-nadu-pudhumai-penn-girl-higher-education",
+    "name": {
+      "en": "Pudhumai Penn Scheme (Moovalur Ramamirtham Higher Education Assurance)",
+      "te": "తమిళనాడు పుదుమై పెన్ స్కీమ్ (నెలకు ₹1,000 ఉన్నత విద్యా భృతి)",
+      "hi": "पुधुमै पेन योजना (तमिलनाडु उच्च शिक्षा ₹1,000 मासिक सहायता)"
+    },
+    "provider": "state",
+    "provider_name": "Social Welfare and Women Empowerment Department, Govt of Tamil Nadu",
+    "state": "Tamil Nadu",
+    "levels": [
+      "UG",
+      "diploma",
+      "ITI"
+    ],
+    "courses_fields": [
+      "Arts",
+      "Science",
+      "Engineering",
+      "Medicine",
+      "Polytechnic"
+    ],
+    "amount_label": "₹1,000 per month (₹12,000 / year) credited directly to bank account",
+    "amount_value": 12000,
+    "number_of_awards": "Universal for all eligible girl students in Tamil Nadu (~4 Lakh girls)",
+    "eligibility": {
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "female"
+      ],
+      "states": [
+        "Tamil Nadu"
+      ]
+    },
+    "restrictions": [
+      "Girl student must have studied in Government Schools from Class 6 to Class 12 in Tamil Nadu.",
+      "Can be availed along with regular tuition fee waivers and central scholarships."
+    ],
+    "documents_required": [
+      "school_study_certificate_class_6_12",
+      "college_bonafide",
+      "aadhaar",
+      "student_bank_account"
+    ],
+    "how_to_apply": [
+      "Apply through the college nodal officer on penkalvi.tn.gov.in.",
+      "Verify EMIS student database records confirming Class 6-12 government schooling.",
+      "Monthly payment credited directly via treasury DBT."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Monthly credit continues uninterrupted until completion of undergraduate course.",
+    "official_portal_name": "Pudhumai Penn Portal",
+    "official_url": "https://www.penkalvi.tn.gov.in",
+    "source_url": "https://www.tn.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "up-post-matric-scholarship",
+    "slug": "uttar-pradesh-post-matric-scholarship-fee-reimbursement",
+    "name": {
+      "en": "UP Scholarship & Fee Reimbursement Online System",
+      "te": "ఉత్తరప్రదేశ్ పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ & ఫీజు రీయింబర్స్‌మెంట్",
+      "hi": "उत्तर प्रदेश छात्रवृत्ति एवं शुल्क प्रतिपूर्ति ऑनलाइन प्रणाली"
+    },
+    "provider": "state",
+    "provider_name": "Social Welfare / Backward Class / Minority Welfare Dept, Govt of Uttar Pradesh",
+    "state": "Uttar Pradesh",
+    "levels": [
+      "UG",
+      "PG",
+      "diploma",
+      "ITI",
+      "school"
+    ],
+    "courses_fields": [
+      "All Higher & Technical Courses, B.Tech, MBBS, B.Ed, Degree"
+    ],
+    "amount_label": "Full Course Fee Reimbursement + Monthly Maintenance Allowance",
+    "amount_value": 50000,
+    "number_of_awards": "Over 50 Lakh students across Uttar Pradesh",
+    "eligibility": {
+      "annual_income_cap": 250000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS",
+        "Minority"
+      ],
+      "genders": [
+        "all"
+      ],
+      "states": [
+        "Uttar Pradesh"
+      ]
+    },
+    "restrictions": [
+      "Must be domiciled in Uttar Pradesh.",
+      "Aadhaar authentication with active NPCI bank account mapping mandatory."
+    ],
+    "documents_required": [
+      "up_domicile_certificate",
+      "income_certificate",
+      "caste_certificate",
+      "fee_receipt",
+      "aadhaar"
+    ],
+    "how_to_apply": [
+      "Register on scholarship.up.gov.in with high school roll number and Aadhaar OTP.",
+      "Fill post-matric form and upload institution fee receipt.",
+      "Institute verifies credentials and forwards to District Welfare Officer (DWO)."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Submit renewal application using previous year registration number.",
+    "official_portal_name": "UP Scholarship Portal",
+    "official_url": "https://scholarship.up.gov.in",
+    "source_url": "https://up.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "west-bengal-svmcm",
+    "slug": "west-bengal-swami-vivekananda-merit-cum-means-scholarship",
+    "name": {
+      "en": "Swami Vivekananda Merit-cum-Means Scholarship (SVMCM)",
+      "te": "పశ్చిమ బెంగాల్ స్వామి వివేకానంద మెరిట్-కమ్-మీన్స్ స్కాలర్‌షిప్",
+      "hi": "पश्चिम बंगाल स्वामी विवेकानंद मेरिट-कम-मीन्स छात्रवृत्ति"
+    },
+    "provider": "state",
+    "provider_name": "Higher Education Department, Government of West Bengal",
+    "state": "West Bengal",
+    "levels": [
+      "UG",
+      "PG",
+      "diploma",
+      "school"
+    ],
+    "courses_fields": [
+      "HS (11-12)",
+      "UG Arts/Commerce/Science",
+      "Engineering",
+      "Medicine",
+      "PG"
+    ],
+    "amount_label": "₹12,000 to ₹60,000 / year (₹1,000 to ₹5,000 / month)",
+    "amount_value": 60000,
+    "number_of_awards": "All meritorious students with qualifying cutoffs in West Bengal",
+    "eligibility": {
+      "min_marks_percent": 60,
+      "annual_income_cap": 250000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ],
+      "states": [
+        "West Bengal"
+      ]
+    },
+    "restrictions": [
+      "Must have secured minimum 60% marks in previous qualifying board/degree exam.",
+      "Family income from all sources must not exceed ₹2.5 Lakh per annum."
+    ],
+    "documents_required": [
+      "madhyamik_or_hs_marksheet",
+      "wb_income_certificate",
+      "domicile_certificate",
+      "bank_passbook_ifsc",
+      "admission_receipt"
+    ],
+    "how_to_apply": [
+      "Apply online at svmcm.wbhed.gov.in (Bikash Bhavan).",
+      "Select Directorate (School, Higher Education, or Medical Education).",
+      "Upload signed income declaration and bank proof for direct treasury credit."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Annual renewal requires minimum 60% marks in semester examinations.",
+    "official_portal_name": "SVMCM Bikash Bhavan Portal",
+    "official_url": "https://svmcm.wbhed.gov.in",
+    "source_url": "https://wb.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "rajasthan-cm-higher-education",
+    "slug": "rajasthan-mukhyamantri-uchha-shiksha-scholarship",
+    "name": {
+      "en": "Mukhyamantri Uchha Shiksha Scholarship Scheme (Rajasthan)",
+      "te": "రాజస్థాన్ ముఖ్యమంత్రి ఉన్నత విద్యా స్కాలర్‌షిప్",
+      "hi": "मुख्यमंत्री उच्च शिक्षा छात्रवृत्ति योजना (राजस्थान)"
+    },
+    "provider": "state",
+    "provider_name": "Department of College Education, Government of Rajasthan",
+    "state": "Rajasthan",
+    "levels": [
+      "UG",
+      "PG"
+    ],
+    "courses_fields": [
+      "All Regular Degree Courses in Rajasthan Universities"
+    ],
+    "amount_label": "₹5,000 / year (₹500 / month for 10 months) for up to 5 years",
+    "amount_value": 5000,
+    "number_of_awards": "Top 1,00,000 students on Rajasthan Board merit list",
+    "eligibility": {
+      "min_marks_percent": 60,
+      "annual_income_cap": 250000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ],
+      "states": [
+        "Rajasthan"
+      ]
+    },
+    "restrictions": [
+      "Must have secured minimum 60% marks and ranked in top 1 lakh merit in RBSE Class 12 board.",
+      "Must be enrolled in regular degree program in Rajasthan."
+    ],
+    "documents_required": [
+      "jan_aadhaar_card",
+      "rbse_12th_marksheet",
+      "income_certificate",
+      "college_fee_receipt",
+      "bank_passbook"
+    ],
+    "how_to_apply": [
+      "Log into Rajasthan SSO portal (sso.rajasthan.gov.in) and open Scholarship (CE) application.",
+      "Fetch profile automatically via Jan Aadhaar ID.",
+      "College nodals verify admission status."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Minimum 50% passing marks in college examinations for annual renewal.",
+    "official_portal_name": "Rajasthan SSO / HTE Portal",
+    "official_url": "https://hte.rajasthan.gov.in",
+    "source_url": "https://sso.rajasthan.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "kerala-kshec-higher-education",
+    "slug": "kerala-higher-education-scholarship-kshec",
+    "name": {
+      "en": "Kerala State Higher Education Council (KSHEC) Scholarship",
+      "te": "కేరళ హయ్యర్ ఎడ్యుకేషన్ కౌన్సిల్ స్కాలర్‌షిప్",
+      "hi": "केरल उच्च शिक्षा छात्रवृत्ति (केएसएचईसी)"
+    },
+    "provider": "state",
+    "provider_name": "Kerala State Higher Education Council (KSHEC), Govt of Kerala",
+    "state": "Kerala",
+    "levels": [
+      "UG",
+      "PG"
+    ],
+    "courses_fields": [
+      "Humanities",
+      "Social Sciences",
+      "Science",
+      "Business Studies"
+    ],
+    "amount_label": "₹12,000 (1st yr), ₹18,000 (2nd yr), ₹24,000 (3rd yr) & ₹40,000-60,000 (PG)",
+    "amount_value": 60000,
+    "number_of_awards": "1,000 scholarships annually across Kerala universities",
+    "eligibility": {
+      "min_marks_percent": 65,
+      "annual_income_cap": 500000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ],
+      "states": [
+        "Kerala"
+      ]
+    },
+    "restrictions": [
+      "Must be enrolled in first year regular degree course in Government/Aided colleges in Kerala.",
+      "Minimum Plus Two marks: 75% for General, 65% for OBC, 60% for SC/ST."
+    ],
+    "documents_required": [
+      "plus_two_marksheet",
+      "income_certificate",
+      "caste_certificate",
+      "aadhaar",
+      "bank_account"
+    ],
+    "how_to_apply": [
+      "Apply online on Collegiate Education scholarship portal (dcescholarship.kerala.gov.in).",
+      "Submit printout with verified marksheets to college Principal.",
+      "Selection list published based on state academic merit."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Renewable annually upon passing university semester examinations.",
+    "official_portal_name": "DCE Kerala Scholarship Portal",
+    "official_url": "https://dcescholarship.kerala.gov.in",
+    "source_url": "https://kshec.kerala.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "reliance-foundation-scholarship",
+    "slug": "reliance-foundation-undergraduate-postgraduate-scholarships",
+    "name": {
+      "en": "Reliance Foundation Undergraduate & Postgraduate Scholarships",
+      "te": "రిలయన్స్ ఫౌండేషన్ యూజీ & పీజీ స్కాలర్‌షిప్",
+      "hi": "रिलायंस फाउंडेशन स्नातक एवं स्नातकोत्तर छात्रवृत्ति"
+    },
+    "provider": "foundation",
+    "provider_name": "Reliance Foundation",
+    "levels": [
+      "UG",
+      "PG"
+    ],
+    "courses_fields": [
+      "All UG Degrees; AI, Computer Science, Renewable Energy for PG"
+    ],
+    "amount_label": "Up to ₹2,00,000 (UG) & up to ₹6,00,000 (PG)",
+    "amount_value": 200000,
+    "number_of_awards": "5,000 UG scholarships and 100 PG scholarships annually",
+    "eligibility": {
+      "min_marks_percent": 60,
+      "annual_income_cap": 1500000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "First-year full-time regular undergraduate degree student.",
+      "Must complete a mandatory 60-minute online aptitude test covering verbal, analytical, and numerical reasoning."
+    ],
+    "documents_required": [
+      "12th_marksheet",
+      "family_income_proof",
+      "college_admission_id",
+      "aadhaar"
+    ],
+    "how_to_apply": [
+      "Visit scholarships.reliancefoundation.org and complete online application form.",
+      "Take the practice test and appear for scheduled online aptitude test.",
+      "Merit list released based on test score and socio-economic background."
+    ],
+    "deadline_date": "2026-10-15",
+    "deadline_status": "closed",
+    "renewal_rules": "Renewed annually across 3-4 year degree based on maintaining clean academic standing.",
+    "official_portal_name": "Reliance Foundation Scholarship Portal",
+    "official_url": "https://scholarships.reliancefoundation.org",
+    "source_url": "https://reliancefoundation.org",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "hdfc-parivartan-scholarship",
+    "slug": "hdfc-bank-parivartan-ecs-scholarship",
+    "name": {
+      "en": "HDFC Bank Parivartan Educational Crisis Scholarship Support (ECSS)",
+      "te": "హెచ్‌డీఎఫ్‌సీ బ్యాంక్ పరివర్తన్ స్కాలర్‌షిప్",
+      "hi": "एचडीएफसी बैंक परिवर्तन छात्रवृत्ति"
+    },
+    "provider": "private",
+    "provider_name": "HDFC Bank CSR Parivartan",
+    "levels": [
+      "school",
+      "UG",
+      "PG",
+      "diploma",
+      "ITI"
+    ],
+    "courses_fields": [
+      "School Class 1-12, General UG/PG, Professional Courses"
+    ],
+    "amount_label": "₹15,000 to ₹75,000 per year",
+    "amount_value": 75000,
+    "number_of_awards": "Over 10,000 awards across India",
+    "eligibility": {
+      "min_marks_percent": 55,
+      "annual_income_cap": 250000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Students facing personal or financial crisis (loss of earning parent, medical emergencies) given priority.",
+      "Children of HDFC employees not eligible."
+    ],
+    "documents_required": [
+      "previous_year_marksheet",
+      "family_income_proof",
+      "admission_fee_receipt",
+      "aadhaar",
+      "crisis_document"
+    ],
+    "how_to_apply": [
+      "Apply online on official HDFC Parivartan portal.",
+      "Upload previous year grade card and proof of family income below ₹2.5 Lakh.",
+      "Telephonic interview and document verification by CSR partner."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Annual re-application required.",
+    "official_portal_name": "HDFC Bank Parivartan Portal",
+    "official_url": "https://www.hdfcbank.com",
+    "source_url": "https://www.hdfcbank.com/personal/about-us/corporate-social-responsibility",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "tata-trusts-scholarship",
+    "slug": "tata-trusts-means-grant-scholarship",
+    "name": {
+      "en": "Tata Trusts Means Grant & Professional Higher Education Scholarship",
+      "te": "టాటా ట్రస్ట్స్ మెడికల్ & ఇంజనీరింగ్ స్కాలర్‌షిప్",
+      "hi": "टाटा ट्रस्ट्स उच्च शिक्षा छात्रवृत्ति योजना"
+    },
+    "provider": "foundation",
+    "provider_name": "Tata Trusts (Sir Ratan Tata Trust & Navajbai Ratan Tata Trust)",
+    "levels": [
+      "UG",
+      "PG"
+    ],
+    "courses_fields": [
+      "Medicine (MBBS/BDS)",
+      "Engineering (B.Tech)",
+      "Nursing",
+      "Pharmacy",
+      "B.Sc Agriculture"
+    ],
+    "amount_label": "30% to 80% Tuition Fee Grant (up to ₹1,00,000 per academic year)",
+    "amount_value": 100000,
+    "number_of_awards": "Over 5,000 deserving students across India",
+    "eligibility": {
+      "min_marks_percent": 60,
+      "annual_income_cap": 450000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Full-time undergraduate professional degree students from recognized government or private institutions in India.",
+      "Applicable from 2nd year onwards for degree courses based on 1st-year performance."
+    ],
+    "documents_required": [
+      "first_year_marksheet",
+      "original_fee_receipt",
+      "income_certificate_or_itr",
+      "aadhaar",
+      "cancelled_cheque"
+    ],
+    "how_to_apply": [
+      "Apply on igpedu.tatatrusts.org portal during the open grant cycle.",
+      "Upload academic transcripts and certified college fee structure.",
+      "Grants disbursed via direct RTGS transfer to student bank accounts."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Fresh application required each academic year with passed semester marksheets.",
+    "official_portal_name": "Tata Trusts Education Portal",
+    "official_url": "https://www.tatatrusts.org",
+    "source_url": "https://igpedu.tatatrusts.org",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "infosys-foundation-stem-stars",
+    "slug": "infosys-foundation-stem-stars-scholarship-girls",
+    "name": {
+      "en": "Infosys Foundation STEM Stars Scholarship for Girls (Engineering & Medicine)",
+      "te": "ఇన్ఫోసిస్ ఫౌండేషన్ స్టెమ్ స్టార్స్ స్కాలర్‌షిప్ (ఇంజనీరింగ్ & మెడిసిన్ అమ్మాయిలకు)",
+      "hi": "इंफोसिस फाउंडेशन स्टेम स्टार्स छात्रवृत्ति (इंजीनियरिंग एवं मेडिकल छात्राएं)"
+    },
+    "provider": "foundation",
+    "provider_name": "Infosys Foundation",
+    "levels": [
+      "UG"
+    ],
+    "courses_fields": [
+      "Engineering (B.Tech/BE)",
+      "Medicine (MBBS)",
+      "Architecture (B.Arch)"
+    ],
+    "amount_label": "Up to ₹1,00,000 / year (covering tuition, living expenses & study materials)",
+    "amount_value": 100000,
+    "number_of_awards": "Over 2,000 girl students across premier institutes in India",
+    "eligibility": {
+      "min_marks_percent": 75,
+      "annual_income_cap": 800000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "female"
+      ]
+    },
+    "restrictions": [
+      "Female students enrolled in 1st year of graduation in STEM fields at NIRF top-accredited institutions.",
+      "Must maintain CGPA >= 7.0 throughout the course."
+    ],
+    "documents_required": [
+      "class_12_marksheet",
+      "nirf_college_id",
+      "family_income_certificate",
+      "aadhaar",
+      "jee_or_neet_scorecard"
+    ],
+    "how_to_apply": [
+      "Apply via official Infosys Foundation scholarship portal partner.",
+      "Submit JEE Main/Advanced or NEET scorecard along with college allotment letter.",
+      "Shortlisted applicants undergo panel document review."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Annual renewal for all 4-5 years based on maintaining CGPA >= 7.0 and zero backlogs.",
+    "official_portal_name": "Infosys Foundation STEM Stars Portal",
+    "official_url": "https://www.infosys.com/infosys-foundation",
+    "source_url": "https://www.infosys.com/infosys-foundation/initiatives/education/stem-stars.html",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "santoor-scholarship-girls",
+    "slug": "santoor-scholarship-programme-for-girls",
+    "name": {
+      "en": "Santoor Scholarship Programme for Young Women (Wipro Consumer Care)",
+      "te": "సంతూర్ స్కాలర్‌షిప్ ప్రోగ్రామ్ (డిగ్రీ అమ్మాయిలకు ఏటా ₹24,000)",
+      "hi": "संतूर छात्रवृत्ति कार्यक्रम (युवा छात्राओं हेतु ₹24,000/वर्ष)"
+    },
+    "provider": "foundation",
+    "provider_name": "Wipro Consumer Care and Wipro Cares",
+    "levels": [
+      "UG"
+    ],
+    "courses_fields": [
+      "Humanities",
+      "Liberal Arts",
+      "Sciences",
+      "Commerce",
+      "Professional 3-Yr Degrees"
+    ],
+    "amount_label": "₹24,000 / year for every year of degree studies (Total ₹72,000)",
+    "amount_value": 24000,
+    "number_of_awards": "1,900 scholarships annually across Andhra Pradesh, Telangana, Karnataka, and Chhattisgarh",
+    "eligibility": {
+      "min_marks_percent": 50,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "female"
+      ],
+      "states": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Karnataka",
+        "Chhattisgarh"
+      ]
+    },
+    "restrictions": [
+      "Passed Class 10 from local government school and Class 12 from government junior college.",
+      "Enrolled in 1st year full-time regular degree programme."
+    ],
+    "documents_required": [
+      "10th_12th_government_school_certificates",
+      "college_bonafide",
+      "aadhaar",
+      "bank_passbook"
+    ],
+    "how_to_apply": [
+      "Submit online application at santoorscholarship.com.",
+      "Attach Class 10 & 12 government school study memos and 1st year fee receipt.",
+      "Field team conducts physical/telephonic verification."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Renewed every year until degree completion provided continuous passing grades.",
+    "official_portal_name": "Santoor Scholarship Portal",
+    "official_url": "https://www.santoorscholarship.com",
+    "source_url": "https://www.santoorscholarship.com",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "chevening-scholarship-uk",
+    "slug": "chevening-uk-government-masters-scholarship",
+    "name": {
+      "en": "Chevening Scholarship (UK Government Full Masters Funding)",
+      "te": "షెవెనింగ్ స్కాలర్‌షిప్ (యూకే మాస్టర్స్ డిగ్రీ - పూర్తి ఉచితం)",
+      "hi": "शेवनिंग स्कॉलरशिप (यूके सरकार द्वारा पूर्ण वित्तपोषित मास्टर्स)"
+    },
+    "provider": "international",
+    "provider_name": "Foreign, Commonwealth & Development Office (FCDO), United Kingdom",
+    "levels": [
+      "PG"
+    ],
+    "courses_fields": [
+      "1-Year Taught Master Degree at any UK University"
+    ],
+    "amount_label": "100% Full Tuition Fees + Flights + Monthly Living Stipend (~₹35-45 Lakh)",
+    "amount_value": 3500000,
+    "number_of_awards": "~100 Indian scholars selected every year",
+    "eligibility": {
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Must have completed an undergraduate degree.",
+      "Must possess minimum two years (2,800 hours) of work experience.",
+      "Must return to India for minimum two years following completion of the scholarship."
+    ],
+    "documents_required": [
+      "passport",
+      "degree_transcripts",
+      "two_reference_letters",
+      "3_uk_university_course_choices",
+      "leadership_essays"
+    ],
+    "how_to_apply": [
+      "Apply online on chevening.org/scholarship/india between August and early November.",
+      "Submit four 500-word essays on Leadership, Networking, Study in the UK, and Career Goals.",
+      "Shortlisted applicants attend in-person interview at British High Commission New Delhi or Deputy High Commissions."
+    ],
+    "deadline_date": "2026-11-05",
+    "deadline_status": "closed",
+    "renewal_rules": "Full 1-year tenure funding; subject to satisfactory academic progression.",
+    "official_portal_name": "Official Chevening Portal",
+    "official_url": "https://www.chevening.org",
+    "source_url": "https://www.chevening.org/scholarship/india",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "fulbright-nehru-fellowship",
+    "slug": "fulbright-nehru-masters-fellowships-usa",
+    "name": {
+      "en": "Fulbright-Nehru Master’s Fellowships (United States-India Educational Foundation)",
+      "te": "ఫుల్‌బ్రైట్-నెహ్రూ మాస్టర్స్ ఫెలోషిప్ (అమెరికాలో పూర్తి ఉచిత ఉన్నత చదువు)",
+      "hi": "फुलब्राइट-नेहरू मास्टर्स फेलोशिप (अमेरिका में पूर्ण वित्तपोषित पीजी)"
+    },
+    "provider": "international",
+    "provider_name": "United States-India Educational Foundation (USIEF)",
+    "levels": [
+      "PG"
+    ],
+    "courses_fields": [
+      "Public Administration",
+      "Environmental Science",
+      "Economics",
+      "International Legal Studies",
+      "Public Health",
+      "Gender Studies"
+    ],
+    "amount_label": "100% US University Tuition + Living Stipend + J-1 Visa + Round-trip Airfare (~₹50-65 Lakh)",
+    "amount_value": 5000000,
+    "number_of_awards": "Highly competitive national cohort of outstanding Indian leaders",
+    "eligibility": {
+      "min_marks_percent": 55,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Must have completed an equivalent of a U.S. bachelor degree with at least 55% marks.",
+      "Must have at least three years of full-time professional work experience.",
+      "Demonstrated commitment to return and contribute to India upon grant completion."
+    ],
+    "documents_required": [
+      "academic_transcripts",
+      "three_confidential_recommendation_letters",
+      "study_objective_essay",
+      "personal_statement",
+      "passport"
+    ],
+    "how_to_apply": [
+      "Apply online via the USIEF Fulbright-Nehru application portal (embark/slate system).",
+      "Submit detailed study objectives and curriculum vitae.",
+      "Interview round conducted by binational US-India selection committee in New Delhi."
+    ],
+    "deadline_date": "2027-05-15",
+    "deadline_status": "upcoming",
+    "renewal_rules": "Funded for up to 2 years of Master degree studies in the United States.",
+    "official_portal_name": "USIEF Official Portal",
+    "official_url": "https://www.usief.org.in",
+    "source_url": "https://www.usief.org.in/Fellowships/Fulbright-Nehru-Masters-Fellowships.aspx",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "commonwealth-scholarship-uk",
+    "slug": "commonwealth-scholarship-fellowship-plan-india",
+    "name": {
+      "en": "Commonwealth Master’s & PhD Scholarships (Ministry of Education & CSC UK)",
+      "te": "కామన్వెల్త్ స్కాలర్‌షిప్ (బ్రిటన్‌లో మాస్టర్స్ & పీహెచ్‌డీ ఉచిత విద్య)",
+      "hi": "कॉमनवेल्थ छात्रवृत्ति (ब्रिटेन में उच्च शिक्षा हेतु पूर्ण अनुदान)"
+    },
+    "provider": "international",
+    "provider_name": "Commonwealth Scholarship Commission (CSC) & Ministry of Education, Govt of India",
+    "levels": [
+      "PG",
+      "PhD"
+    ],
+    "courses_fields": [
+      "Science and Tech for Development",
+      "Strengthening Health Systems",
+      "Global Prosperity",
+      "Crisis Response"
+    ],
+    "amount_label": "Full Tuition Fees + Return Airfare + Monthly Stipend (£1,347 to £1,652/month)",
+    "amount_value": 4000000,
+    "number_of_awards": "~50 Nominations made from India annually",
+    "eligibility": {
+      "min_marks_percent": 60,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Must hold a relevant Bachelor degree (minimum 60% marks) or Master degree (for PhD).",
+      "Cannot afford to study in the UK without this scholarship.",
+      "Must be nominated through Ministry of Education, Government of India portal."
+    ],
+    "documents_required": [
+      "degree_certificates",
+      "two_academic_references",
+      "detailed_development_impact_statement",
+      "passport",
+      "admission_offer"
+    ],
+    "how_to_apply": [
+      "Apply on Ministry of Education Sakshat portal (proposal.sakshat.ac.in).",
+      "Simultaneously submit application on Commonwealth Online Application System (OAS).",
+      "Nominated candidates undergo interview by national expert committee."
+    ],
+    "deadline_date": "2027-10-15",
+    "deadline_status": "upcoming",
+    "renewal_rules": "Full tenure funding (1 year for Masters, 3 years for PhD).",
+    "official_portal_name": "Commonwealth Scholarship Commission (CSC)",
+    "official_url": "https://cscuk.fcdo.gov.uk",
+    "source_url": "https://www.education.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "daad-helmut-schmidt-germany",
+    "slug": "daad-helmut-schmidt-masters-scholarship-germany",
+    "name": {
+      "en": "DAAD Helmut-Schmidt-Programme (Public Policy & Good Governance, Germany)",
+      "te": "డాడ్ హెల్ముట్ ష్మిత్ స్కాలర్‌షిప్ (జర్మనీలో మాస్టర్స్ డిగ్రీ - పూర్తి స్టైపెండ్)",
+      "hi": "डीएएडी हेल्मुट श्मिट छात्रवृत्ति (जर्मनी में मास्टर्स डिग्री)"
+    },
+    "provider": "international",
+    "provider_name": "German Academic Exchange Service (DAAD)",
+    "levels": [
+      "PG"
+    ],
+    "courses_fields": [
+      "Public Policy",
+      "Good Governance",
+      "International Relations",
+      "Public Management",
+      "Development Studies"
+    ],
+    "amount_label": "100% Tuition Waiver + €934/month stipend + Health Insurance + Travel Allowance (~₹25-30 Lakh)",
+    "amount_value": 2800000,
+    "number_of_awards": "Selected cohort across developing economies including India",
+    "eligibility": {
+      "min_marks_percent": 60,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Bachelor degree obtained in political science, law, economics, or social sciences with above-average results.",
+      "Language proficiency in English (IELTS/TOEFL) as courses are taught in English."
+    ],
+    "documents_required": [
+      "daad_application_form",
+      "hand_signed_cv",
+      "motivation_letter",
+      "university_degree_transcripts",
+      "two_letters_of_recommendation"
+    ],
+    "how_to_apply": [
+      "Apply directly to the participating German universities for up to two chosen master courses.",
+      "Upload complete DAAD dossier between June and July each year.",
+      "DAAD committee reviews academic excellence and social commitment."
+    ],
+    "deadline_date": "2027-07-31",
+    "deadline_status": "upcoming",
+    "renewal_rules": "Funded for full 2-year duration of master degree in Germany.",
+    "official_portal_name": "DAAD Germany Portal",
+    "official_url": "https://www.daad.de",
+    "source_url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "unicaf-international-scholarship",
+    "slug": "unicaf-international-university-online-scholarship",
+    "name": {
+      "en": "Unicaf International University Scholarship Programme",
+      "te": "యూనికాఫ్ అంతర్జాతీయ ఉన్నత విద్యా స్కాలర్‌షిప్ (బ్రిటిష్ & అంతర్జాతీయ డిగ్రీలు)",
+      "hi": "यूनिकाफ अंतर्राष्ट्रीय विश्वविद्यालय छात्रवृत्ति (ब्रिटिश एवं वैश्विक डिग्री)"
+    },
+    "provider": "international",
+    "provider_name": "Unicaf in partnership with UK & International Accredited Universities",
+    "levels": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "courses_fields": [
+      "Business Administration (MBA)",
+      "Computer Science & IT",
+      "Public Health",
+      "Education",
+      "Law & LLM",
+      "Doctoral Degrees (DBA/PhD)"
+    ],
+    "amount_label": "Up to 75% Tuition Fee Scholarship ($100M+ Fund Awarded Worldwide)",
+    "amount_value": 800000,
+    "number_of_awards": "Open Merit & Need-based Admissions (Over 80,000+ students supported worldwide)",
+    "eligibility": {
+      "min_marks_percent": 50,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "genders": [
+        "all"
+      ]
+    },
+    "restrictions": [
+      "Bachelor applicants require recognized 12th / High School Leaving Certificate.",
+      "Master applicants require accredited Bachelor degree; Doctorate applicants require Master degree.",
+      "Open to working professionals and full-time students globally."
+    ],
+    "documents_required": [
+      "degree_transcripts",
+      "photo_id_passport",
+      "curriculum_vitae",
+      "academic_references"
+    ],
+    "how_to_apply": [
+      "Submit the preliminary eligibility application via the official Unicaf Global Admissions Portal.",
+      "Select your target degree (Bachelor, Master, MBA, or Doctorate) from partnered UK universities (University of East London, University of Suffolk) or Unicaf University.",
+      "An appointed academic advisor evaluates academic credentials and calculates your scholarship percentage.",
+      "Upon scholarship award, pay the remaining tuition in easy, interest-free monthly instalments while studying 100% online."
+    ],
+    "deadline_date": "2026-12-31",
+    "deadline_status": "open",
+    "renewal_rules": "Scholarship applies across the entire programme duration, provided continuous modular academic progression.",
+    "official_portal_name": "Unicaf Global Admissions Portal",
+    "official_url": "https://apply.unicaf.org/refer-a-friend/en?refcode=nqy8ThPKYE",
+    "source_url": "https://www.unicaf.org",
+    "last_verified": "2026-11-28"
+  }
+]

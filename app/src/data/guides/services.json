@@ -1,0 +1,658 @@
+[
+  {
+    "id": "aadhaar-service",
+    "slug": "aadhaar-enrolment-update-download",
+    "name": {
+      "en": "Aadhaar Services (New, Update & e-Aadhaar Download)",
+      "te": "ఆధార్ సేవలు (కొత్తది, వివరాల మార్పు & డౌన్‌లోడ్)",
+      "hi": "आधार सेवाएं (नया, संशोधन एवं ई-आधार डाउनलोड)"
+    },
+    "category": "Identity & Civil",
+    "summary": {
+      "en": "12-digit foundational citizen identity managed by UIDAI. Required for banking, exams, DBT, and government schemes.",
+      "te": "భారత విశిష్ట గుర్తింపు ప్రాధికార సంస్థ (UIDAI) జారీ చేసే 12 అంకెల విశిష్ట గుర్తింపు సంఖ్య.",
+      "hi": "यूआईडीएआई द्वारा जारी 12-अंकीय प्राथमिक पहचान जो बैंक, परीक्षाओं और सभी डीबीटी योजनाओं के लिए अनिवार्य है।"
+    },
+    "who_needs_it": "Every resident of India including infants (Baal Aadhaar), students, and adults.",
+    "schemes_jobs_exams_unlocked": [
+      "PM-KISAN",
+      "UPSC CSE",
+      "JEE Main",
+      "NEET UG",
+      "Ayushman Bharat",
+      "Passport",
+      "Jan Dhan Bank Account"
+    ],
+    "eligibility": [
+      "Resident of India residing for 182 days or more in the preceding 12 months."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Passport",
+        "PAN Card",
+        "Voter ID",
+        "Ration Card with photo",
+        "Driving Licence"
+      ],
+      "address_proof": [
+        "Electricity/Water Bill (<3 months)",
+        "Bank Passbook",
+        "Rent Agreement",
+        "Ration Card"
+      ],
+      "age_or_relationship_proof": [
+        "Birth Certificate (mandatory for children)",
+        "School Transfer Certificate"
+      ]
+    },
+    "online_steps": [
+      "Visit myaadhaar.uidai.gov.in and login via Aadhaar number and OTP.",
+      "Select \"Address Update\" to update residential address online with supporting address proof PDF.",
+      "To download e-Aadhaar, select \"Download Aadhaar\", enter OTP, and enter password (first 4 letters of name in CAPITAL + year of birth)."
+    ],
+    "offline_route": {
+      "office_name": "Aadhaar Seva Kendra (ASK), Head Post Office, or Bank Branch",
+      "counter_details": "Biometric update desk (Iris, Photo, Fingerprint) or Mobile number linkage counter."
+    },
+    "official_fee": "Free for new enrolment; ₹50 for demographic update; ₹100 for biometric update.",
+    "processing_time": "2 to 7 working days; e-Aadhaar downloadable immediately upon SMS approval.",
+    "status_tracking_steps": "Enter 14-digit Enrolment ID (EID) and timestamp on myaadhaar.uidai.gov.in/check-status-enrolment.",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Mobile number not linked with Aadhaar, blocking OTP for instant services.",
+        "fix": "Visit nearest ASK or postman doorstep service to link 10-digit mobile number with biometric verification."
+      },
+      {
+        "reason": "Demographic address proof document does not match exact street/pincode.",
+        "fix": "Upload standard gazette officer / Panchayat Secretary certification on official UIDAI format."
+      }
+    ],
+    "correction_or_lost_doc_process": "Retrieve lost EID/UID using registered mobile number on myaadhaar.uidai.gov.in/retrieve-eid-uid without fee.",
+    "helpline": "1947 (Toll-Free) / help@uidai.gov.in",
+    "official_portal_name": "UIDAI myAadhaar Portal",
+    "official_url": "https://myaadhaar.uidai.gov.in",
+    "source_url": "https://uidai.gov.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "pan-service",
+    "slug": "pan-card-instant-epan-correction",
+    "name": {
+      "en": "PAN Card (Free Instant e-PAN, New & Correction)",
+      "te": "పాన్ కార్డు (ఉచిత తక్షణ ఈ-పాన్, కొత్తది & దిద్దుబాటు)",
+      "hi": "पैन कार्ड (मुफ्त त्वरित ई-पैन, नया एवं सुधार)"
+    },
+    "category": "Financial & Tax",
+    "summary": {
+      "en": "10-character alphanumeric tax identifier issued by the Income Tax Department. Free instant e-PAN available in 10 minutes.",
+      "te": "ఆదాయపు పన్ను శాఖ జారీ చేసే శాశ్వత ఖాతా సంఖ్య. ఆధార్ ద్వారా 10 నిమిషాల్లో ఉచిత ఈ-పాన్ పొందవచ్చు.",
+      "hi": "आयकर विभाग द्वारा जारी 10-अक्षरीय पहचान। आधार के माध्यम से 10 मिनट में मुफ्त ई-पैन उपलब्ध।"
+    },
+    "who_needs_it": "College students, earning individuals, business owners, and bank account holders needing loan/KCC facilities.",
+    "schemes_jobs_exams_unlocked": [
+      "Kisan Credit Card (KCC)",
+      "PM Mudra Loans",
+      "ITR Filing",
+      "Bank Account opening > ₹50,000 deposits"
+    ],
+    "eligibility": [
+      "Any Indian citizen with an active Aadhaar card linked to a mobile phone."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Aadhaar Card (paperless instant e-KYC)"
+      ],
+      "address_proof": [
+        "Aadhaar Card auto-sync"
+      ],
+      "age_or_relationship_proof": [
+        "Aadhaar Card (date of birth must be complete: DD/MM/YYYY)"
+      ]
+    },
+    "online_steps": [
+      "Visit incometax.gov.in and click on \"Instant e-PAN\" under Quick Links.",
+      "Click \"Get New e-PAN\", enter your 12-digit Aadhaar number, and confirm consent.",
+      "Enter 6-digit Aadhaar OTP received on registered mobile number.",
+      "Validate demographic details and submit. Download digitally signed PDF e-PAN within 10 minutes."
+    ],
+    "offline_route": {
+      "office_name": "UTIITSL or Protean (NSDL) TIN-Facilitation Centres",
+      "counter_details": "Form 49A physical application submission counter with passport photographs."
+    },
+    "official_fee": "₹0 (100% Free for Instant e-PAN); ₹50 for physical reprint PVC delivery; ₹107 for standard new paper application.",
+    "processing_time": "10 minutes for e-PAN; 10-15 business days for physical card doorstep delivery.",
+    "status_tracking_steps": "Enter Acknowledgement number on tin.tin.nsdl.com/pan/panJSP.html or incometax.gov.in.",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Aadhaar only has Year of Birth instead of full DD/MM/YYYY date.",
+        "fix": "Update complete date of birth in Aadhaar at an ASK centre before generating instant e-PAN."
+      },
+      {
+        "reason": "Aadhaar already linked to an existing PAN card (holding two PANs is illegal with ₹10,000 fine).",
+        "fix": "Apply for reprint or correction of existing PAN instead of generating a new one."
+      }
+    ],
+    "correction_or_lost_doc_process": "Apply for PAN correction or reprint through Protean/UTIITSL portals choosing \"Changes or Correction in existing PAN Data\".",
+    "helpline": "1800-180-1961 (ITD Helpline)",
+    "official_portal_name": "Income Tax e-Filing Portal",
+    "official_url": "https://www.incometax.gov.in",
+    "source_url": "https://incometaxindia.gov.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "passport-service",
+    "slug": "passport-seva-fresh-renewal-tatkal",
+    "name": {
+      "en": "Indian Passport (Fresh, Renewal, Tatkal & Police Verification)",
+      "te": "భారతీయ పాస్‌పోర్ట్ (కొత్తది, పునరుద్ధరణ, తత్కాల్)",
+      "hi": "भारतीय पासपोर्ट (नया, नवीनीकरण, तत्काल एवं पुलिस सत्यापन)"
+    },
+    "category": "Utilities & Passports",
+    "summary": {
+      "en": "Official sovereign travel document and ultimate citizenship proof issued by the Ministry of External Affairs (CPV Division).",
+      "te": "విదేశీ ప్రయాణం మరియు అత్యున్నత పౌరసత్వ ధ్రువీకరణ కోసం కేంద్ర విదేశాంగ మంత్రిత్వ శాఖ ఇచ్చే పాస్‌పోర్ట్.",
+      "hi": "विदेश यात्रा और अंतरराष्ट्रीय नागरिकता प्रमाण के लिए विदेश मंत्रालय द्वारा जारी किया जाने वाला आधिकारिक दस्तावेज।"
+    },
+    "who_needs_it": "Students going abroad for studies, professionals, pilgrims, and job seekers.",
+    "schemes_jobs_exams_unlocked": [
+      "International Scholarships (Chevening, Fulbright, DAAD)",
+      "Overseas employment",
+      "Foreign universities"
+    ],
+    "eligibility": [
+      "Indian citizen with no criminal charges or non-bailable warrants pending in courts."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Aadhaar Card",
+        "Voter ID",
+        "PAN Card"
+      ],
+      "address_proof": [
+        "Aadhaar Card",
+        "Active Bank Passbook with photo & branch seal",
+        "Electricity Bill"
+      ],
+      "age_or_relationship_proof": [
+        "Birth Certificate (mandatory for all born after 26/01/1989)",
+        "School Leaving Certificate (for Non-ECR proof)"
+      ]
+    },
+    "online_steps": [
+      "Register on official portal: passportindia.gov.in (never use third-party broker websites).",
+      "Fill Application Form for Fresh or Re-issue Passport (Normal or Tatkal).",
+      "Pay official fee online (₹1,500 for normal 36 pages; ₹3,500 for Tatkal) and book appointment at nearest PSK or POPSK.",
+      "Visit PSK on appointment day with original documents for biometric capture, photograph, and document verification.",
+      "Local police station conducts field address verification, after which passport is dispatched via Speed Post."
+    ],
+    "offline_route": {
+      "office_name": "Passport Seva Kendra (PSK) or Post Office Passport Seva Kendra (POPSK)",
+      "counter_details": "Counter A (Biometric/Photo), Counter B (Verification Officer), Counter C (Granting Officer)."
+    },
+    "official_fee": "₹1,500 (Normal 36 pages, 10-year validity); ₹2,000 (60 pages jumbo); ₹3,500 (Tatkal scheme).",
+    "processing_time": "15-20 days (Normal with police verification); 3-5 days (Tatkal scheme).",
+    "status_tracking_steps": "Track file number on passportindia.gov.in/AppOnlineProject/statusTracker/trackStatusInpNew.",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Current address less than 1 year at present location without listing prior addresses.",
+        "fix": "List all residential addresses lived during the past 12 months to avoid police verification adverse report."
+      },
+      {
+        "reason": "Name spelling mismatch between Aadhaar and 10th Standard Board certificate (Non-ECR proof).",
+        "fix": "Align Aadhaar name exactly with Matriculation certificate before booking PSK slot."
+      }
+    ],
+    "correction_or_lost_doc_process": "File police complaint (LDR) for lost passport, then apply for \"Re-issue of Passport due to Lost/Damaged\" on portal.",
+    "helpline": "1800-258-1800 (National Call Centre)",
+    "official_portal_name": "Passport Seva Official Portal (MEA)",
+    "official_url": "https://www.passportindia.gov.in",
+    "source_url": "https://mea.gov.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "driving-licence",
+    "slug": "driving-licence-learners-sarathi-parivahan",
+    "name": {
+      "en": "Driving Licence (Learner Licence LL & Permanent DL)",
+      "te": "డ్రైవింగ్ లైసెన్స్ (లెర్నర్ లైసెన్స్ & శాశ్వత డీఎల్)",
+      "hi": "ड्राइविंग लाइसेंस (लर्निंग एवं स्थायी ड्राइविंग लाइसेंस)"
+    },
+    "category": "Transport",
+    "summary": {
+      "en": "Motor vehicle driving entitlement issued by Ministry of Road Transport and Highways via Sarathi Parivahan portal.",
+      "te": "కేంద్ర రోడ్డు రవాణా మంత్రిత్వ శాఖ సారథి పోర్టల్ ద్వారా జారీ చేసే అధికారిక వాహన డ్రైవింగ్ లైసెన్స్.",
+      "hi": "सड़क परिवहन मंत्रालय द्वारा जारी वाहन चालन अनुमति पत्र एवं आधिकारिक फोटो पहचान पत्र।"
+    },
+    "who_needs_it": "Citizens aged 18+ (or 16+ for gearless 50cc scooters) driving motor vehicles in India.",
+    "schemes_jobs_exams_unlocked": [
+      "Transport/Commercial driver schemes",
+      "Government driver recruitment",
+      "Official photo ID"
+    ],
+    "eligibility": [
+      "Minimum 18 years for light motor vehicles (cars/bikes with gear); physically fit (Form 1 self-declaration)."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Aadhaar Card",
+        "PAN Card",
+        "Voter ID"
+      ],
+      "address_proof": [
+        "Aadhaar Card",
+        "Ration Card",
+        "Electricity Bill"
+      ],
+      "age_or_relationship_proof": [
+        "Birth Certificate",
+        "10th Class Marksheet"
+      ]
+    },
+    "online_steps": [
+      "Visit sarathi.parivahan.gov.in and select your state.",
+      "Click \"Apply for Learner Licence (LL)\" and authenticate via Aadhaar for contact-free home LL test.",
+      "Watch mandatory road safety tutorial video and appear for online LL MCQ test.",
+      "Download instant Learner Licence upon passing. After 30 days, book driving test slot for permanent DL at local RTO."
+    ],
+    "offline_route": {
+      "office_name": "Regional Transport Office (RTO) / Motor Vehicle Inspector Office",
+      "counter_details": "Automated Driving Test Track and biometric thumb impression desk."
+    },
+    "official_fee": "₹150 (LL issue) + ₹50 (LL test) + ₹200 (DL issue) + ₹300 (DL driving test fee).",
+    "processing_time": "Learner Licence is instant; Permanent Smart Card DL dispatched in 7-15 days after driving track test.",
+    "status_tracking_steps": "Enter application number on sarathi.parivahan.gov.in under \"Application Status\".",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Failing parallel parking or gradient stop on automated camera-based driving test track.",
+        "fix": "Practice vehicle track drills and re-book driving test slot after 7 days."
+      }
+    ],
+    "correction_or_lost_doc_process": "Apply for \"Duplicate DL\" online on Sarathi Parivahan with police missing report (NCR) without re-test.",
+    "helpline": "0120-2459169 / helpdesk-sarathi@gov.in",
+    "official_portal_name": "Sarathi Parivahan (MoRTH)",
+    "official_url": "https://sarathi.parivahan.gov.in",
+    "source_url": "https://morth.nic.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "caste-ncl-certificate",
+    "slug": "caste-certificate-sc-st-obc-ncl",
+    "name": {
+      "en": "Caste Certificate (SC/ST/OBC) & Non-Creamy Layer (NCL)",
+      "te": "కుల ధ్రువీకరణ పత్రం (SC/ST/OBC) & నాన్-క్రీమీ లేయర్",
+      "hi": "जाति प्रमाण पत्र एवं गैर-क्रीमी लेयर (ओबीसी-एनसीएल)"
+    },
+    "category": "Revenue & Land",
+    "summary": {
+      "en": "Statutory certificate issued by Tahsildar/Revenue authority certifying reservation category and non-creamy layer economic status.",
+      "te": "రిజర్వేషన్లు, ప్రభుత్వ ఉద్యోగాలు, మరియు జాతీయ స్కాలర్‌షిప్‌ల కోసం తహసీల్దార్ ఇచ్చే అధికారిక కుల పత్రం.",
+      "hi": "सरकारी नौकरियों, जेईई/नीट प्रवेश परीक्षाओं और छात्रवृत्ति में आरक्षण लाभ हेतु अनिवार्य राजस्व प्रमाण पत्र।"
+    },
+    "who_needs_it": "SC, ST, and OBC students and job aspirants claiming reservation in Central/State institutions.",
+    "schemes_jobs_exams_unlocked": [
+      "UPSC CSE",
+      "JEE Main/Advanced",
+      "NEET UG",
+      "Post-Matric Scholarship",
+      "Central University Admissions"
+    ],
+    "eligibility": [
+      "Belonging to a caste listed in the Central or State Gazette list; for OBC-NCL, family income must be below ₹8 Lakh/year."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Aadhaar Card",
+        "Ration Card"
+      ],
+      "address_proof": [
+        "Ration Card",
+        "Voter ID",
+        "Electricity Bill"
+      ],
+      "other_proof": [
+        "Father or sibling caste certificate",
+        "School Transfer Certificate with community entry",
+        "3-year Income Certificate for OBC-NCL"
+      ]
+    },
+    "online_steps": [
+      "Apply online on state citizen portal (e.g. MeeSeva in AP/TS, e-District in UP/Delhi, Aaple Sarkar in MH).",
+      "Upload Aadhaar, school study certificates showing caste, and parents community proof.",
+      "Revenue Inspector (RI) / Village Revenue Officer conducts genealogy verification.",
+      "Tahsildar digitally signs and issues certificate with verifiable barcode."
+    ],
+    "offline_route": {
+      "office_name": "Tahsildar / Taluk Office or MeeSeva / CSC Centre",
+      "counter_details": "Revenue administration citizen service counter."
+    },
+    "official_fee": "₹35 to ₹50 statutory government fee.",
+    "processing_time": "7 to 15 business days.",
+    "status_tracking_steps": "Enter application transaction number on state e-District or MeeSeva portal.",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Using State OBC format for Central institutions (e.g. UPSC, JoSAA, NEET) where Central Format is mandatory.",
+        "fix": "Request Central Format OBC-NCL certificate specifically quoting Central OBC Gazette resolution."
+      },
+      {
+        "reason": "OBC-NCL certificate expired (Central bodies require NCL certificate issued on or after April 1 of financial year).",
+        "fix": "Renew NCL certificate annually in April after financial year closes."
+      }
+    ],
+    "correction_or_lost_doc_process": "Download certified digitally signed copies from DigiLocker or state portal archive using original application number.",
+    "helpline": "1902 (AP) / 1800-599-4455 / State Social Welfare Helpline",
+    "official_portal_name": "National Services / State e-District Portal",
+    "official_url": "https://services.india.gov.in",
+    "source_url": "https://socialjustice.gov.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "ews-certificate",
+    "slug": "economically-weaker-section-ews-certificate",
+    "name": {
+      "en": "EWS Certificate (Economically Weaker Section)",
+      "te": "ఈడబ్ల్యూఎస్ సర్టిఫికేట్ (ఆర్థికంగా వెనుకబడిన వర్గాలు)",
+      "hi": "ईडब्ल्यूएस प्रमाण पत्र (आर्थिक रूप से कमजोर वर्ग)"
+    },
+    "category": "Revenue & Land",
+    "summary": {
+      "en": "Income and Asset Certificate providing 10% reservation in central government jobs and higher educational admissions for general category candidates.",
+      "te": "జనరల్ కేటగిరీ పేద విద్యార్థులు మరియు ఉద్యోగార్థులకు 10% రిజర్వేషన్ కల్పించే ఆదాయ మరియు ఆస్తుల ధ్రువీకరణ పత్రం.",
+      "hi": "सामान्य वर्ग के पात्र अभ्यर्थियों को 10% आरक्षण हेतु अधिकृत आय एवं परिसंपत्ति प्रमाण पत्र।"
+    },
+    "who_needs_it": "General category candidates not covered under SC/ST/OBC with family annual income under ₹8 Lakh.",
+    "schemes_jobs_exams_unlocked": [
+      "UPSC",
+      "SSC CGL",
+      "JEE Main",
+      "NEET UG",
+      "State Government Recruitments"
+    ],
+    "eligibility": [
+      "Gross family annual income below ₹8 Lakh.",
+      "Must NOT own 5 acres or more of agricultural land.",
+      "Must NOT own a residential flat of 1,000 sq ft or above.",
+      "Must NOT own residential plot of 100 sq yards in notified municipalities."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Aadhaar Card",
+        "PAN Card"
+      ],
+      "address_proof": [
+        "Ration Card",
+        "Voter ID",
+        "Electricity Bill"
+      ],
+      "other_proof": [
+        "ITR acknowledgment / Form 16 / Income Certificate",
+        "Land holding documents (Pattadar passbook)",
+        "Property title deed"
+      ]
+    },
+    "online_steps": [
+      "Apply through State e-District / MeeSeva portal selecting \"Income and Asset Certificate for EWS\".",
+      "Upload salary slips, ITR, property ownership affidavits, and family ration card.",
+      "Mandal Revenue Officer / Tehsildar verifies asset limits across rural and urban registries.",
+      "Receive signed Central or State format EWS certificate with digital hologram/QR."
+    ],
+    "offline_route": {
+      "office_name": "Tahsildar / Sub-Divisional Magistrate (SDM) Office",
+      "counter_details": "Executive Magistrate verification chamber."
+    },
+    "official_fee": "₹35 to ₹60.",
+    "processing_time": "10 to 21 working days.",
+    "status_tracking_steps": "Track application number on state citizen portal.",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Certificate issued before 1st April of current financial year rejected during JoSAA/UPSC counselling.",
+        "fix": "Get fresh EWS certificate issued valid for the current financial year based on preceding year income."
+      }
+    ],
+    "correction_or_lost_doc_process": "Re-download verified EWS record via DigiLocker using Revenue Certificate registration ID.",
+    "helpline": "State Revenue Department Helpline",
+    "official_portal_name": "National Government Services Portal",
+    "official_url": "https://services.india.gov.in",
+    "source_url": "https://dopt.gov.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "digilocker-service",
+    "slug": "digilocker-account-setup-and-document-fetch",
+    "name": {
+      "en": "DigiLocker Setup (Govt-Verified Digital Document Wallet)",
+      "te": "డిజిలాకర్ ఖాతా & ధ్రువపత్రాల డౌన్‌లోడ్",
+      "hi": "डिजिलॉकर खाता एवं डिजिटल प्रमाण पत्र फेचिंग"
+    },
+    "category": "Identity & Civil",
+    "summary": {
+      "en": "Digital India initiative providing legally valid electronic documents on par with original physical documents under IT Act 2000.",
+      "te": "కేంద్ర ప్రభుత్వ డిజిటల్ ఇండియా వేదిక. మీ ఆధార్, పాన్, మార్కుల జాబితా మరియు డ్రైవింగ్ లైసెన్స్‌ను చట్టబద్ధంగా ఉచితంగా భద్రపరుచుకోవచ్చు.",
+      "hi": "आईटी एक्ट 2000 के अंतर्गत मूल दस्तावेजों के समतुल्य वैध सरकारी डिजिटल वॉलेट।"
+    },
+    "who_needs_it": "All students appearing for exams, drivers, commuters, and citizens submitting online scheme forms.",
+    "schemes_jobs_exams_unlocked": [
+      "Paperless verification for Passport, UPSC, JoSAA, NEET, and Traffic Police checks"
+    ],
+    "eligibility": [
+      "Any citizen possessing an Aadhaar card linked with active mobile."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Aadhaar Number"
+      ],
+      "address_proof": [
+        "Auto-retrieved from Aadhaar UIDAI cloud"
+      ]
+    },
+    "online_steps": [
+      "Visit digilocker.gov.in or install DigiLocker app from Play Store / App Store.",
+      "Click \"Sign Up\", enter full name as per Aadhaar, date of birth, mobile number, and set a 6-digit security PIN.",
+      "Enter Aadhaar number and verify mobile OTP.",
+      "Search for issuing authority (CBSE, State SSC Board, UIDAI, Income Tax, Transport Department) and fetch 10th marksheet, Driving Licence, and RC."
+    ],
+    "offline_route": {
+      "office_name": "100% Online Digital Service (No offline office visit required)",
+      "counter_details": "Assistance available at nearest Common Services Centre (CSC)."
+    },
+    "official_fee": "₹0 (100% Free citizen service by MeitY, Government of India).",
+    "processing_time": "Instant (under 2 minutes).",
+    "status_tracking_steps": "Issued documents stay permanently saved under \"Issued Documents\" tab.",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Name spelling in certificate issuer records differs from Aadhaar name.",
+        "fix": "Fetch using Roll Number / Registration Number with matching birth year."
+      }
+    ],
+    "correction_or_lost_doc_process": "Delete cached document entry and re-fetch fresh verified electronic copy from database.",
+    "helpline": "support@digitallocker.gov.in",
+    "official_portal_name": "National DigiLocker Portal (MeitY)",
+    "official_url": "https://www.digilocker.gov.in",
+    "source_url": "https://www.meity.gov.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "bank-aadhaar-dbt-seeding",
+    "slug": "npci-aadhaar-bank-account-dbt-seeding",
+    "name": {
+      "en": "Bank-Aadhaar Seeding (NPCI Mapping for Direct Benefit Transfer)",
+      "te": "బ్యాంక్-ఆధార్ సీడింగ్ (ఎన్‌పీసీఐ డీబీటీ మ్యాపింగ్)",
+      "hi": "बैंक-आधार सीडिंग (एनपीसीआई डीबीटी मैपिंग)"
+    },
+    "category": "Financial & Tax",
+    "summary": {
+      "en": "Mandatory linkage of your Aadhaar number to a bank account on the NPCI mapper to receive direct government cash subsidies.",
+      "te": "పీఎం కిసాన్, లడ్లీ బెహనా, తల్లికి వందనం మరియు స్కాలర్‌షిప్‌లు జమ కావడానికి తప్పనిసరి ఎన్‌పీసీఐ ఆధార్ సీడింగ్.",
+      "hi": "सरकारी छात्रवृत्ति एवं पीएम-किसान राशि सीधे बैंक खाते में प्राप्त करने हेतु अनिवार्य एनपीसीआई लिंकिंग।"
+    },
+    "who_needs_it": "All beneficiaries of PM-KISAN, State cash grants, scholarships, and pensions.",
+    "schemes_jobs_exams_unlocked": [
+      "PM-KISAN",
+      "Talliki Vandanam",
+      "Gruha Lakshmi",
+      "Ladli Behna",
+      "NSP Scholarships"
+    ],
+    "eligibility": [
+      "Holder of any active savings or PMJDY Jan Dhan bank account."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Aadhaar Card copy with self-attestation"
+      ],
+      "address_proof": [
+        "Bank Passbook copy showing IFSC & Account number"
+      ]
+    },
+    "online_steps": [
+      "Log into your banks Internet Banking or Mobile App (available on SBI, PNB, Canara, Union Bank, Kotak, HDFC, etc.).",
+      "Navigate to \"Services\" -> \"Aadhaar Seeding / NPCI DBT Linking\".",
+      "Select savings account number and authenticate with Aadhaar OTP.",
+      "Check status on myaadhaar.uidai.gov.in under \"Bank Seeding Status\"."
+    ],
+    "offline_route": {
+      "office_name": "Home Bank Branch or Post Office (IPPB)",
+      "counter_details": "Customer Service Desk: Submit standard \"Application for Linking / Seeding Aadhaar to Bank Account for DBT\"."
+    },
+    "official_fee": "₹0 (100% Free of charge).",
+    "processing_time": "24 to 72 hours for NPCI central server sync.",
+    "status_tracking_steps": "Check status on myaadhaar.uidai.gov.in or dial *99*99*1# from your mobile phone.",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Bank performed simple KYC linking instead of NPCI Direct Benefit Transfer (DBT) Seeding.",
+        "fix": "Specifically request branch manager to submit the \"NPCI Mandate\" flag on Finacle/CBS core banking system."
+      }
+    ],
+    "correction_or_lost_doc_process": "To change DBT receiving bank account, submit fresh NPCI consent form at the preferred new bank.",
+    "helpline": "14443 (NPCI National Helpline) / Branch Helpline",
+    "official_portal_name": "NPCI / UIDAI Portal",
+    "official_url": "https://myaadhaar.uidai.gov.in",
+    "source_url": "https://www.npci.org.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "eshram-card",
+    "slug": "eshram-card-registration-and-benefits",
+    "name": {
+      "en": "e-Shram Card (National Database of Unorganized Workers)",
+      "te": "ఈ-శ్రమ్ కార్డు (అసంఘటిత కార్మికుల రిజిస్ట్రేషన్)",
+      "hi": "ई-श्रम कार्ड (असंगठित कर्मकार राष्ट्रीय डेटाबेस)"
+    },
+    "category": "Business & Labour",
+    "summary": {
+      "en": "Universal Account Number (UAN) for unorganized workers, gig workers, construction labourers, street vendors, and domestic workers.",
+      "te": "కేంద్ర కార్మిక మంత్రిత్వ శాఖ ఇచ్చే 12 అంకెల యూనివర్సల్ అకౌంట్ నంబర్ (UAN). ఉచిత ₹2 లక్షల ప్రమాద బీమా మరియు సంక్షేమ ప్రయోజనాలు లభిస్తాయి.",
+      "hi": "श्रम एवं रोजगार मंत्रालय द्वारा असंगठित कामगारों के लिए जारी 12-अंकीय कार्ड एवं ₹2 लाख दुर्घटना बीमा।"
+    },
+    "who_needs_it": "Unorganized workers aged 16-59 years not covered under EPFO or ESIC.",
+    "schemes_jobs_exams_unlocked": [
+      "PM Suraksha Bima Yojana",
+      "National social security benefits",
+      "Accident relief"
+    ],
+    "eligibility": [
+      "Age between 16 and 59 years; not a member of EPFO/ESIC; not an income tax payer."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Aadhaar Number"
+      ],
+      "address_proof": [
+        "Aadhaar auto-sync"
+      ],
+      "other_proof": [
+        "Active bank account passbook",
+        "Aadhaar-linked active mobile number"
+      ]
+    },
+    "online_steps": [
+      "Visit eshram.gov.in and click \"Register on e-Shram\".",
+      "Enter Aadhaar-linked mobile number and captcha.",
+      "Enter Aadhaar number and OTP to auto-fill personal details.",
+      "Fill occupation code (e.g. agriculture, construction, transport, tailoring) and bank details.",
+      "Download 12-digit UAN e-Shram card immediately."
+    ],
+    "offline_route": {
+      "office_name": "Nearest Common Services Centre (CSC) or State Labour Welfare Office",
+      "counter_details": "Digital Seva operator desk for biometric registration."
+    },
+    "official_fee": "₹0 (100% Free on portal and CSC).",
+    "processing_time": "Instant download.",
+    "status_tracking_steps": "Download card anytime from eshram.gov.in using Aadhaar mobile OTP.",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Worker is registered under EPFO (Provident Fund) by formal employer.",
+        "fix": "e-Shram is strictly for unorganized informal sector workers only."
+      }
+    ],
+    "correction_or_lost_doc_process": "Update profile details (address, bank, occupation) online on eshram.gov.in.",
+    "helpline": "14434 (Toll-Free Labour Helpline)",
+    "official_portal_name": "Ministry of Labour & Employment e-Shram Portal",
+    "official_url": "https://eshram.gov.in",
+    "source_url": "https://labour.gov.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "land-records-service",
+    "slug": "land-records-patta-passbook-ror-1b-pahani",
+    "name": {
+      "en": "Land Records (Pattadar Passbook, RoR 1B, Pahani & 7-12 Extract)",
+      "te": "భూమి హక్కుల పత్రాలు (పట్టాదారు పాస్‌బుక్, RoR 1B, పహాణీ / అడంగల్)",
+      "hi": "भू-अभिलेख (खसरा, खतौनी, 7-12 एवं पट्टा पासबुक)"
+    },
+    "category": "Revenue & Land",
+    "summary": {
+      "en": "Digitized land title and agricultural cultivation records managed by state revenue departments.",
+      "te": "వ్యవసాయ భూమి యాజమాన్యం మరియు సాగు వివరాలను తెలిపే మీభూమి / ధరణి డిజిటల్ రికార్డులు.",
+      "hi": "कृषि भूमि के स्वामित्व और रकबे का आधिकारिक डिजिटल रिकॉर्ड।"
+    },
+    "who_needs_it": "Farmers, land buyers, and applicants for agricultural subsidies and crop loans.",
+    "schemes_jobs_exams_unlocked": [
+      "PM-KISAN",
+      "Annadata Sukhibhava",
+      "Rythu Bharosa",
+      "Kisan Credit Card",
+      "PM Fasal Bima"
+    ],
+    "eligibility": [
+      "Lawful owner or registered cultivator of agricultural or residential land."
+    ],
+    "documents_required": {
+      "identity_proof": [
+        "Aadhaar Card",
+        "Pattadar Passbook Number"
+      ],
+      "address_proof": [
+        "Aadhaar Card / Domicile Certificate"
+      ],
+      "other_proof": [
+        "Survey Number / Sub-division Number",
+        "Registered Sale Deed / Partition Deed"
+      ]
+    },
+    "online_steps": [
+      "Visit state land portal: meebhoomi.ap.gov.in (AP), dharani.telangana.gov.in (TS), bhulekh.up.gov.in (UP), or mahabhulekh.maharashtra.gov.in (MH).",
+      "Select District, Mandal, Village, and enter Survey Number or Khata Number.",
+      "View digitally signed RoR 1B and Pahani/Adangal with digital watermark.",
+      "Download PDF copy for bank loans or PM-KISAN verification."
+    ],
+    "offline_route": {
+      "office_name": "Tahsildar Office / Village Revenue Officer (VRO) / MeeSeva",
+      "counter_details": "Land mutation and certified copy dispatch counter."
+    },
+    "official_fee": "Free to view online; ₹25 to ₹40 for certified physically stamped extract.",
+    "processing_time": "Instant download online; 15-30 days for fresh inheritance mutation.",
+    "status_tracking_steps": "Track mutation status using application number on state revenue portal.",
+    "common_rejection_reasons_and_fixes": [
+      {
+        "reason": "Inherited land still in name of deceased ancestor, causing PM-KISAN rejection.",
+        "fix": "File succession/mutation application with legal heir certificate at Tahsildar office."
+      }
+    ],
+    "correction_or_lost_doc_process": "Lodge survey boundary dispute or Khata correction grievance online on state land portal.",
+    "helpline": "State Land Revenue Grievance Helpline",
+    "official_portal_name": "State Land Records Portal (Meebhoomi / Dharani)",
+    "official_url": "https://meebhoomi.ap.gov.in",
+    "source_url": "https://landrecords.gov.in",
+    "last_verified": "2026-11-20"
+  }
+]

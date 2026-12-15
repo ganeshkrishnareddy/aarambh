@@ -1,4 +1,4 @@
-﻿import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router';
 import type { Lang, Profile, Scheme } from '../data/types';
 import { offlineReply, type Reply } from '../assistant/tools';

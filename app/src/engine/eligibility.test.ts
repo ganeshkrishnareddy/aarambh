@@ -1,4 +1,4 @@
-﻿import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { SCHEMES } from '../data/schemes';
 import { emptyProfile, type Profile, type Scheme } from '../data/types';
 import { matchAll, totals } from './eligibility';

@@ -1,0 +1,470 @@
+[
+  {
+    "id": "aadhaar",
+    "slug": "aadhaar-card-update-and-enrolment",
+    "name": {
+      "en": "Aadhaar Card",
+      "hi": "आधार कार्ड",
+      "te": "ఆధార్ కార్డు",
+      "ta": "ஆதார் அட்டை",
+      "kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ml": "ആധാർ കാർഡ്",
+      "bn": "আধার কার্ড",
+      "mr": "आधार कार्ड",
+      "gu": "આધાર કાર્ડ",
+      "pa": "ਆਧਾਰ ਕਾਰਡ",
+      "or": "ଆଧାର କାର୍ଡ"
+    },
+    "category": "Identity & Address",
+    "summary": {
+      "en": "The 12-digit foundational identity number required for almost all central and state DBT benefits.",
+      "te": "దాదాపు అన్ని ప్రభుత్వ పథకాలు మరియు బ్యాంకింగ్ సేవలకు అవసరమైన 12 అంకెల విశిష్ట గుర్తింపు సంఖ్య.",
+      "hi": "लगभग सभी सरकारी योजनाओं और प्रत्यक्ष लाभ हस्तांतरण (DBT) के लिए अनिवार्य 12-अंकीय पहचान संख्या।"
+    },
+    "why_it_matters": "Needed for almost every scheme. Over 90% of scheme application rejections happen because mobile number is not linked to Aadhaar or demographic details differ from bank accounts.",
+    "schemes_unlocked": [
+      "pm-kisan",
+      "ayushman-pm-jay",
+      "pmay-gramin",
+      "talliki-vandanam",
+      "gruha-lakshmi",
+      "ladli-behna",
+      "majhi-ladki-bahin"
+    ],
+    "steps": [
+      "Locate nearest Aadhaar Seva Kendra or post office via appointments.uidai.gov.in.",
+      "Book slot online or walk in for biometric/mobile number update.",
+      "Fill Form and submit valid Proof of Identity (PoI) and Proof of Address (PoA).",
+      "Provide biometrics (iris + fingerprint) and pay official fee.",
+      "Track update status within 48-72 hours using 14-digit Enrolment ID (EID)."
+    ],
+    "where_to_go_offline": "Aadhaar Seva Kendra (ASK), Head Post Offices, Grama/Ward Sachivalayam or designated bank branches.",
+    "estimated_time": "2 to 7 days for updates; same-day acknowledgment.",
+    "fees": "Free for new enrollment; ₹50 for demographic/address update; ₹100 for biometric update.",
+    "common_mistakes": [
+      "Mobile number inactive: unable to receive Aadhaar OTP for instant e-KYC.",
+      "Name spelling in Aadhaar differs from Bank Passbook or Land records.",
+      "Old childhood photo or expired biometric for children turning 5 or 15."
+    ],
+    "official_link": "https://myaadhaar.uidai.gov.in",
+    "portal_name": "UIDAI myAadhaar Portal",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "pan_card",
+    "slug": "pan-card-free-instant-e-pan",
+    "name": {
+      "en": "PAN Card (Free Instant e-PAN in 10 Mins)",
+      "hi": "पैन कार्ड (10 मिनट में मुफ्त ई-पैन)",
+      "te": "పాన్ కార్డు (10 నిమిషాల్లో ఉచిత ఈ-పాన్)",
+      "ta": "பான் அட்டை",
+      "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್",
+      "ml": "പാൻ കാർഡ്",
+      "bn": "প্যান কার্ড",
+      "mr": "पॅन कार्ड",
+      "gu": "પાન કાર્ડ",
+      "pa": "ਪੈਨ ਕਾਰਡ",
+      "or": "ପାନ କାର୍ଡ"
+    },
+    "category": "Financial & Identity",
+    "summary": {
+      "en": "Permanent Account Number for bank loans, business, KCC, and formal financial transactions. Free instant e-PAN available online.",
+      "te": "బ్యాంకు రుణాలు, వ్యాపారాలు మరియు కేసీసీ కోసం అవసరమైన పన్ను గుర్తింపు కార్డు. ఆధార్ ద్వారా 10 నిమిషాల్లో ఉచితంగా పొందవచ్చు.",
+      "hi": "बैंक ऋण, किसान क्रेडिट कार्ड और वित्तीय लेन-देन के लिए आवश्यक। आधार द्वारा 10 मिनट में मुफ्त उपलब्ध।"
+    },
+    "why_it_matters": "Required for Kisan Credit Card (KCC), PM Mudra business loans, opening full KYC bank accounts, and receiving high-value subsidies.",
+    "schemes_unlocked": [
+      "kisan-credit-card",
+      "pm-mudra",
+      "pm-vishwakarma",
+      "sukanya-samriddhi"
+    ],
+    "steps": [
+      "Visit incometax.gov.in and click on \"Instant e-PAN\" under Quick Links.",
+      "Select \"Get New e-PAN\" and enter your 12-digit Aadhaar number.",
+      "Enter the OTP sent to your Aadhaar-linked mobile phone.",
+      "Confirm the Aadhaar demographic details shown on screen.",
+      "Submit request: your digitally signed PDF e-PAN is generated within 10 minutes for free download."
+    ],
+    "where_to_go_offline": "For physical plastic card, apply at NSDL / UTIITSL centres (₹107 fee).",
+    "estimated_time": "10 minutes online for e-PAN; 10-15 days for physical plastic delivery.",
+    "fees": "₹0 (100% Free for Instant e-PAN); ₹50 for reprint PVC card delivery.",
+    "common_mistakes": [
+      "Aadhaar not linked with mobile: instant e-PAN requires Aadhaar mobile OTP.",
+      "Paying third-party cyber cafes ₹300-500 when official e-PAN is completely free."
+    ],
+    "official_link": "https://www.incometax.gov.in",
+    "portal_name": "Income Tax e-Filing Portal",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "ration_card",
+    "slug": "ration-card-and-rice-card",
+    "name": {
+      "en": "Ration Card / Rice Card / Food Security Card",
+      "hi": "राशन कार्ड / खाद्य सुरक्षा कार्ड",
+      "te": "రేషన్ కార్డు / బియ్యం కార్డు / ఆహార భద్రత కార్డు"
+    },
+    "category": "Food Security & Welfare Tier",
+    "summary": {
+      "en": "Essential proof of family composition and economic tier (BPL / Antyodaya / Priority Household).",
+      "te": "కుటుంబ సభ్యుల వివరాలు మరియు నిరుపేద వర్గీకరణను ధ్రువీకరించే అత్యంత ముఖ్యమైన పత్రం.",
+      "hi": "पारिवारिक सदस्यों और गरीबी रेखा (BPL/NFSA) के प्रमाण हेतु प्राथमिक दस्तावेज।"
+    },
+    "why_it_matters": "Primary gateway for Ayushman Bharat, Dr NTR Vaidya Seva, Deepam 2.0 free LPG, Gruha Lakshmi, and subsidized monthly rations.",
+    "schemes_unlocked": [
+      "ayushman-pm-jay",
+      "dr-ntr-vaidya-seva",
+      "deepam-2-lpg",
+      "pm-ujjwala",
+      "gruha-lakshmi",
+      "talliki-vandanam"
+    ],
+    "steps": [
+      "Submit Form at local Grama/Ward Sachivalayam or MeeSeva / CSC centre.",
+      "Provide Aadhaar cards of all family members, gas consumer number, and electricity bill.",
+      "Village/Ward Revenue Officer conducts door verification of family income and living status.",
+      "E-PDS card is printed or digitized on Food & Civil Supplies portal."
+    ],
+    "where_to_go_offline": "Grama / Ward Sachivalayam, MeeSeva, Tehsil / Taluk Food & Civil Supplies Office.",
+    "estimated_time": "15 to 30 days.",
+    "fees": "Official application charge ₹35 to ₹50 only.",
+    "common_mistakes": [
+      "Newly married spouses or newborn children not added in the database.",
+      "Household members split across multiple cards creating eligibility anomalies."
+    ],
+    "official_link": "https://nfsa.gov.in",
+    "portal_name": "National Food Security Portal (NFSA)",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "bank_account",
+    "slug": "bank-account-jan-dhan-and-aadhaar-dbt-seeding",
+    "name": {
+      "en": "Bank Account & Aadhaar DBT Seeding (NPCI)",
+      "hi": "बैंक खाता और आधार डीबीटी सीडिंग (NPCI)",
+      "te": "బ్యాంక్ ఖాతా & ఆధార్ డీబీటీ లింకింగ్ (NPCI మ్యాపింగ్)"
+    },
+    "category": "Financial Direct Benefit Transfer",
+    "summary": {
+      "en": "Zero-balance Jan Dhan account and mandatory NPCI Aadhaar seeding for receiving government subsidy credits.",
+      "te": "ప్రభుత్వ పథకాల నగదు నేరుగా జమ కావడానికి అవసరమైన జీరో బ్యాలెన్స్ జన్ ధన్ ఖాతా మరియు ఆధార్ ఎన్‌పీసీఐ సీడింగ్.",
+      "hi": "सरकारी लाभ प्राप्त करने हेतु शून्य शेष जन धन खाता एवं आधार एनपीसीआई डायरेक्ट बेनिफिट ट्रांसफर लिंकिंग।"
+    },
+    "why_it_matters": "Without active NPCI Aadhaar DBT mapping, PM-KISAN, Ladli Behna, Talliki Vandanam and scholarship funds bounce back to the treasury.",
+    "schemes_unlocked": [
+      "pm-kisan",
+      "annadata-sukhibhava",
+      "rythu-bharosa",
+      "talliki-vandanam",
+      "ladli-behna",
+      "majhi-ladki-bahin",
+      "gruha-lakshmi"
+    ],
+    "steps": [
+      "Visit nearest bank or Post Payments Bank (IPPB) with Aadhaar and 2 passport photos.",
+      "Fill PMJDY zero-balance account opening form.",
+      "Submit \"Aadhaar Seeding / NPCI Mapping Consent Form\" to the branch manager.",
+      "Verify active DBT status on myaadhaar.uidai.gov.in under \"Bank Seeding Status\"."
+    ],
+    "where_to_go_offline": "Any Public/Private Bank branch, India Post Payments Bank (IPPB), or Bank Mitra CSP kiosk.",
+    "estimated_time": "Same day for account opening; 48-72 hours for NPCI mapping.",
+    "fees": "₹0 (Completely free for Jan Dhan accounts).",
+    "common_mistakes": [
+      "Confusing simple Aadhaar KYC with Aadhaar DBT Seeding: simple link allows withdrawals, but NPCI seeding is required to RECEIVE money.",
+      "Account lying dormant/frozen due to no transactions for 12 months."
+    ],
+    "official_link": "https://pmjdy.gov.in",
+    "portal_name": "PM Jan-Dhan Yojana Portal",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "caste_certificate",
+    "slug": "caste-certificate-sc-st-obc-ews",
+    "name": {
+      "en": "Caste / Community Certificate (SC / ST / OBC / EWS)",
+      "hi": "जाति प्रमाण पत्र (SC / ST / OBC / EWS)",
+      "te": "కుల ధ్రువీకరణ పత్రం (SC / ST / BC / EWS)"
+    },
+    "category": "Affirmative Action & Education",
+    "summary": {
+      "en": "Official revenue document certifying reservation category for scholarships, government jobs, and targeted schemes.",
+      "te": "స్కాలర్‌షిప్‌లు, సంక్షేమ పథకాలు మరియు రిజర్వేషన్ల కోసం తహసీల్దార్ జారీ చేసే కుల ధ్రువీకరణ పత్రం.",
+      "hi": "छात्रवृत्ति, नौकरियों और आरक्षित कल्याणकारी योजनाओं के लिए अनिवार्य।"
+    },
+    "why_it_matters": "Unlocks Post-Matric scholarships, fee reimbursements, Kalyana Lakshmi, and specialized livelihood subsidies.",
+    "schemes_unlocked": [
+      "post-matric-scholarship",
+      "kalyana-lakshmi",
+      "lakshmir-bhandar",
+      "pm-vishwakarma"
+    ],
+    "steps": [
+      "Apply online via state citizen portal (e.g., MeeSeva in AP/TS, e-District in other states).",
+      "Submit school transfer certificate (TC), father/relative caste certificate, and local ration card.",
+      "Village Revenue Officer (VRO) verifies family genealogy.",
+      "Tahsildar digitally signs and issues barcoded permanent caste certificate."
+    ],
+    "where_to_go_offline": "MeeSeva / CSC Centre / Tahsildar Office.",
+    "estimated_time": "7 to 15 days.",
+    "fees": "₹35 to ₹50 statutory citizen service fee.",
+    "common_mistakes": [
+      "Submitting expired temporary certificates when life-long digital caste certificates are required.",
+      "Sub-caste spelling discrepancies with official gazette notified list."
+    ],
+    "official_link": "https://services.india.gov.in",
+    "portal_name": "National Services / State e-District Portal",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "income_certificate",
+    "slug": "income-certificate-tahsildar",
+    "name": {
+      "en": "Income Certificate",
+      "hi": "आय प्रमाण पत्र",
+      "te": "ఆదాయ ధ్రువీకరణ పత్రం"
+    },
+    "category": "Economic Eligibility",
+    "summary": {
+      "en": "Valid proof of total annual family earnings issued by revenue authority (Tahsildar / Revenue Department).",
+      "te": "కుటుంబ వార్షిక ఆదాయాన్ని ధ్రువీకరిస్తూ తహసీల్దార్ ఇచ్చే అధికారిక పత్రం.",
+      "hi": "परिवार की वार्षिक आय प्रमाणित करने वाला आधिकारिक राजस्व दस्तावेज।"
+    },
+    "why_it_matters": "Determines eligibility for scholarships, free hostel facilities, PMAY housing subsidy, and fee waivers.",
+    "schemes_unlocked": [
+      "nsp-central-scholarship",
+      "post-matric-scholarship",
+      "pmay-urban",
+      "majhi-ladki-bahin"
+    ],
+    "steps": [
+      "Submit salary slip, employer certificate, or agricultural income self-declaration.",
+      "Apply at MeeSeva / CSC / e-District kiosk.",
+      "Revenue Inspector conducts local inquiry and submits report to Tahsildar.",
+      "Download digitally signed barcoded certificate online."
+    ],
+    "where_to_go_offline": "Tehsildar Office, MeeSeva, or CSC centre.",
+    "estimated_time": "7 to 10 days.",
+    "fees": "₹35 to ₹50.",
+    "common_mistakes": [
+      "Using an Income Certificate older than 1 year (most schemes require validity within 12 months).",
+      "Declaring individual income instead of comprehensive total family income."
+    ],
+    "official_link": "https://services.india.gov.in",
+    "portal_name": "State e-District / Revenue Portal",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "voter_id",
+    "slug": "voter-id-card-epic-download",
+    "name": {
+      "en": "Voter ID (EPIC Card)",
+      "hi": "मतदाता पहचान पत्र (ईपीआईसी)",
+      "te": "ఓటరు గుర్తింపు కార్డు (ఎపిక్)"
+    },
+    "category": "Electoral & Address Proof",
+    "summary": {
+      "en": "Electors Photo Identity Card issued by Election Commission of India. Serves as verified adult age and local domicile proof.",
+      "te": "భారత ఎన్నికల సంఘం జారీ చేసే వయోజన ఓటరు కార్డు. వయస్సు మరియు నివాస ధ్రువీకరణకు ఉపయోగపడుతుంది.",
+      "hi": "वयस्क नागरिकता, आयु और स्थानीय पते का प्राथमिक संवैधानिक प्रमाण पत्र।"
+    },
+    "why_it_matters": "Acts as independent photo ID for free transport schemes, local state residency verification, and pension claims.",
+    "schemes_unlocked": [
+      "stree-shakti-bus",
+      "ntr-bharosa-pension-oap",
+      "pmay-gramin"
+    ],
+    "steps": [
+      "Visit voters.eci.gov.in or open ECIs Voter Helpline App.",
+      "Fill Form 6 for new voter registration with photo and age proof.",
+      "Booth Level Officer (BLO) performs field verification.",
+      "Download instant digital e-EPIC card and receive PVC card by post."
+    ],
+    "where_to_go_offline": "Local Booth Level Officer (BLO) or Voter Facilitation Centre at Taluk office.",
+    "estimated_time": "15 to 30 days.",
+    "fees": "₹0 (100% Free of charge).",
+    "common_mistakes": [
+      "Address not updated when shifting residence across constituencies."
+    ],
+    "official_link": "https://voters.eci.gov.in",
+    "portal_name": "Election Commission of India Voters Portal",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "birth_certificate",
+    "slug": "birth-certificate-crs-and-municipal",
+    "name": {
+      "en": "Birth Certificate",
+      "hi": "जन्म प्रमाण पत्र",
+      "te": "జనన ధ్రువీకరణ పత్రం"
+    },
+    "category": "Civil Registration",
+    "summary": {
+      "en": "Primary legal proof of date of birth issued by Registrar of Births and Deaths (Municipality or Gram Panchayat).",
+      "te": "పుట్టిన తేదీని చట్టబద్ధంగా ధ్రువీకరించే పురపాలక / గ్రామ పంచాయతీ పత్రం.",
+      "hi": "जन्म तिथि एवं माता-पिता के नाम का वैधानिक नागरिक पंजीकरण दस्तावेज।"
+    },
+    "why_it_matters": "Compulsory for Sukanya Samriddhi Yojana (under 10 years), school admissions, and marriage support schemes.",
+    "schemes_unlocked": [
+      "sukanya-samriddhi",
+      "kalyana-lakshmi",
+      "talliki-vandanam"
+    ],
+    "steps": [
+      "Hospital reports institutional birth directly to the Registrar within 21 days.",
+      "For home births, submit declaration signed by village secretary / ANM.",
+      "Download digitally verified certificate from crsorgi.gov.in or municipal citizen portal."
+    ],
+    "where_to_go_offline": "Gram Panchayat Secretary / Municipal Corporation Birth Registration Desk.",
+    "estimated_time": "7 to 15 days.",
+    "fees": "Free within 21 days of birth; nominal late registration fee of ₹20-50 afterwards.",
+    "common_mistakes": [
+      "Not naming the baby at registration time, requiring a subsequent name-inclusion step."
+    ],
+    "official_link": "https://crsorgi.gov.in",
+    "portal_name": "Civil Registration System (CRS India)",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "disability_certificate",
+    "slug": "disability-certificate-and-udid-card",
+    "name": {
+      "en": "Disability Certificate & UDID Card",
+      "hi": "दिव्यांगता प्रमाण पत्र और यूडीआईडी कार्ड",
+      "te": "సదరం సర్టిఫికెట్ & యుడీఐడీ కార్డ్ (దివ్యాంగులు)"
+    },
+    "category": "Special Assistance & Accessibility",
+    "summary": {
+      "en": "Unique Disability ID (UDID) nationwide card certifying type and percentage of disability for welfare entitlements.",
+      "te": "దివ్యాంగుల సంక్షేమ పథకాలు, పెన్షన్లు మరియు ఉచిత పరికరాల కోసం మెడికల్ బోర్డ్ ఇచ్చే విశిష్ట గుర్తింపు కార్డు.",
+      "hi": "दिव्यांग पेंशन, रियायती यात्रा और उपकरणों हेतु राष्ट्रीय विशिष्ट दिव्यांगता पहचान पत्र।"
+    },
+    "why_it_matters": "Mandatory to claim disability pensions (₹6,000 - ₹15,000/mo in AP), motorized tricycles, and free bus/rail passes.",
+    "schemes_unlocked": [
+      "ntr-bharosa-disability"
+    ],
+    "steps": [
+      "Apply online on swavlambancard.gov.in or book SADAREM slot in AP/Telangana.",
+      "Attend clinical medical board assessment at District Hospital on designated camp date.",
+      "Doctors evaluate disability percentage and sign electronic certificate.",
+      "Download UDID card online or receive laminated card by Speed Post."
+    ],
+    "where_to_go_offline": "District Headquarters Hospital Medical Board / SADAREM Camp.",
+    "estimated_time": "15 to 45 days.",
+    "fees": "₹0 (100% Free of cost).",
+    "common_mistakes": [
+      "Allowing temporary certificates to expire without undergoing regular reassessment."
+    ],
+    "official_link": "https://www.swavlambancard.gov.in",
+    "portal_name": "Unique Disability ID Portal",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "ayushman_card",
+    "slug": "ayushman-card-pmjay-pvc-download",
+    "name": {
+      "en": "Ayushman Card (PM-JAY Gold Card)",
+      "hi": "आयुष्मान कार्ड (गोल्ड कार्ड)",
+      "te": "ఆయుష్మాన్ భారత్ హెల్త్ కార్డు"
+    },
+    "category": "Healthcare Access",
+    "summary": {
+      "en": "Instant PVC identity card ensuring ₹5,00,000 cashless hospital treatment at 29,000+ empanelled hospitals.",
+      "te": "దేశవ్యాప్తంగా నెట్‌వర్క్ ఆసుపత్రులలో ఉచిత నగదు రహిత చికిత్స కోసం ప్రతి లబ్ధిదారుడికి ఇచ్చే ఆరోగ్య కార్డు.",
+      "hi": "अस्पतालों में ₹5 लाख तक के मुफ्त कैशलेस इलाज हेतु ई-कार्ड।"
+    },
+    "why_it_matters": "Eliminates hospital admission delays: presenting the physical or digital card authorizes immediate cashless treatment.",
+    "schemes_unlocked": [
+      "ayushman-pm-jay"
+    ],
+    "steps": [
+      "Open beneficiary.nha.gov.in or download Ayushman Bharat mobile app.",
+      "Enter mobile number and authentication OTP.",
+      "Search family using Aadhaar or Ration Card number.",
+      "Complete instant face-auth or fingerprint e-KYC.",
+      "Download PDF Ayushman Card with QR code in 2 minutes."
+    ],
+    "where_to_go_offline": "Nearest CSC Centre, Village Sachivalayam, or Ayushman Mitra desk at Government Hospitals.",
+    "estimated_time": "Instant (2 to 5 minutes) via smartphone.",
+    "fees": "₹0 (100% Free download and generation).",
+    "common_mistakes": [
+      "Paying unauthorised brokers ₹100-200 for a service provided free by the Government of India."
+    ],
+    "official_link": "https://beneficiary.nha.gov.in",
+    "portal_name": "NHA Beneficiary Portal",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "land_records",
+    "slug": "land-records-patta-passbook-ror-1b-pahani",
+    "name": {
+      "en": "Land Records (Pattadar Passbook / RoR 1B / Pahani / 7-12)",
+      "hi": "भूमि अभिलेख (खसरा / खतौनी / 7-12 / पट्टा पासबुक)",
+      "te": "భూమి రికార్డులు (పట్టాదారు పాస్‌బుక్ / RoR 1B / పహాణీ / అడంగల్)"
+    },
+    "category": "Agriculture & Land Title",
+    "summary": {
+      "en": "Digitized Record of Rights confirming agricultural land ownership, survey numbers, and extents.",
+      "te": "వ్యవసాయ భూమి హక్కులను నిర్ధారించే పట్టాదారు పాస్‌బుక్ మరియు వెబ్‌ల్యాండ్ రికార్డులు.",
+      "hi": "कृषि भूमि के स्वामित्व और रकबे का आधिकारिक डिजिटल रिकॉर्ड।"
+    },
+    "why_it_matters": "Absolute requirement for PM-KISAN, Annadata Sukhibhava, Rythu Bharosa, Crop Insurance, and Kisan Credit Card.",
+    "schemes_unlocked": [
+      "pm-kisan",
+      "annadata-sukhibhava",
+      "rythu-bharosa",
+      "pm-fasal-bima",
+      "kisan-credit-card"
+    ],
+    "steps": [
+      "Visit state revenue portal (e.g., Meebhoomi in AP, Dharani in Telangana, Bhulekh in UP, Mahabhulekh in MH).",
+      "Select District, Mandal, Village, and enter Survey or Khata Number.",
+      "Download digitally signed RoR 1B or Pahani/Adangal copy.",
+      "If discrepancies exist, lodge mutation or grievance at Tahsildar office."
+    ],
+    "where_to_go_offline": "Tahsildar / Taluk Revenue Office or Village Revenue Officer.",
+    "estimated_time": "Instant download online; 15-30 days for fresh mutation passbooks.",
+    "fees": "₹25 to ₹35 for certified signed copy.",
+    "common_mistakes": [
+      "Not updating land mutation after inheritance, leaving the record in deceased ancestors name."
+    ],
+    "official_link": "https://meebhoomi.ap.gov.in",
+    "portal_name": "State Land Records / Meebhoomi / Dharani",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "domicile_certificate",
+    "slug": "domicile-and-residence-certificate",
+    "name": {
+      "en": "Domicile / Residence Certificate",
+      "hi": "निवास / अधिवास प्रमाण पत्र",
+      "te": "స్థానికత / నివాస ధ్రువీకరణ పత్రం"
+    },
+    "category": "State Domicile",
+    "summary": {
+      "en": "Proves continuous residence in a specific state to qualify for state-exclusive welfare benefits and quotas.",
+      "te": "రాష్ట్ర సంక్షేమ పథకాలు మరియు విద్యారంగ కోటాలకు అర్హత సాధించడానికి నివాస ధ్రువీకరణ పత్రం.",
+      "hi": "राज्य की विशेष योजनाओं और आरक्षण का लाभ लेने हेतु मूल निवासी प्रमाण।"
+    },
+    "why_it_matters": "Required for state-exclusive direct cash transfers (Majhi Ladki Bahin, Kalyana Lakshmi, Talliki Vandanam).",
+    "schemes_unlocked": [
+      "majhi-ladki-bahin",
+      "kalyana-lakshmi",
+      "talliki-vandanam"
+    ],
+    "steps": [
+      "Submit proof of 5-10 years continuous residence (utility bills, voter list extract, or school study certificates).",
+      "Apply online on state e-District portal.",
+      "Tahsildar verifies residential continuity and signs certificate."
+    ],
+    "where_to_go_offline": "MeeSeva / CSC / Tehsil Office.",
+    "estimated_time": "7 to 14 days.",
+    "fees": "₹35 to ₹50.",
+    "common_mistakes": [
+      "Interrupted school certificates not covering the minimum statutory year threshold."
+    ],
+    "official_link": "https://services.india.gov.in",
+    "portal_name": "State e-District Portal",
+    "last_verified": "2026-11-20"
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "pan-new-correction",
+    "title": "PAN Card (New Application & Corrections)",
+    "category": "Identity & Certificates",
+    "description": "Assistance for instant e-PAN, physical PAN card delivery, name/DOB/father name corrections, and minor to major status update.",
+    "officialNote": "Filed through authorized NSDL/UTIITSL portals.",
+    "turnaroundTime": "24–48 hours for e-PAN / 7–10 days for Physical Card",
+    "nominalFee": "Minimal Service Charge",
+    "requiredDocuments": [
+      "Aadhaar Card (with mobile linked)",
+      "Passport Photo",
+      "Proof of Date of Birth"
+    ],
+    "popular": true
+  },
+  {
+    "id": "aadhaar-correction-assist",
+    "title": "Aadhaar Demographic Correction & Appointment",
+    "category": "Identity & Certificates",
+    "description": "Guidance and portal filing for address change, document re-validation, e-Aadhaar PDF recovery, and ASK priority appointment booking.",
+    "officialNote": "Note: New Aadhaar creation or biometric fingerprint updates require physical presence at an authorized UIDAI Kendra.",
+    "turnaroundTime": "Same Day Filing & Slot Booking",
+    "nominalFee": "Minimal Facilitation Fee",
+    "requiredDocuments": [
+      "Existing Aadhaar number or slip",
+      "Supporting Address / Identity Proof"
+    ],
+    "popular": true
+  },
+  {
+    "id": "ews-caste-income-cert",
+    "title": "EWS, Caste & Income Certificate Guidance",
+    "category": "Identity & Certificates",
+    "description": "Documentation verification, affidavit draft preparation, and online submission on state portals (MeeSeva / e-District / Edistrict).",
+    "turnaroundTime": "1–3 working days",
+    "nominalFee": "Minimal Facilitation Fee",
+    "requiredDocuments": [
+      "Ration Card / Rice Card",
+      "Salary Slip / Income Proof",
+      "Land Records / Electricity Bill"
+    ],
+    "popular": true
+  },
+  {
+    "id": "voter-driving-license-slot",
+    "title": "Voter ID & Driving Licence (LLR Slot)",
+    "category": "Identity & Certificates",
+    "description": "Form 6 / Form 8 voter addition and address transfer, and Sarathi Parivahan Learner Licence (LLR) online exam slot scheduling.",
+    "turnaroundTime": "Same Day Submission",
+    "nominalFee": "Minimal Service Charge",
+    "requiredDocuments": [
+      "Age Proof (10th marksheet / Birth Cert)",
+      "Current Address Proof",
+      "Passport Photo"
+    ]
+  },
+  {
+    "id": "gst-registration",
+    "title": "New GST Registration",
+    "category": "Business & GST",
+    "description": "End-to-end filing for Proprietorship, Partnership, or Pvt Ltd GSTIN on the official GST portal with zero rejection guarantee on documentation.",
+    "turnaroundTime": "3–5 working days (subject to Tax Officer approval)",
+    "nominalFee": "Minimal Professional Charge",
+    "requiredDocuments": [
+      "PAN Card of Applicant",
+      "Aadhaar Card",
+      "Electricity Bill / Rent Agreement",
+      "Cancelled Cheque / Bank Statement"
+    ],
+    "popular": true
+  },
+  {
+    "id": "gst-return-filing",
+    "title": "GST Monthly / Quarterly Return Filing (GSTR-1 & 3B)",
+    "category": "Business & GST",
+    "description": "Timely Nil return filing, B2B/B2C invoice reconciliation, ITC claim optimization, and penalty avoidance for small businesses.",
+    "turnaroundTime": "Same Day Filing",
+    "nominalFee": "Minimal Monthly / Quarterly Retainer",
+    "requiredDocuments": [
+      "Sales & Purchase Summary",
+      "GST Portal Credentials",
+      "Bank Statement"
+    ]
+  },
+  {
+    "id": "dpiit-startup-recognition",
+    "title": "Startup India (DPIIT) Registration",
+    "category": "Startup & MSME",
+    "description": "Complete documentation and DPIIT portal application to unlock tax exemptions (Section 80-IAC, 56 Angel Tax), seed fund eligibility, and fast-track patents.",
+    "officialNote": "Eligibility: Incorporated as Pvt Ltd, LLP, or Registered Partnership under 10 years old with innovative scalable business model.",
+    "turnaroundTime": "2–4 working days for application dossier",
+    "nominalFee": "Minimal Advisory Fee",
+    "requiredDocuments": [
+      "Certificate of Incorporation",
+      "Company PAN",
+      "Brief Pitch Deck / Innovation Note",
+      "Website or App link (if available)"
+    ],
+    "popular": true
+  },
+  {
+    "id": "udyam-msme-registration",
+    "title": "Udyam (MSME) Registration Certificate",
+    "category": "Startup & MSME",
+    "description": "Instant official MSME certificate generation for priority sector lending, collateral-free loans, and government tender fee exemptions.",
+    "turnaroundTime": "Same Day Dispatch",
+    "nominalFee": "Minimal Facilitation Fee",
+    "requiredDocuments": [
+      "Aadhaar of Proprietor/Partner/Director",
+      "PAN of Enterprise",
+      "Bank Account Details"
+    ]
+  },
+  {
+    "id": "legal-affidavit-drafting",
+    "title": "Affidavits & Declarations Drafting",
+    "category": "Legal Drafts & Affidavits",
+    "description": "Professional legal drafting for Name Correction, DOB Mismatch, Lost Marks Sheet/Certificate, Gap Year, and Address Proof affidavits ready for notary stamp.",
+    "officialNote": "We provide professionally reviewed drafts. Citizens may get it printed on non-judicial e-stamp paper at their local sub-registrar/notary.",
+    "turnaroundTime": "2–4 hours (Digital PDF delivery)",
+    "nominalFee": "Minimal Drafting Charge",
+    "requiredDocuments": [
+      "Details of correction or declaration needed",
+      "Identification document copy"
+    ]
+  },
+  {
+    "id": "rental-lease-deed-draft",
+    "title": "Rental & Commercial Lease Agreement Draft",
+    "category": "Legal Drafts & Affidavits",
+    "description": "Standard customized residential and commercial tenancy draft protecting both tenant and landlord with clear lock-in and notice clauses.",
+    "turnaroundTime": "Within 24 hours",
+    "nominalFee": "Minimal Drafting Charge",
+    "requiredDocuments": [
+      "Landlord & Tenant details",
+      "Property address",
+      "Monthly rent & security deposit terms"
+    ]
+  },
+  {
+    "id": "partnership-mou-draft",
+    "title": "Partnership Deed & Freelance Contract Draft",
+    "category": "Legal Drafts & Affidavits",
+    "description": "Custom legal formats for Partnership Deeds, Freelancer/Vendor Scope of Work Agreements, and Non-Disclosure Agreements (NDA).",
+    "turnaroundTime": "24–48 hours",
+    "nominalFee": "Minimal Drafting Charge",
+    "requiredDocuments": [
+      "Names of Partners / Parties",
+      "Profit sharing ratio / Payment milestones",
+      "Business Scope details"
+    ]
+  }
+]

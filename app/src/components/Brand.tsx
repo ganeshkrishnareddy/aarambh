@@ -1,4 +1,4 @@
-import { Link, NavLink } from 'react-router';
+import { Link, NavLink, useLocation } from 'react-router';
 
 /** The tricolour ribbon from the logo, used as a divider. */
 export function Ribbon({ className = '' }: { className?: string }) {
@@ -11,12 +11,15 @@ export function Ribbon({ className = '' }: { className?: string }) {
 }
 
 const nav = [
-  { to: '/check', label: 'Check my family' },
-  { to: '/schemes', label: 'All schemes' },
-  { to: '/how-we-verify', label: 'How we verify' },
+  { to: '/check', label: 'Check my family', short: 'Check' },
+  { to: '/schemes', label: 'All schemes', short: 'Schemes' },
+  { to: '/documents', label: 'Guides', short: 'Guides', also: ['/services', '/scholarships'] },
+  { to: '/exams', label: 'Exams', short: 'Exams', also: ['/tools'] },
+  { to: '/how-we-verify', label: 'How we verify', short: '' },
 ];
 
 export function Header() {
+  const location = useLocation();
   return (
     <header className="sticky top-0 z-30 border-b border-line/70 bg-paper/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2.5">
@@ -29,7 +32,7 @@ export function Header() {
               key={n.to}
               to={n.to}
               className={({ isActive }) =>
-                `rounded-full px-4 py-2 text-sm font-semibold transition ${isActive ? 'bg-ink text-white' : 'text-ink hover:bg-ink-soft'}`
+                `rounded-full px-3.5 py-2 text-sm font-semibold transition lg:px-4 ${isActive || n.also?.some((p) => location.pathname.startsWith(p)) ? 'bg-ink text-white' : 'text-ink hover:bg-ink-soft'}`
               }
             >
               {n.label}
@@ -43,11 +46,12 @@ export function Header() {
 }
 
 export function MobileNav() {
+  const location = useLocation();
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-3 border-t border-line bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden" aria-label="Quick">
-      {nav.map((n) => (
-        <NavLink key={n.to} to={n.to} className={({ isActive }) => `py-3 text-center text-xs font-bold ${isActive ? 'text-ink' : 'text-muted'}`}>
-          {n.label}
+    <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 border-t border-line bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden" aria-label="Quick">
+      {nav.filter((n) => n.short).map((n) => (
+        <NavLink key={n.to} to={n.to} className={({ isActive }) => `relative py-3.5 text-center text-xs font-bold ${isActive || n.also?.some((p) => location.pathname.startsWith(p)) ? 'text-ink after:absolute after:inset-x-6 after:top-0 after:h-0.5 after:rounded-full after:bg-saffron' : 'text-muted'}`}>
+          {n.short}
         </NavLink>
       ))}
     </nav>
@@ -68,10 +72,11 @@ export function Footer() {
           <p className="mt-1">Never pay an agent and never share an OTP. Aarambh links only to official .gov.in / .nic.in portals.</p>
         </div>
         <div className="text-sm leading-relaxed">
-          <p>Your answers stay on this device. We count page visits to improve the site; we never ask for Aadhaar, phone or bank details.</p>
+          <p>Your answers stay on this device. No login, no trackers, and we never ask for Aadhaar, phone or bank details.</p>
           <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
-            <Link className="underline underline-offset-4 hover:text-white" to="/how-we-verify">How we verify</Link>
-            <Link className="underline underline-offset-4 hover:text-white" to="/schemes">All schemes</Link>
+            {[['/schemes', 'All schemes'], ['/documents', 'Documents'], ['/services', 'Services'], ['/scholarships', 'Scholarships'], ['/exams', 'Exams'], ['/tools/photo-resizer', 'Photo resizer'], ['/how-we-verify', 'How we verify'], ['/about', 'About & privacy']].map(([to, l]) => (
+              <Link key={to} className="underline underline-offset-4 hover:text-white" to={to}>{l}</Link>
+            ))}
           </p>
         </div>
       </div>
