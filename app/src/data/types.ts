@@ -24,8 +24,11 @@ export interface Profile {
   widow: boolean | null;
   disabled: boolean | null;
   schoolChildren: number | null; // children in Class 1–12
+  secondaryChild: boolean | null; // a child in Class 9–12
+  secondaryGirl: boolean | null; // a girl in Class 9–12
   collegeStudent: boolean | null;
-  collegeGirl: boolean | null; // a girl in a degree/diploma course
+  collegeGirl: boolean | null; // a girl in college / degree / diploma
+  technicalGirl: boolean | null; // a girl in a technical (AICTE) degree or diploma
   girlUnder10: boolean | null;
   pregnant: boolean | null; // pregnant woman or baby under 1 year
   youth21to24: boolean | null; // member aged 21–24 not in full-time study/job
@@ -40,7 +43,7 @@ export type Fact = keyof Profile;
 export const emptyProfile = (): Profile => ({
   state: null, area: null, occupations: null, landAcres: null, incomeBand: null, rationCard: null,
   caste: null, womanAdult: null, oldestAge: null, widow: null, disabled: null, schoolChildren: null,
-  collegeStudent: null, collegeGirl: null, girlUnder10: null, pregnant: null, youth21to24: null,
+  secondaryChild: null, secondaryGirl: null, collegeStudent: null, collegeGirl: null, technicalGirl: null, girlUnder10: null, pregnant: null, youth21to24: null,
   incomeTaxPayer: null, govtEmployee: null, noPuccaHouse: null, daughterMarriage: null,
 });
 

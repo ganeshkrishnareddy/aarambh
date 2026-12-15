@@ -62,6 +62,9 @@ export function schemeValue(s: Scheme, p: Profile): { min: number; max: number }
 export function normalize(p: Profile): Profile {
   const q = { ...p };
   if (q.collegeStudent === false && q.collegeGirl === null) q.collegeGirl = false;
+  if (q.collegeGirl === false && q.technicalGirl === null) q.technicalGirl = false;
+  if (q.schoolChildren === 0 && q.secondaryChild === null) q.secondaryChild = false;
+  if (q.secondaryChild === false && q.secondaryGirl === null) q.secondaryGirl = false;
   if (q.occupations && !q.occupations.includes('farmer') && q.landAcres === null) q.landAcres = 0;
   return q;
 }

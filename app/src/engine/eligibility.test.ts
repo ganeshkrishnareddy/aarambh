@@ -1,10 +1,10 @@
-import { describe, expect, it } from 'vitest';
-import schemesJson from '../data/schemes/legacy.json';
+﻿import { describe, expect, it } from 'vitest';
+import { SCHEMES } from '../data/schemes';
 import { emptyProfile, type Profile, type Scheme } from '../data/types';
 import { matchAll, totals } from './eligibility';
 import { nextQuestions } from './questions';
 
-const schemes = schemesJson as Scheme[];
+const schemes: Scheme[] = SCHEMES;
 const profile = (p: Partial<Profile>): Profile => ({ ...emptyProfile(), ...p });
 const byId = (ms: ReturnType<typeof matchAll>, id: string) => ms.find((m) => m.scheme.id === id);
 
@@ -41,7 +41,7 @@ describe('over-counting found in the new example passbook', () => {
   const full = profile({
     state: 'Andhra Pradesh', area: 'rural', occupations: ['farmer'], landAcres: 2, rationCard: 'priority',
     incomeBand: '1l_2.5l', womanAdult: true, oldestAge: 'under60', widow: false, disabled: false,
-    schoolChildren: 2, collegeStudent: false, girlUnder10: false, pregnant: false, youth21to24: false,
+    schoolChildren: 2, secondaryChild: false, collegeStudent: false, girlUnder10: false, pregnant: false, youth21to24: false,
     incomeTaxPayer: false, govtEmployee: false, noPuccaHouse: false, caste: 'OBC', daughterMarriage: false,
   });
 
@@ -60,6 +60,36 @@ describe('over-counting found in the new example passbook', () => {
 
   it('a fully answered family has nothing left "to check"', () => {
     expect(matchAll(schemes, full).filter((m) => m.status === 'likely')).toHaveLength(0);
+  });
+});
+
+describe('all-India data (Dec 2026)', () => {
+  it('every scheme has a unique id and slug, a source and sane amounts', () => {
+    const ids = new Set(schemes.map((s) => s.id));
+    const slugs = new Set(schemes.map((s) => s.slug));
+    expect(ids.size).toBe(schemes.length);
+    expect(slugs.size).toBe(schemes.length);
+    for (const s of schemes) {
+      expect(s.sourceUrl, s.id).toMatch(/^https:\/\//);
+      expect(s.amount.min, s.id).toBeLessThanOrEqual(s.amount.max);
+      if (s.level === 'state') expect(s.state, s.id).toBeTruthy();
+    }
+  });
+
+  it('a Class 9–10 SC child unlocks the pre-matric scholarship', () => {
+    const ms = matchAll(schemes, profile({ schoolChildren: 1, secondaryChild: true, caste: 'SC', incomeBand: '1l_2.5l' }));
+    expect(byId(ms, 'pre-matric-sc')!.status).toBe('eligible');
+  });
+
+  it('West Bengal now shows Annapurna (₹3,000/month), and the old Lakshmir Bhandar link still resolves', async () => {
+    const { schemeBySlug } = await import('../data/schemes');
+    expect(schemeBySlug('lakshmir-bhandar-west-bengal')!.amount.min).toBe(36000);
+  });
+
+  it('a Tamil Nadu college girl gets Pudhumai Penn, not Tamizh Pudhalvan', () => {
+    const ms = matchAll(schemes, profile({ state: 'Tamil Nadu', collegeStudent: true, collegeGirl: true }));
+    expect(byId(ms, 'pudhumai-penn-tn')!.status).toBe('eligible');
+    expect(byId(ms, 'tamizh-pudhalvan-tn')!.status).toBe('no');
   });
 });
 

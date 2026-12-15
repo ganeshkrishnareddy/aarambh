@@ -1,9 +1,15 @@
 import type { Scheme } from './types';
+import { INDIA } from './schemes/india';
 import legacy from './schemes/legacy.json';
 
-export const SCHEMES: Scheme[] = [...(legacy as Scheme[])];
+export const SCHEMES: Scheme[] = [...(legacy as Scheme[]), ...INDIA];
 
-export const schemeBySlug = (slug: string) => SCHEMES.find((s) => s.slug === slug);
+/** Old URLs that moved (kept so links shared from the old site still work). */
+export const SLUG_REDIRECTS: Record<string, string> = {
+  'lakshmir-bhandar-west-bengal': 'annapurna-yojana-west-bengal',
+};
+
+export const schemeBySlug = (slug: string) => SCHEMES.find((s) => s.slug === (SLUG_REDIRECTS[slug] ?? slug));
 export const schemeById = (id: string) => SCHEMES.find((s) => s.id === id);
 
 export const BUCKET_LABEL: Record<Scheme['bucket'], { title: string; short: string }> = {

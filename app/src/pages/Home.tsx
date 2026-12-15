@@ -13,7 +13,7 @@ const EXAMPLE: Profile = {
   ...emptyProfile(),
   state: 'Andhra Pradesh', area: 'rural', occupations: ['farmer'], landAcres: 2, rationCard: 'priority',
   incomeBand: '1l_2.5l', womanAdult: true, oldestAge: 'under60', widow: false, disabled: false,
-  schoolChildren: 2, collegeStudent: false, girlUnder10: false, pregnant: false, youth21to24: false,
+  schoolChildren: 2, secondaryChild: false, collegeStudent: false, girlUnder10: false, pregnant: false, youth21to24: false,
   incomeTaxPayer: false, govtEmployee: false, noPuccaHouse: false, caste: 'OBC', daughterMarriage: false,
 };
 

@@ -76,8 +76,8 @@
     "sourceUrl": "https://pmkisan.gov.in",
     "helpline": "155261 / 011-24300606",
     "paymentNote": "Paid in 3 instalments of ₹2,000 every 4 months. Continuous registration open.",
-    "lastVerified": "2026-11-20",
-    "confidence": "listed"
+    "lastVerified": "2026-12-16",
+    "confidence": "verified"
   },
   {
     "id": "annadata-sukhibhava",
@@ -145,11 +145,11 @@
     ],
     "portalName": "AP Annadata Sukhibhava Portal",
     "officialUrl": "https://annadathasukhibhava.ap.gov.in",
-    "sourceUrl": "https://annadathasukhibhava.ap.gov.in",
+    "sourceUrl": "https://www.thenewsminute.com/andhra-pradesh/andhra-budget-2025-tdp-govt-to-implement-thalliki-vandanam-and-annadata-sukhibhava",
     "helpline": "1902 (AP GSWS Helpline)",
     "paymentNote": "State top-up disbursed alongside seasonal crop preparation windows.",
-    "lastVerified": "2026-11-20",
-    "confidence": "listed"
+    "lastVerified": "2026-12-16",
+    "confidence": "verified"
   },
   {
     "id": "rythu-bharosa",
@@ -746,13 +746,12 @@
     "category": "Women & Child",
     "bucket": "yearly",
     "amount": {
-      "min": 15000,
-      "max": 15000
+      "min": 18000,
+      "max": 18000
     },
-    "amountLabel": "₹1,250 / month = ₹15,000 / year",
+    "amountLabel": "₹1,500 / month = ₹18,000 / year",
     "summary": {
-      "en": "Direct monthly financial assistance of ₹1,250 transferred directly into the bank accounts of married, widowed, and divorced resident women aged 21-60 in Madhya Pradesh.",
-      "hi": "मध्य प्रदेश की 21 से 60 वर्ष की पात्र बहनों को प्रतिमाह ₹1,250 (वार्षिक ₹15,000) की प्रत्यक्ष आर्थिक सहायता।"
+      "en": "Monthly cash support of ₹1,500 for women aged 21 to 60 in Madhya Pradesh from families with low income, paid directly into their own bank account."
     },
     "rules": [
       {
@@ -802,11 +801,11 @@
     ],
     "portalName": "MP Ladli Behna Portal",
     "officialUrl": "https://cmladlibehna.mp.gov.in",
-    "sourceUrl": "https://cmladlibehna.mp.gov.in",
+    "sourceUrl": "https://www.outlookmoney.com/news/ladli-behna-yojana-madhya-pradesh-releases-41st-instalment-of-rs-1500",
     "helpline": "0755-2700800",
-    "paymentNote": "Direct credit on the 10th of every month into beneficiary Aadhaar DBT accounts.",
-    "lastVerified": "2026-11-20",
-    "confidence": "listed"
+    "paymentNote": "Raised from ₹1,250 to ₹1,500 a month from November 2025. Paid monthly by DBT.",
+    "lastVerified": "2026-12-16",
+    "confidence": "verified"
   },
   {
     "id": "majhi-ladki-bahin",
@@ -857,8 +856,9 @@
       }
     ],
     "notEligibleIf": [
-      "Family annual income exceeds ₹2.5 lakh",
-      "Family holds four-wheeler (except tractor)"
+      "Family income above ₹2.5 lakh a year",
+      "Income-tax payer or government employee in the family",
+      "Women getting Namo Shetkari get ₹500 here so the total stays ₹1,500"
     ],
     "documents": [
       "aadhaar",
@@ -877,11 +877,11 @@
     ],
     "portalName": "Nari Shakti Doot / Ladki Bahin Portal",
     "officialUrl": "https://ladakibahin.maharashtra.gov.in",
-    "sourceUrl": "https://ladakibahin.maharashtra.gov.in",
+    "sourceUrl": "https://theprint.in/india/gr-issued-for-ladki-bahin-scheme-annual-family-income-limit-of-beneficiaries-capped-at-2-5l/2153336",
     "helpline": "181",
     "paymentNote": "Paid monthly directly into Aadhaar DBT seeded bank accounts.",
-    "lastVerified": "2026-11-20",
-    "confidence": "listed"
+    "lastVerified": "2026-12-16",
+    "confidence": "verified"
   },
   {
     "id": "gruha-lakshmi",
@@ -951,11 +951,11 @@
     ],
     "portalName": "Karnataka Seva Sindhu Portal",
     "officialUrl": "https://sevasindhugs.karnataka.gov.in",
-    "sourceUrl": "https://karnataka.gov.in",
+    "sourceUrl": "https://thesouthfirst.com/karnataka/karnataka-budget-2026-27-₹28608-crore-for-gruha-lakshmi-₹5300-crore-for-shakti/",
     "helpline": "1902 / 080-22279954",
     "paymentNote": "Disbursed monthly to women designated as head of the family in ration cards.",
-    "lastVerified": "2026-11-20",
-    "confidence": "listed"
+    "lastVerified": "2026-12-16",
+    "confidence": "verified"
   },
   {
     "id": "magalir-urimai",
@@ -1034,24 +1034,22 @@
   },
   {
     "id": "lakshmir-bhandar",
-    "slug": "lakshmir-bhandar-west-bengal",
+    "slug": "annapurna-yojana-west-bengal",
     "name": {
-      "en": "Lakshmir Bhandar (West Bengal)",
-      "bn": "লক্ষ্মীর ভাণ্ডার প্রকল্প",
-      "hi": "लक्ष्मी भंडार योजना (पश्चिम बंगाल)"
+      "en": "Annapurna Yojana (West Bengal)",
+      "bn": "অন্নপূর্ণা যোজনা"
     },
     "level": "state",
     "state": "West Bengal",
     "category": "Women & Child",
     "bucket": "yearly",
     "amount": {
-      "min": 12000,
-      "max": 14400
+      "min": 36000,
+      "max": 36000
     },
-    "amountLabel": "₹1,000 - ₹1,200 / month (₹12,000 - ₹14,400 / yr)",
+    "amountLabel": "₹3,000 / month = ₹36,000 / year",
     "summary": {
-      "en": "Monthly financial assistance to adult female heads of households in West Bengal: ₹1,200/month for SC/ST women and ₹1,000/month for General/OBC women.",
-      "bn": "পশ্চিমবঙ্গের সাধারণ শ্রেণীর মহিলাদের মাসিক ₹১,০০০ এবং তপশিলি জাতি/উপজাতির মহিলাদের মাসিক ₹১,২০০ আর্থিক সহায়তা।"
+      "en": "Monthly cash support of ₹3,000 for women in West Bengal, paid into their bank account. It replaced Lakshmir Bhandar in June 2026; existing Lakshmir Bhandar women are being moved over."
     },
     "rules": [
       {
@@ -1065,34 +1063,40 @@
         "is": true
       },
       {
+        "f": "incomeTaxPayer",
+        "is": false
+      },
+      {
         "f": "govtEmployee",
         "is": false
       }
     ],
     "notEligibleIf": [
-      "Permanent government or municipal employees receiving state pension"
+      "Income-tax payers",
+      "Permanent government employees",
+      "Women below 25 or above 60"
     ],
     "documents": [
       "aadhaar",
       "bank_account",
-      "ration_card",
-      "caste_certificate"
+      "swasthya_sathi"
     ],
     "steps": [
-      "Collect official Lakshmir Bhandar form at Duare Sarkar camp with Swasthya Sathi card.",
-      "Submit Aadhaar copy, bank passbook, and SC/ST certificate if applicable.",
-      "Receive registration SMS with acknowledgement number."
+      "If you already got Lakshmir Bhandar, ask at your Duare Sarkar camp / BDO office whether you were moved to Annapurna automatically.",
+      "New applicants: fill the Annapurna form at the Duare Sarkar camp or BDO / ward office with Aadhaar, an Aadhaar-linked bank account and your Swasthya Sathi card.",
+      "Keep the acknowledgement slip and check that the first ₹3,000 reaches your bank account."
     ],
     "failurePoints": [
-      "Bank passbook single-account not linked to Aadhaar"
+      "Bank account not linked (DBT-seeded) to Aadhaar",
+      "Not enrolled in Swasthya Sathi"
     ],
-    "portalName": "WB Social Security Portal",
-    "officialUrl": "https://socialsecurity.wb.gov.in",
-    "sourceUrl": "https://wb.gov.in",
+    "portalName": "WB Women & Child Development",
+    "officialUrl": "https://wbxpress.com/department/wdswd/",
+    "sourceUrl": "https://newsonair.gov.in/west-bengal-launches-annapurna-yojana-beneficiaries-to-receive-%e2%82%b93000-directly-in-bank-accounts/",
     "helpline": "033-2214-5555 / 1070",
-    "paymentNote": "Disbursed every month; applications taken round the year via Duare Sarkar camps.",
-    "lastVerified": "2026-11-20",
-    "confidence": "listed"
+    "paymentNote": "Launched June 2026. Swasthya Sathi enrolment is reported to be required.",
+    "lastVerified": "2026-12-16",
+    "confidence": "verified"
   },
   {
     "id": "nsp-central-scholarship",
@@ -1177,8 +1181,16 @@
     },
     "rules": [
       {
-        "f": "collegeStudent",
-        "is": true
+        "anyOf": [
+          {
+            "f": "collegeStudent",
+            "is": true
+          },
+          {
+            "f": "secondaryChild",
+            "is": true
+          }
+        ]
       },
       {
         "f": "caste",
@@ -1244,7 +1256,7 @@
     },
     "rules": [
       {
-        "f": "collegeGirl",
+        "f": "technicalGirl",
         "is": true
       },
       {
@@ -1540,11 +1552,11 @@
     ],
     "portalName": "AP GSWS Pension Portal",
     "officialUrl": "https://sspensions.ap.gov.in",
-    "sourceUrl": "https://sspensions.ap.gov.in",
+    "sourceUrl": "https://sspensions.ap.gov.in/",
     "helpline": "1902",
     "paymentNote": "Handed over by Sachivalayam staff or doorstep DBT on the 1st of every month.",
-    "lastVerified": "2026-11-20",
-    "confidence": "listed"
+    "lastVerified": "2026-12-16",
+    "confidence": "verified"
   },
   {
     "id": "ntr-bharosa-disability",
@@ -1598,11 +1610,11 @@
     ],
     "portalName": "AP GSWS Pension Portal",
     "officialUrl": "https://sspensions.ap.gov.in",
-    "sourceUrl": "https://sspensions.ap.gov.in",
+    "sourceUrl": "https://sspensions.ap.gov.in/",
     "helpline": "1902",
     "paymentNote": "Disbursed on the 1st of every month at doorstep.",
-    "lastVerified": "2026-11-20",
-    "confidence": "listed"
+    "lastVerified": "2026-12-16",
+    "confidence": "verified"
   },
   {
     "id": "nsap-pensions",
