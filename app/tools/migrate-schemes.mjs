@@ -40,7 +40,8 @@ const fix = {
   'magalir-urimai': { rules: [st('Tamil Nadu'), woman, { f: 'incomeBand', in: low }, noTax, noGovt] },
   'lakshmir-bhandar': { rules: [st('West Bengal'), woman, noGovt] },
   'nsp-central-scholarship': { rules: [{ f: 'collegeStudent', is: true }, { f: 'incomeBand', in: upto5 }] },
-  'post-matric-scholarship': { rules: [{ anyOf: [{ f: 'collegeStudent', is: true }, { f: 'schoolChildren', min: 1 }] }, { f: 'caste', in: ['SC', 'ST', 'OBC'] }, { f: 'incomeBand', in: low }] },
+  // Post-matric covers Class 11 onwards; we only ask about college, so Class 11–12 is mentioned on the page instead.
+  'post-matric-scholarship': { rules: [{ f: 'collegeStudent', is: true }, { f: 'caste', in: ['SC', 'ST', 'OBC'] }, { f: 'incomeBand', in: low }] },
   'aicte-pragati': { rules: [{ f: 'collegeGirl', is: true }, { f: 'incomeBand', in: upto8 }] },
   'pm-internship-scheme': { rules: [{ f: 'youth21to24', is: true }, { f: 'incomeBand', in: upto8 }, noGovt] },
   'pm-matru-vandana': { rules: [{ f: 'pregnant', is: true }, noGovt] },
@@ -60,7 +61,7 @@ const fix = {
   'pm-mudra': { rules: [occ('business', 'artisan', 'worker')] },
   'pm-vishwakarma': { rules: [occ('artisan'), noGovt] },
   'fishermen-ban-relief': { rules: [st('Andhra Pradesh'), occ('fisherman')] },
-  'pm-surya-ghar': { rules: [], bucket: 'kind' },
+  'pm-surya-ghar': { rules: [], bucket: 'subsidy' },
 };
 
 const schemes = legacy.map((s) => {

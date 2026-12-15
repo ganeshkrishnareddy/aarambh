@@ -55,7 +55,8 @@ export interface Condition {
 }
 export type Rule = Condition | { anyOf: Condition[] };
 
-export type Bucket = 'yearly' | 'once' | 'cover' | 'loan' | 'kind' | 'savings';
+/** subsidy = paid only when you buy/install something and pay the rest yourself; never totalled. */
+export type Bucket = 'yearly' | 'once' | 'cover' | 'loan' | 'kind' | 'savings' | 'subsidy';
 
 export interface Amount {
   min: number;

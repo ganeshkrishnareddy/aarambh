@@ -37,6 +37,32 @@ describe('bugs found on the live site (Dec 2026 audit)', () => {
   });
 });
 
+describe('over-counting found in the new example passbook', () => {
+  const full = profile({
+    state: 'Andhra Pradesh', area: 'rural', occupations: ['farmer'], landAcres: 2, rationCard: 'priority',
+    incomeBand: '1l_2.5l', womanAdult: true, oldestAge: 'under60', widow: false, disabled: false,
+    schoolChildren: 2, collegeStudent: false, girlUnder10: false, pregnant: false, youth21to24: false,
+    incomeTaxPayer: false, govtEmployee: false, noPuccaHouse: false, caste: 'OBC', daughterMarriage: false,
+  });
+
+  it('school children alone do not unlock the post-matric (college) scholarship', () => {
+    expect(byId(matchAll(schemes, full), 'post-matric-scholarship')!.status).toBe('no');
+  });
+
+  it('"no college student" also rules out the girls\' technical scholarship', () => {
+    expect(byId(matchAll(schemes, full), 'aicte-pragati')!.status).toBe('no');
+  });
+
+  it('a solar subsidy is not counted as a free benefit', () => {
+    const t = totals(matchAll(schemes, full));
+    expect(t.kind.sure.max).toBeLessThan(20000);
+  });
+
+  it('a fully answered family has nothing left "to check"', () => {
+    expect(matchAll(schemes, full).filter((m) => m.status === 'likely')).toHaveLength(0);
+  });
+});
+
 describe('engine', () => {
   const apFarmer = profile({
     state: 'Andhra Pradesh', occupations: ['farmer'], landAcres: 2, incomeTaxPayer: false, govtEmployee: false,

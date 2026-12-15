@@ -1177,16 +1177,8 @@
     },
     "rules": [
       {
-        "anyOf": [
-          {
-            "f": "collegeStudent",
-            "is": true
-          },
-          {
-            "f": "schoolChildren",
-            "min": 1
-          }
-        ]
+        "f": "collegeStudent",
+        "is": true
       },
       {
         "f": "caste",
@@ -2167,7 +2159,7 @@
     },
     "level": "central",
     "category": "Housing",
-    "bucket": "kind",
+    "bucket": "subsidy",
     "amount": {
       "min": 30000,
       "max": 78000

@@ -46,6 +46,8 @@ export const QUESTIONS: Question[] = [
     help: 'Enter 0 if you farm someone else\'s land.',
     when: (p) => !!p.occupations?.includes('farmer'),
   },
+  { fact: 'incomeTaxPayer', kind: 'yesno', text: 'Does anyone in the family pay income tax?' },
+  { fact: 'govtEmployee', kind: 'yesno', text: 'Does anyone have a government job or government pension?' },
   {
     fact: 'rationCard', kind: 'single', text: 'What kind of ration card does the family have?',
     options: [
@@ -92,8 +94,6 @@ export const QUESTIONS: Question[] = [
     ],
   },
   { fact: 'daughterMarriage', kind: 'yesno', text: 'Is a daughter (18 or above) getting married this year?' },
-  { fact: 'incomeTaxPayer', kind: 'yesno', text: 'Does anyone in the family pay income tax?' },
-  { fact: 'govtEmployee', kind: 'yesno', text: 'Does anyone have a government job or government pension?' },
 ];
 
 export const questionFor = (f: Fact) => QUESTIONS.find((q) => q.fact === f)!;
@@ -121,11 +121,13 @@ export function stakeOf(fact: Fact, p: Profile, schemes: Scheme[]): { cash: numb
   return { cash, schemes: n, weight };
 }
 
-/** Questions still worth asking, most valuable first. State always comes first. */
+/**
+ * Questions still worth asking, in a natural conversation order (QUESTIONS order), skipping any
+ * question that cannot change this family's result. The order front-loads the facts that confirm
+ * the most common cash schemes, so the total starts moving within the first few answers.
+ */
 export function nextQuestions(p: Profile, schemes: Scheme[]): (Question & { stake: ReturnType<typeof stakeOf> })[] {
-  const open = QUESTIONS.filter((q) => p[q.fact] === null && (!q.when || q.when(p)));
-  return open
+  return QUESTIONS.filter((q) => p[q.fact] === null && (!q.when || q.when(p)))
     .map((q) => ({ ...q, stake: stakeOf(q.fact, p, schemes) }))
-    .filter((q) => q.fact === 'state' || q.stake.schemes > 0)
-    .sort((a, b) => (a.fact === 'state' ? -1 : b.fact === 'state' ? 1 : b.stake.weight - a.stake.weight));
+    .filter((q) => q.fact === 'state' || q.stake.schemes > 0);
 }

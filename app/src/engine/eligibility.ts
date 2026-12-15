@@ -58,7 +58,16 @@ export function schemeValue(s: Scheme, p: Profile): { min: number; max: number }
   return { min: clamp(min * n), max: clamp(max * n) };
 }
 
-export function evaluateScheme(s: Scheme, p: Profile): Match {
+/** Fill in facts that follow logically from other answers, so they are never asked or left "unknown". */
+export function normalize(p: Profile): Profile {
+  const q = { ...p };
+  if (q.collegeStudent === false && q.collegeGirl === null) q.collegeGirl = false;
+  if (q.occupations && !q.occupations.includes('farmer') && q.landAcres === null) q.landAcres = 0;
+  return q;
+}
+
+export function evaluateScheme(s: Scheme, profile: Profile): Match {
+  const p = normalize(profile);
   const checks = s.rules.map((rule) => ({ rule, result: evalRule(rule, p) }));
   // A state scheme also depends on the state being known.
   if (s.level === 'state' && s.state && p.state === null) {
@@ -92,7 +101,7 @@ export interface BucketTotal {
 
 export function totals(matches: Match[]): Record<Bucket, BucketTotal> {
   const t = {} as Record<Bucket, BucketTotal>;
-  for (const b of ['yearly', 'once', 'cover', 'loan', 'kind', 'savings'] as Bucket[]) {
+  for (const b of ['yearly', 'once', 'cover', 'loan', 'kind', 'savings', 'subsidy'] as Bucket[]) {
     t[b] = { sure: { min: 0, max: 0 }, possible: 0, count: 0 };
   }
   for (const m of matches) {
@@ -110,7 +119,7 @@ export function totals(matches: Match[]): Record<Bucket, BucketTotal> {
 }
 
 const statusRank: Record<Status, number> = { eligible: 0, likely: 1, no: 2 };
-const bucketRank: Record<Bucket, number> = { yearly: 0, once: 1, kind: 2, cover: 3, savings: 4, loan: 5 };
+const bucketRank: Record<Bucket, number> = { yearly: 0, once: 1, kind: 2, cover: 3, savings: 4, subsidy: 5, loan: 6 };
 
 /** Eligible first, then likely; within that, direct cash first and higher value first. */
 export function rank(matches: Match[]): Match[] {
