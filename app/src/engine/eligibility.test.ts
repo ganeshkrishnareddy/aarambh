@@ -1,0 +1,93 @@
+import { describe, expect, it } from 'vitest';
+import schemesJson from '../data/schemes/legacy.json';
+import { emptyProfile, type Profile, type Scheme } from '../data/types';
+import { matchAll, totals } from './eligibility';
+import { nextQuestions } from './questions';
+
+const schemes = schemesJson as Scheme[];
+const profile = (p: Partial<Profile>): Profile => ({ ...emptyProfile(), ...p });
+const byId = (ms: ReturnType<typeof matchAll>, id: string) => ms.find((m) => m.scheme.id === id);
+
+describe('bugs found on the live site (Dec 2026 audit)', () => {
+  it('an AP farmer family alone does not get the old-age / widow pension', () => {
+    const ms = matchAll(schemes, profile({ state: 'Andhra Pradesh', occupations: ['farmer'], landAcres: 2, rationCard: 'priority', oldestAge: 'under60', widow: false, disabled: false }));
+    expect(byId(ms, 'ntr-bharosa-pension-oap')!.status).toBe('no');
+    expect(byId(ms, 'nsap-pensions')!.status).toBe('no');
+  });
+
+  it('nothing is assumed: with only state + farmer, the pension is "likely", never "eligible", and adds nothing to the sure total', () => {
+    const ms = matchAll(schemes, profile({ state: 'Andhra Pradesh', occupations: ['farmer'] }));
+    expect(byId(ms, 'ntr-bharosa-pension-oap')!.status).toBe('likely');
+    const t = totals(ms);
+    expect(t.yearly.sure.max).toBe(0); // land, tax status etc. not confirmed yet
+    expect(t.yearly.possible).toBeGreaterThan(0);
+  });
+
+  it('other states\' schemes are never shown, not even as "almost eligible"', () => {
+    const ms = matchAll(schemes, profile({ state: 'Andhra Pradesh' }));
+    expect(byId(ms, 'rythu-bharosa')).toBeUndefined();
+    expect(byId(ms, 'ladli-behna')).toBeUndefined();
+  });
+
+  it('health cover is never added to cash totals', () => {
+    const ms = matchAll(schemes, profile({ state: 'Andhra Pradesh', rationCard: 'priority' }));
+    const t = totals(ms);
+    expect(t.cover.sure.max).toBeGreaterThanOrEqual(2500000);
+    expect(t.yearly.sure.max).toBeLessThan(100000);
+  });
+});
+
+describe('engine', () => {
+  const apFarmer = profile({
+    state: 'Andhra Pradesh', occupations: ['farmer'], landAcres: 2, incomeTaxPayer: false, govtEmployee: false,
+  });
+
+  it('confirms PM-KISAN + Annadata Sukhibhava for a land-owning AP farmer who pays no income tax', () => {
+    const ms = matchAll(schemes, apFarmer);
+    expect(byId(ms, 'pm-kisan')!.status).toBe('eligible');
+    expect(byId(ms, 'annadata-sukhibhava')!.status).toBe('eligible');
+    expect(totals(ms).yearly.sure.min).toBe(20000);
+  });
+
+  it('an income-tax payer is excluded from PM-KISAN', () => {
+    const ms = matchAll(schemes, { ...apFarmer, incomeTaxPayer: true });
+    expect(byId(ms, 'pm-kisan')!.status).toBe('no');
+  });
+
+  it('multiplies per-child and per-acre amounts', () => {
+    const ap = matchAll(schemes, profile({ state: 'Andhra Pradesh', schoolChildren: 2, rationCard: 'priority', incomeTaxPayer: false }));
+    expect(byId(ap, 'talliki-vandanam')!.value.min).toBe(30000);
+    const ts = matchAll(schemes, profile({ state: 'Telangana', occupations: ['farmer'], landAcres: 3 }));
+    expect(byId(ts, 'rythu-bharosa')!.value.min).toBe(36000);
+  });
+
+  it('central pension share is not double counted when the state pension matches', () => {
+    const ms = matchAll(schemes, profile({ state: 'Andhra Pradesh', oldestAge: '70plus', rationCard: 'priority' }));
+    expect(byId(ms, 'ntr-bharosa-pension-oap')!.status).toBe('eligible');
+    expect(byId(ms, 'nsap-pensions')!.coveredBy).toBe('ntr-bharosa-pension-oap');
+  });
+
+  it('all seniors 70+ get Ayushman cover regardless of ration card', () => {
+    const ms = matchAll(schemes, profile({ state: 'Bihar', oldestAge: '70plus', rationCard: 'none' }));
+    expect(byId(ms, 'ayushman-pm-jay')!.status).toBe('eligible');
+  });
+});
+
+describe('adaptive questions', () => {
+  it('asks state first', () => {
+    expect(nextQuestions(emptyProfile(), schemes)[0].fact).toBe('state');
+  });
+
+  it('asks land only for farmers, and stops asking about facts that no longer matter', () => {
+    const qs = nextQuestions(profile({ state: 'Andhra Pradesh', occupations: ['worker'] }), schemes).map((q) => q.fact);
+    expect(qs).not.toContain('landAcres');
+    expect(qs).not.toContain('state');
+    const farmer = nextQuestions(profile({ state: 'Andhra Pradesh', occupations: ['farmer'] }), schemes).map((q) => q.fact);
+    expect(farmer).toContain('landAcres');
+  });
+
+  it('does not ask about the daughter\'s marriage outside Telangana', () => {
+    const qs = nextQuestions(profile({ state: 'Kerala' }), schemes).map((q) => q.fact);
+    expect(qs).not.toContain('daughterMarriage');
+  });
+});

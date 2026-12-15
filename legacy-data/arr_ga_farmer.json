@@ -1,0 +1,244 @@
+[
+  {
+    "id": "farmer",
+    "label": "Farmers",
+    "icon": "🌾",
+    "subtitle": "PM-KISAN, crop insurance & input subsidies",
+    "profile": {
+      "state": "Andhra Pradesh",
+      "area": "rural",
+      "occupations": [
+        "farmer"
+      ],
+      "land_acres": 2,
+      "has_women": true,
+      "has_girls_under_10": false,
+      "girls_under_10_count": 0,
+      "has_school_children": true,
+      "school_children_count": 1,
+      "has_college_students": false,
+      "has_seniors_60_plus": false,
+      "has_disabled_member": false,
+      "has_widow": false,
+      "caste": "OBC",
+      "income_band": "below_1l",
+      "documents_held": [
+        "aadhaar",
+        "land_records",
+        "bank_account",
+        "ration_card"
+      ]
+    }
+  },
+  {
+    "id": "student",
+    "label": "Students",
+    "icon": "🎓",
+    "subtitle": "NSP, fee reimbursement & higher education",
+    "profile": {
+      "state": "Telangana",
+      "area": "urban",
+      "occupations": [
+        "student"
+      ],
+      "land_acres": 0,
+      "has_women": false,
+      "has_girls_under_10": false,
+      "girls_under_10_count": 0,
+      "has_school_children": false,
+      "school_children_count": 0,
+      "has_college_students": true,
+      "has_seniors_60_plus": false,
+      "has_disabled_member": false,
+      "has_widow": false,
+      "caste": "SC",
+      "income_band": "below_1l",
+      "documents_held": [
+        "aadhaar",
+        "bank_account",
+        "caste_certificate",
+        "income_certificate"
+      ]
+    }
+  },
+  {
+    "id": "woman",
+    "label": "Women & Homemakers",
+    "icon": "👩",
+    "subtitle": "Ladki Bahin, DBT support & Sukanya Samriddhi",
+    "profile": {
+      "state": "Maharashtra",
+      "area": "rural",
+      "occupations": [
+        "homemaker"
+      ],
+      "land_acres": 0,
+      "has_women": true,
+      "has_girls_under_10": false,
+      "girls_under_10_count": 0,
+      "has_school_children": true,
+      "school_children_count": 1,
+      "has_college_students": false,
+      "has_seniors_60_plus": false,
+      "has_disabled_member": false,
+      "has_widow": false,
+      "caste": "General",
+      "income_band": "1l_2.5l",
+      "documents_held": [
+        "aadhaar",
+        "bank_account",
+        "ration_card"
+      ]
+    }
+  },
+  {
+    "id": "senior",
+    "label": "Senior Citizens",
+    "icon": "👵",
+    "subtitle": "IGNOAPS monthly pensions & health assistance",
+    "profile": {
+      "state": "Andhra Pradesh",
+      "area": "rural",
+      "occupations": [
+        "senior"
+      ],
+      "land_acres": 0,
+      "has_women": true,
+      "has_girls_under_10": false,
+      "girls_under_10_count": 0,
+      "has_school_children": false,
+      "school_children_count": 0,
+      "has_college_students": false,
+      "has_seniors_60_plus": true,
+      "has_disabled_member": false,
+      "has_widow": true,
+      "caste": "OBC",
+      "income_band": "below_1l",
+      "documents_held": [
+        "aadhaar",
+        "bank_account",
+        "ration_card"
+      ]
+    }
+  },
+  {
+    "id": "worker",
+    "label": "Workers & Labour",
+    "icon": "👷",
+    "subtitle": "e-Shram social security & building worker cover",
+    "profile": {
+      "state": "Karnataka",
+      "area": "urban",
+      "occupations": [
+        "worker"
+      ],
+      "land_acres": 0,
+      "has_women": true,
+      "has_girls_under_10": true,
+      "girls_under_10_count": 1,
+      "has_school_children": false,
+      "school_children_count": 0,
+      "has_college_students": false,
+      "has_seniors_60_plus": false,
+      "has_disabled_member": false,
+      "has_widow": false,
+      "caste": "OBC",
+      "income_band": "below_1l",
+      "documents_held": [
+        "aadhaar",
+        "bank_account",
+        "ration_card"
+      ]
+    }
+  },
+  {
+    "id": "business",
+    "label": "Small Businesses",
+    "icon": "💼",
+    "subtitle": "Mudra collateral-free credit & PM Vishwakarma",
+    "profile": {
+      "state": "Andhra Pradesh",
+      "area": "urban",
+      "occupations": [
+        "business"
+      ],
+      "land_acres": 0,
+      "has_women": true,
+      "has_girls_under_10": false,
+      "girls_under_10_count": 0,
+      "has_school_children": false,
+      "school_children_count": 0,
+      "has_college_students": false,
+      "has_seniors_60_plus": false,
+      "has_disabled_member": false,
+      "has_widow": false,
+      "caste": "General",
+      "income_band": "1l_2.5l",
+      "documents_held": [
+        "aadhaar",
+        "pan_card",
+        "bank_account"
+      ]
+    }
+  },
+  {
+    "id": "disabled",
+    "label": "Persons with Disabilities",
+    "icon": "♿",
+    "subtitle": "UDID pensions, aids & priority assistance",
+    "profile": {
+      "state": "Andhra Pradesh",
+      "area": "rural",
+      "occupations": [
+        "worker"
+      ],
+      "land_acres": 0,
+      "has_women": false,
+      "has_girls_under_10": false,
+      "girls_under_10_count": 0,
+      "has_school_children": false,
+      "school_children_count": 0,
+      "has_college_students": false,
+      "has_seniors_60_plus": false,
+      "has_disabled_member": true,
+      "has_widow": false,
+      "caste": "OBC",
+      "income_band": "below_1l",
+      "documents_held": [
+        "aadhaar",
+        "bank_account",
+        "ration_card"
+      ]
+    }
+  },
+  {
+    "id": "fisherman",
+    "label": "Fishermen & Coastal",
+    "icon": "🎣",
+    "subtitle": "PMMSY seasonal relief & boat modernization",
+    "profile": {
+      "state": "Andhra Pradesh",
+      "area": "rural",
+      "occupations": [
+        "fisherman"
+      ],
+      "land_acres": 0,
+      "has_women": true,
+      "has_girls_under_10": false,
+      "girls_under_10_count": 0,
+      "has_school_children": false,
+      "school_children_count": 0,
+      "has_college_students": false,
+      "has_seniors_60_plus": false,
+      "has_disabled_member": false,
+      "has_widow": false,
+      "caste": "OBC",
+      "income_band": "below_1l",
+      "documents_held": [
+        "aadhaar",
+        "bank_account",
+        "ration_card"
+      ]
+    }
+  }
+]

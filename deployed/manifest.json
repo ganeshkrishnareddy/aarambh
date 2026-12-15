@@ -1,0 +1,16 @@
+{
+  "name": "Aarambh - Government Scheme Checker",
+  "short_name": "Aarambh",
+  "description": "Money-first government scheme checker and step-by-step assistance companion for Indian households.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F2",
+  "theme_color": "#0C5B36",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230C5B36'/><text x='50%' y='68%' font-size='60' font-weight='bold' fill='%23FAF8F2' text-anchor='middle'>आ</text></svg>",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

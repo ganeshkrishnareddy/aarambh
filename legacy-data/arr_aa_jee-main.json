@@ -1,0 +1,576 @@
+[
+  {
+    "id": "jee-main",
+    "slug": "jee-main-nta",
+    "name": "JEE Main (Joint Entrance Examination)",
+    "full_form": "Joint Entrance Examination (Main)",
+    "conducting_body": "National Testing Agency (NTA)",
+    "category": "Engineering",
+    "eligibility": {
+      "age_limit": "No upper age limit. Must have passed 10+2 in 2024, 2025 or appearing in 2026.",
+      "attempts_limit": "Maximum 3 consecutive years.",
+      "qualification": "10+2 with Physics, Mathematics, and one of Chemistry/Biology/Biotechnology.",
+      "relaxations": "75% marks in 12th board (65% for SC/ST) required for NIT/IIIT/CFTI admission."
+    },
+    "pattern_and_syllabus": "Computer Based Test (CBT). Paper 1 for B.Tech: Physics (100 marks), Chemistry (100 marks), Math (100 marks). Total 300 marks. +4 for correct, -1 for incorrect.",
+    "dates_calendar": {
+      "notification_date": "October 2025",
+      "application_deadline": "November 2025",
+      "exam_date": "Session 1: Jan 2026; Session 2: April 2026",
+      "result_date": "February 2026 & April 2026"
+    },
+    "how_to_apply_steps": [
+      "Register on jeemain.nta.nic.in with Aadhaar / ABC ID / DigiLocker login.",
+      "Fill examination city choices (4 choices), paper preferences, and academic marks.",
+      "Upload recent photograph (10-200 KB) and signature (4-30 KB).",
+      "Pay online fee (₹1,000 for Gen Boys; ₹800 for Gen Girls; ₹500 for SC/ST/PwD/Third Gender)."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "10th_marksheet",
+      "12th_marksheet",
+      "category_certificate_if_applicable",
+      "scanned_photo_signature"
+    ],
+    "application_fee": "₹1,000 (General/OBC Male), ₹800 (Female), ₹500 (SC/ST/PwD)",
+    "official_free_prep_resources": [
+      {
+        "title": "NTA Official Mock Tests (National Test Abhyas)",
+        "url": "https://nta.ac.in/abhyas"
+      },
+      {
+        "title": "Official Previous Year Question Papers with Answer Keys",
+        "url": "https://jeemain.nta.nic.in"
+      }
+    ],
+    "counselling_process": "Conducted through JoSAA (Joint Seat Allocation Authority) across 6 centralized online rounds for 32 NITs, 26 IIITs, and 38 CFTIs.",
+    "helpline": "011-40759000 / 011-69227700 / jeemain@nta.ac.in",
+    "official_url": "https://jeemain.nta.nic.in",
+    "source_url": "https://nta.ac.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "neet-ug",
+    "slug": "neet-ug-medical",
+    "name": "NEET UG (National Eligibility cum Entrance Test)",
+    "full_form": "National Eligibility cum Entrance Test (Undergraduate)",
+    "conducting_body": "National Testing Agency (NTA) / NMC",
+    "category": "Medical",
+    "eligibility": {
+      "age_limit": "Completed minimum 17 years at the time of admission. No upper age limit.",
+      "attempts_limit": "No limit on number of attempts.",
+      "qualification": "Passed 10+2 with Physics, Chemistry, Biology/Biotechnology and English.",
+      "relaxations": "Minimum 50% aggregate in PCB (40% for SC/ST/OBC; 45% for PwD)."
+    },
+    "pattern_and_syllabus": "Pen & Paper (OMR). 200 questions (attempt 180). Physics (180 marks), Chemistry (180 marks), Biology (Botany + Zoology: 360 marks). Total 720 marks. +4 for correct, -1 for negative.",
+    "dates_calendar": {
+      "notification_date": "February 2026",
+      "application_deadline": "March 2026",
+      "exam_date": "First Sunday of May 2026",
+      "result_date": "June 2026"
+    },
+    "how_to_apply_steps": [
+      "Register on exams.nta.ac.in/NEET with Aadhaar authentication.",
+      "Fill personal details, permanent address, state of eligibility for 85% state quota.",
+      "Upload postcard photograph, passport photo, signature, and left/right-hand fingers and thumb impression.",
+      "Pay online examination fee."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "scanned_passport_photo",
+      "postcard_photo",
+      "finger_thumb_impressions",
+      "10th_certificate"
+    ],
+    "application_fee": "₹1,700 (General), ₹1,600 (General-EWS/OBC-NCL), ₹1,000 (SC/ST/PwD)",
+    "official_free_prep_resources": [
+      {
+        "title": "NCERT Official Digital Textbooks (Class 11 & 12 PCB)",
+        "url": "https://ncert.nic.in/textbook.php"
+      },
+      {
+        "title": "NTA Official Mock Question Bank",
+        "url": "https://nta.ac.in"
+      }
+    ],
+    "counselling_process": "15% All India Quota, Deemed, and Central Universities counselling conducted by MCC (mcc.nic.in); 85% State Quota counselling conducted by respective state DME/DHFWS portals.",
+    "helpline": "011-40759000 / neet@nta.ac.in",
+    "official_url": "https://exams.nta.ac.in/NEET",
+    "source_url": "https://mcc.nic.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "upsc-cse",
+    "slug": "upsc-civil-services-examination-ias-ips",
+    "name": "UPSC Civil Services Examination (IAS, IPS, IFS, IRS)",
+    "full_form": "Union Public Service Commission Civil Services Examination",
+    "conducting_body": "Union Public Service Commission (UPSC)",
+    "category": "Civil Services",
+    "eligibility": {
+      "age_limit": "21 to 32 years as on 1st August of exam year. Relaxed by 3 yrs for OBC (35 yrs) and 5 yrs for SC/ST (37 yrs).",
+      "attempts_limit": "6 attempts for General/EWS; 9 attempts for OBC; Unlimited for SC/ST until age limit.",
+      "qualification": "Graduate degree from any recognized Indian university.",
+      "relaxations": "Ex-servicemen and benchmark disability candidates get up to 10 years age relaxation."
+    },
+    "pattern_and_syllabus": "Stage 1: Prelims (GS 1 200 marks + CSAT 200 marks qualifying 33%). Stage 2: Mains (9 papers descriptive, 1750 marks). Stage 3: Personality Test (Interview, 275 marks). Grand Total = 2,025 marks.",
+    "dates_calendar": {
+      "notification_date": "February 2026",
+      "application_deadline": "March 2026",
+      "exam_date": "Prelims: May 2026; Mains: September 2026",
+      "result_date": "Final Results: April/May 2027"
+    },
+    "how_to_apply_steps": [
+      "Complete One Time Registration (OTR) on upsc.gov.in / upsconline.nic.in.",
+      "Fill Civil Services (Preliminary) Examination application form.",
+      "Select exam centre for Prelims and optional subject for Mains.",
+      "Pay fee online (Female, SC, ST, and PwD candidates exempt from payment)."
+    ],
+    "documents_required": [
+      "government_photo_id (Aadhaar/Voter/Passport)",
+      "graduation_degree_or_provisional",
+      "caste_ncl_ews_certificate_if_applicable"
+    ],
+    "application_fee": "₹100 (General/OBC Male); Female/SC/ST/PwD candidates pay ₹0 (100% Exempt)",
+    "official_free_prep_resources": [
+      {
+        "title": "UPSC Official Previous 10 Years Question Papers with Official Answer Keys",
+        "url": "https://upsc.gov.in/examinations/previous-question-papers"
+      },
+      {
+        "title": "NCERT Official Foundational Books (History, Polity, Geography, Economy)",
+        "url": "https://ncert.nic.in"
+      }
+    ],
+    "counselling_process": "Service allocation (IAS/IPS/IFS/Central Services Group A) conducted by DoPT based on final composite merit rank and candidate submitted cadre/service preferences.",
+    "helpline": "011-23385271 / 011-23381125 / feedback-upsc@gov.in",
+    "official_url": "https://upsc.gov.in",
+    "source_url": "https://upsc.gov.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "ssc-cgl",
+    "slug": "ssc-cgl-combined-graduate-level",
+    "name": "SSC CGL (Combined Graduate Level Examination)",
+    "full_form": "Staff Selection Commission Combined Graduate Level",
+    "conducting_body": "Staff Selection Commission (SSC)",
+    "category": "Civil Services",
+    "eligibility": {
+      "age_limit": "18-27 / 18-30 / 18-32 years depending on specific post group. Normal relaxation for OBC (3 yrs), SC/ST (5 yrs).",
+      "attempts_limit": "No attempt limit up to upper age ceiling.",
+      "qualification": "Bachelors degree from a recognized university.",
+      "relaxations": "Age relaxations as per Central Government civil service rules."
+    },
+    "pattern_and_syllabus": "Tier 1: Computer Based Exam (General Intelligence, General Awareness, Quantitative Aptitude, English Comprehension - 200 marks, qualifying). Tier 2: Mathematical Abilities, Reasoning, English, General Awareness, Computer Knowledge test, and Data Entry Speed Test.",
+    "dates_calendar": {
+      "notification_date": "June 2026",
+      "application_deadline": "July 2026",
+      "exam_date": "Tier 1: Sept-Oct 2026; Tier 2: December 2026",
+      "result_date": "Early 2027"
+    },
+    "how_to_apply_steps": [
+      "Register on the new SSC one-time portal: ssc.gov.in.",
+      "Complete live webcam/mobile photograph capture (no old uploaded photo accepted).",
+      "Choose 3 examination cities within same region and submit educational qualification.",
+      "Pay online fee or check fee exemption."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "graduation_degree",
+      "scanned_signature",
+      "category_certificate"
+    ],
+    "application_fee": "₹100 (Gen/OBC Male); Women, SC, ST, ESM, and PwD candidates pay ₹0",
+    "official_free_prep_resources": [
+      {
+        "title": "SSC Official Previous Question Papers and Answer Keys",
+        "url": "https://ssc.gov.in"
+      }
+    ],
+    "counselling_process": "Post preference submission online, followed by Central Departmental physical document verification and medical testing.",
+    "helpline": "1800-309-3063 (SSC Toll-Free)",
+    "official_url": "https://ssc.gov.in",
+    "source_url": "https://ssc.gov.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "gate",
+    "slug": "gate-engineering-psu",
+    "name": "GATE (Graduate Aptitude Test in Engineering)",
+    "full_form": "Graduate Aptitude Test in Engineering",
+    "conducting_body": "IITs (IISc & IIT Roorkee / IIT Bombay / IIT Delhi)",
+    "category": "Engineering",
+    "eligibility": {
+      "age_limit": "No age limit.",
+      "attempts_limit": "No attempt limit.",
+      "qualification": "B.E. / B.Tech / B.Arch / B.Pharm or 3rd/4th year undergraduate students, or Master degree holders.",
+      "relaxations": "No minimum percentage required to appear in GATE examination."
+    },
+    "pattern_and_syllabus": "CBT 3 hours. 65 questions (100 marks). 10 General Aptitude + 55 Subject specific. Multiple Choice (MCQ), Multiple Select (MSQ), and Numerical Answer Type (NAT). Valid for 3 years.",
+    "dates_calendar": {
+      "notification_date": "August 2025",
+      "application_deadline": "September/October 2025",
+      "exam_date": "First two weekends of February 2026",
+      "result_date": "March 2026"
+    },
+    "how_to_apply_steps": [
+      "Apply online through GOAPS (GATE Online Application Processing System).",
+      "Choose test papers (up to 2 combination allowed) and exam city preferences.",
+      "Upload photo, signature, qualifying degree/certificate and category document.",
+      "Pay online registration fee via net banking/UPI."
+    ],
+    "documents_required": [
+      "aadhaar_or_passport",
+      "degree_certificate_or_college_id",
+      "photo_and_signature",
+      "category_ews_pwd_certificate"
+    ],
+    "application_fee": "₹1,800 (Regular Male); ₹900 (Female / SC / ST / PwD)",
+    "official_free_prep_resources": [
+      {
+        "title": "NPTEL Official Video Lectures (IIT Faculty)",
+        "url": "https://nptel.ac.in"
+      },
+      {
+        "title": "GATE Official Previous Year Master Question Papers & Answer Keys",
+        "url": "https://gate.iitr.ac.in"
+      }
+    ],
+    "counselling_process": "M.Tech admissions through COAP (IITs) and CCMT (NITs/IIITs); direct recruitment to Maharatna/Navratna PSUs (ONGC, IOCL, NTPC, BHEL, PowerGrid, BARC) based on GATE score.",
+    "helpline": "01332-284531 / gate@iitr.ac.in",
+    "official_url": "https://gate.iitr.ac.in",
+    "source_url": "https://gate.iisc.ac.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "cat",
+    "slug": "cat-iim-mba",
+    "name": "CAT (Common Admission Test - IIMs & Top B-Schools)",
+    "full_form": "Common Admission Test",
+    "conducting_body": "Indian Institutes of Management (IIMs)",
+    "category": "Law & Management",
+    "eligibility": {
+      "age_limit": "No age limit.",
+      "attempts_limit": "No attempt limit.",
+      "qualification": "Bachelors degree with at least 50% marks or equivalent CGPA (45% for SC, ST and PwD). Final year students also eligible.",
+      "relaxations": "5% marks relaxation for SC, ST, and PwD candidates."
+    },
+    "pattern_and_syllabus": "Computer Based Test (120 minutes). 3 Sections of 40 mins each: VARC (24 Qs), DILR (20 Qs), and Quantitative Aptitude (22 Qs). Total 66 Questions. +3 for correct, -1 for MCQ negative.",
+    "dates_calendar": {
+      "notification_date": "July 2025",
+      "application_deadline": "September 2025",
+      "exam_date": "Last Sunday of November 2025/2026",
+      "result_date": "First week of January 2026"
+    },
+    "how_to_apply_steps": [
+      "Register on iimcat.ac.in using personal email and mobile number.",
+      "Fill academic profile (Class 10, 12, Bachelor, Master/Professional).",
+      "Select IIM programmes and interview cities (select all 21 IIMs at no extra charge).",
+      "Pay application fee through online payment gateway."
+    ],
+    "documents_required": [
+      "government_photo_id",
+      "graduation_marksheet",
+      "passport_photograph_signature",
+      "nc_obc_ews_sc_st_certificate"
+    ],
+    "application_fee": "₹2,500 (General / EWS / OBC-NCL); ₹1,250 (SC / ST / PwD)",
+    "official_free_prep_resources": [
+      {
+        "title": "IIM Official CAT Mock Test & Tutorial",
+        "url": "https://iimcat.ac.in"
+      },
+      {
+        "title": "Official Previous Year Question Papers with Solution Key",
+        "url": "https://iimcat.ac.in"
+      }
+    ],
+    "counselling_process": "Independent WAT-PI (Written Ability Test & Personal Interview) shortlist by individual IIMs (IIM Ahmedabad, Bangalore, Calcutta, Lucknow, Kozhikode, Indore, CAP round for new IIMs).",
+    "helpline": "1800-210-8720 / cathelpdesk@iimcat.co.in",
+    "official_url": "https://iimcat.ac.in",
+    "source_url": "https://iimcat.ac.in",
+    "last_verified": "2026-11-20"
+  },
+  {
+    "id": "rrb-ntpc",
+    "slug": "rrb-ntpc-railway-recruitment-board",
+    "name": "RRB NTPC (Graduate & Undergraduate Posts - Indian Railways)",
+    "full_form": "Railway Recruitment Boards Non-Technical Popular Categories",
+    "conducting_body": "Railway Recruitment Control Board (RRB / Ministry of Railways)",
+    "category": "Banking & Railways",
+    "eligibility": {
+      "age_limit": "18 to 33 years for 12th level posts; 18 to 36 years for Graduate posts. Relaxations: OBC +3 yrs, SC/ST +5 yrs.",
+      "attempts_limit": "No attempt limit.",
+      "qualification": "10+2 passed for Junior Clerk/Typist/Train Clerk; Any Bachelor Degree for Station Master, Goods Train Manager, Senior Clerk.",
+      "relaxations": "Age relaxations extended for candidates affected by COVID gaps as per Ministry of Railways gazette."
+    },
+    "pattern_and_syllabus": "CBT-1 (100 Qs / 90 mins: General Awareness 40, Mathematics 30, General Intelligence & Reasoning 30). CBT-2 (120 Qs: GA 50, Math 35, Reasoning 35). Followed by CBAT (Aptitude Test for Station Master) and Typing Skill Test.",
+    "dates_calendar": {
+      "notification_date": "September 2024 / Ongoing Cycle",
+      "application_deadline": "October 2024",
+      "exam_date": "CBT 1: Dec 2024 - March 2025; CBT 2: June 2025; Upcoming Mega Cycle: Mid-2026",
+      "result_date": "Rolling zonal releases on official RRB portals"
+    },
+    "how_to_apply_steps": [
+      "Create account on the centralized Indian Railways recruitment portal: rrbapply.gov.in.",
+      "Select your designated RRB zone (e.g. RRB Secunderabad, Chennai, Mumbai, Kolkata).",
+      "Fill post preferences and upload scanned photo, signature, and category certificate.",
+      "Pay exam fee (partial refund credited back to bank account upon appearing in CBT-1)."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "10th_certificate",
+      "12th_or_degree_certificate",
+      "scanned_photo_signature",
+      "caste_certificate"
+    ],
+    "application_fee": "₹500 (General/OBC; ₹400 refunded after CBT-1); ₹250 (SC/ST/Female/EBC; ₹250 full refunded)",
+    "official_free_prep_resources": [
+      {
+        "title": "RRB Official Mock Test Platform for CBT-1",
+        "url": "https://www.rrbapply.gov.in"
+      },
+      {
+        "title": "Official Question Master Papers and Response Keys",
+        "url": "https://indianrailways.gov.in"
+      }
+    ],
+    "counselling_process": "Zonal merit list generation -> Computer Based Aptitude Test / Typing Test -> Document Verification (DV) & Railway Medical Examination (A2, A3, B2 medical fitness standards).",
+    "helpline": "9592-001-188 / 0172-565-3333 / rrb.help@gov.in",
+    "official_url": "https://www.rrbapply.gov.in",
+    "source_url": "https://indianrailways.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "ibps-crp-po-clerk",
+    "slug": "ibps-po-clerk-probationary-officer",
+    "name": "IBPS PO & Clerk (Public Sector Banks Common Recruitment Process)",
+    "full_form": "Institute of Banking Personnel Selection CRP PO/MT & Clerical Cadre",
+    "conducting_body": "Institute of Banking Personnel Selection (IBPS)",
+    "category": "Banking & Railways",
+    "eligibility": {
+      "age_limit": "20 to 30 years for PO; 20 to 28 years for Clerk. Relaxations: OBC 3 yrs (33/31), SC/ST 5 yrs (35/33).",
+      "attempts_limit": "No attempt limit.",
+      "qualification": "A Degree (Graduation) in any discipline from a University recognised by the Govt of India.",
+      "relaxations": "Ex-servicemen, PwD, and widows/divorced women relaxations as per Central Bank guidelines."
+    },
+    "pattern_and_syllabus": "Prelims (100 Qs / 1 hour: English 30, Quantitative Aptitude 35, Reasoning 35). Mains (200 marks objective + 25 marks English descriptive essay/letter for PO). No interview for Clerks; Personal Interview for PO.",
+    "dates_calendar": {
+      "notification_date": "July / August Annually",
+      "application_deadline": "August Annually",
+      "exam_date": "Prelims: August / October; Mains: October / November; Interviews: Jan-Feb",
+      "result_date": "Provisional Allotment: 1st April Annually"
+    },
+    "how_to_apply_steps": [
+      "Register on ibps.in under \"CRP PO/MT\" or \"CRP Clerical\".",
+      "Upload passport photograph, signature, left thumb impression, and handwritten declaration.",
+      "Submit preferred order of 11 Public Sector Banks (PNB, BoB, Canara, Union Bank, etc.).",
+      "Pay application fee through online payment gateway."
+    ],
+    "documents_required": [
+      "graduation_degree",
+      "aadhaar",
+      "handwritten_declaration",
+      "thumb_impression",
+      "caste_ews_certificate"
+    ],
+    "application_fee": "₹850 (General/EWS/OBC); ₹175 (SC/ST/PwD candidates)",
+    "official_free_prep_resources": [
+      {
+        "title": "IBPS Official Pre-Exam Training (PET) Materials for SC/ST/Minority",
+        "url": "https://ibps.in"
+      },
+      {
+        "title": "Official Information Handout & Sample Mock Questions",
+        "url": "https://ibps.in"
+      }
+    ],
+    "counselling_process": "Centralized 100% merit-cum-preference bank allotment on 1st April directly to participating Public Sector Banks.",
+    "helpline": "1800-222-366 / 1800-103-4566 / ibpsho@ibps.in",
+    "official_url": "https://ibps.in",
+    "source_url": "https://ibps.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "upsc-nda-na",
+    "slug": "upsc-nda-na-defence-academy",
+    "name": "UPSC NDA & NA (National Defence Academy & Naval Academy)",
+    "full_form": "National Defence Academy and Naval Academy Examination",
+    "conducting_body": "Union Public Service Commission (UPSC)",
+    "category": "Defence",
+    "eligibility": {
+      "age_limit": "Unmarried male and female candidates born between 16.5 and 19.5 years.",
+      "attempts_limit": "No attempt limit within age bracket.",
+      "qualification": "For Army Wing: 12th Class pass. For Air Force and Navy: 12th Class pass with Physics, Chemistry, and Mathematics.",
+      "relaxations": "Both male and female candidates eligible as per Supreme Court mandate."
+    },
+    "pattern_and_syllabus": "Written Exam (Total 900 Marks): Mathematics (300 Marks, 2.5 hours) + General Ability Test (GAT: 600 Marks - English 200, General Knowledge 400). Followed by SSB Interview (900 Marks, 5 days).",
+    "dates_calendar": {
+      "notification_date": "NDA 1: December (Annual); NDA 2: May (Annual)",
+      "application_deadline": "NDA 1: January; NDA 2: June",
+      "exam_date": "NDA 1: April; NDA 2: September",
+      "result_date": "Written Results within 45 days; Final merit list post SSB & Medicals"
+    },
+    "how_to_apply_steps": [
+      "Log into UPSC One Time Registration (OTR) portal: upsconline.nic.in.",
+      "Fill NDA & NA application and rank services preferences (Army, Navy, Air Force).",
+      "Upload photo and signature, select examination centre.",
+      "Pay ₹100 fee (Female/SC/ST candidates and wards of JCOs/NCOs are 100% fee-exempt)."
+    ],
+    "documents_required": [
+      "aadhaar_or_school_id",
+      "10th_12th_marksheet_or_appearing_proof",
+      "scanned_photo_signature"
+    ],
+    "application_fee": "₹100 (General/OBC Male); Female and SC/ST candidates pay ₹0",
+    "official_free_prep_resources": [
+      {
+        "title": "UPSC Official Previous Year NDA Mathematics & GAT Papers",
+        "url": "https://upsc.gov.in"
+      }
+    ],
+    "counselling_process": "5-Day Services Selection Board (SSB) interview (Screening, Psychology Tests, GTO Outdoor Tasks, Personal Interview, Conference) -> Special Defence Medical Board -> All India Merit joining NDA Khadakwasla.",
+    "helpline": "011-23385271 / feedback-upsc@gov.in",
+    "official_url": "https://upsc.gov.in",
+    "source_url": "https://joinindianarmy.nic.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "ssc-gd-constable",
+    "slug": "ssc-gd-constable-capf-ssf-rifleman",
+    "name": "SSC GD Constable (BSF, CISF, CRPF, ITBP, SSB, SSF & Assam Rifles)",
+    "full_form": "Staff Selection Commission Constable (General Duty)",
+    "conducting_body": "Staff Selection Commission (SSC) & MHA",
+    "category": "Defence",
+    "eligibility": {
+      "age_limit": "18 to 23 years. Upper age relaxed: 3 yrs for OBC (26 yrs), 5 yrs for SC/ST (28 yrs).",
+      "attempts_limit": "No attempt limit.",
+      "qualification": "Matriculation or 10th Class pass from a recognized Board/University.",
+      "relaxations": "Relaxations in Physical Standards (Height & Chest) for candidates from Hill areas, North-East, and ST category."
+    },
+    "pattern_and_syllabus": "Computer Based Examination (CBE): 80 Questions, 160 Marks, 60 minutes. 4 Sections: Reasoning (40m), General Knowledge & Awareness (40m), Elementary Mathematics (40m), English/Hindi (40m). Followed by PST/PET (5 km run in 24 mins for male; 1.6 km in 8.5 mins for female).",
+    "dates_calendar": {
+      "notification_date": "August / September Annually (Latest Mega Cycle: 39,481+ Vacancies)",
+      "application_deadline": "October / November",
+      "exam_date": "Computer Based Exam: January - February 2025/2026",
+      "result_date": "Written Results: April; PET/PST: May-July"
+    },
+    "how_to_apply_steps": [
+      "Register on official SSC portal ssc.gov.in via One Time Registration (OTR).",
+      "Capture live webcam photograph and upload signature.",
+      "Select order of paramilitary force preferences (CISF, BSF, CRPF, SSB, ITBP, AR, SSF).",
+      "Pay online fee (Female, SC, ST, and Ex-Servicemen are 100% fee-exempt)."
+    ],
+    "documents_required": [
+      "10th_pass_certificate",
+      "aadhaar",
+      "domicile_prc_certificate",
+      "caste_certificate"
+    ],
+    "application_fee": "₹100 (General/OBC Male); Women, SC, ST, and ESM candidates pay ₹0",
+    "official_free_prep_resources": [
+      {
+        "title": "SSC GD Official Mock Tests & Multilingual Question Formats (13 Regional Languages)",
+        "url": "https://ssc.gov.in"
+      }
+    ],
+    "counselling_process": "CBE Written Merit -> Physical Efficiency Test (PET) & Physical Standard Test (PST) -> Detailed Medical Examination (DME) -> Final force allotment by Ministry of Home Affairs.",
+    "helpline": "1800-309-3063 (SSC National Helpline)",
+    "official_url": "https://ssc.gov.in",
+    "source_url": "https://mha.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "ugc-net",
+    "slug": "ugc-net-junior-research-fellowship-assistant-professor",
+    "name": "UGC NET & JRF (National Eligibility Test for Professorship & PhD)",
+    "full_form": "University Grants Commission National Eligibility Test",
+    "conducting_body": "National Testing Agency (NTA) on behalf of UGC",
+    "category": "Teaching & Postal",
+    "eligibility": {
+      "age_limit": "For JRF: Maximum 30 years (relaxed by 5 yrs for OBC/SC/ST/Women/Transgender). For Assistant Professor / PhD Admission: No upper age limit.",
+      "attempts_limit": "No attempt limit.",
+      "qualification": "Master degree or equivalent with at least 55% marks (50% for SC/ST/OBC-NCL/PwD/Third Gender). Final year students eligible.",
+      "relaxations": "5% marks relaxation for reserved categories; PhD holders whose master degree completed before 1991 get 5% relaxation."
+    },
+    "pattern_and_syllabus": "Computer Based Test (CBT), 3 hours without break. Paper 1: Teaching & Research Aptitude, Reasoning, ICT, Higher Education (50 Qs, 100 marks). Paper 2: Subject domain chosen from 83 subjects (100 Qs, 200 marks). Total 300 marks. No negative marking.",
+    "dates_calendar": {
+      "notification_date": "Conducted twice a year (June Cycle: March/April; December Cycle: September/October)",
+      "application_deadline": "June Cycle: May; December Cycle: November",
+      "exam_date": "June Cycle: Mid-June; December Cycle: December/January",
+      "result_date": "Results within 3-4 weeks post provisional answer key challenges"
+    },
+    "how_to_apply_steps": [
+      "Register on ugcnet.nta.ac.in using Aadhaar, ABC ID, or Passport.",
+      "Select applied for: JRF & Assistant Professor, Assistant Professor only, or PhD admission.",
+      "Choose subject of Post-Graduation and 4 examination city choices.",
+      "Pay online application fee."
+    ],
+    "documents_required": [
+      "aadhaar",
+      "post_graduation_marksheet_or_bonafide",
+      "scanned_photograph_signature",
+      "category_certificate"
+    ],
+    "application_fee": "₹1,150 (General); ₹600 (General-EWS/OBC-NCL); ₹325 (SC/ST/PwD/Third Gender)",
+    "official_free_prep_resources": [
+      {
+        "title": "UGC NET Official Previous Question Papers and Final Answer Keys",
+        "url": "https://ugcnet.nta.ac.in"
+      },
+      {
+        "title": "SWAYAM & CEC Digital Learning Materials",
+        "url": "https://swayam.gov.in"
+      }
+    ],
+    "counselling_process": "JRF award letter valid for 3 years to initiate monthly doctoral fellowship (₹37,000/month JRF, ₹42,000/month SRF + HRA); Assistant Professor eligibility certificate valid for lifetime across all Indian universities.",
+    "helpline": "011-40759000 / 011-69227700 / ugcnet@nta.ac.in",
+    "official_url": "https://ugcnet.nta.ac.in",
+    "source_url": "https://www.ugc.gov.in",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "clat-law",
+    "slug": "clat-common-law-admission-test-nlu",
+    "name": "CLAT (Common Law Admission Test - 24 National Law Universities)",
+    "full_form": "Common Law Admission Test",
+    "conducting_body": "Consortium of National Law Universities (NLUs)",
+    "category": "Law & Management",
+    "eligibility": {
+      "age_limit": "No upper age limit for either UG or PG CLAT.",
+      "attempts_limit": "No attempt limit.",
+      "qualification": "For UG (5-Yr BA LLB / BBA LLB): 10+2 with minimum 45% marks (40% for SC/ST). For PG (LLM): LLB degree with minimum 50% marks (45% for SC/ST).",
+      "relaxations": "5% marks relaxation for SC and ST candidates."
+    },
+    "pattern_and_syllabus": "Pen & Paper (OMR), 2 hours. 120 comprehension-based questions (120 marks). English Language, Current Affairs including GK, Legal Reasoning, Logical Reasoning, and Quantitative Techniques. +1 for correct, -0.25 for incorrect.",
+    "dates_calendar": {
+      "notification_date": "July Annually",
+      "application_deadline": "October / November Annually",
+      "exam_date": "First Sunday of December Annually",
+      "result_date": "Mid-December Annually"
+    },
+    "how_to_apply_steps": [
+      "Register on consortiumofnlus.ac.in using mobile number and email.",
+      "Fill preference list for 24 National Law Universities (NLSIU Bangalore, NALSAR Hyderabad, WBNUJS Kolkata, etc.).",
+      "Upload 10th and 12th certificates, photo, signature, and category document.",
+      "Pay online registration fee."
+    ],
+    "documents_required": [
+      "aadhaar_or_photo_id",
+      "10th_12th_marksheet",
+      "photograph_signature",
+      "caste_domicile_certificate"
+    ],
+    "application_fee": "₹4,000 (General / OBC / PwD / NRI); ₹3,500 (SC / ST / BPL candidates)",
+    "official_free_prep_resources": [
+      {
+        "title": "Consortium Official Sample Papers & Open Practice Tests",
+        "url": "https://consortiumofnlus.ac.in"
+      }
+    ],
+    "counselling_process": "Centralized 5-Round Online Counselling conducted by Consortium with freeze, float, and exit choices across 24 NLUs.",
+    "helpline": "080-47162020 / clat@consortiumofnlus.ac.in",
+    "official_url": "https://consortiumofnlus.ac.in",
+    "source_url": "https://consortiumofnlus.ac.in",
+    "last_verified": "2026-11-28"
+  }
+]

@@ -1,0 +1,144 @@
+[
+  {
+    "id": "scholarship",
+    "label": {
+      "en": "Apply for College / School Scholarship",
+      "te": "కాలేజీ / పాఠశాల స్కాలర్‌షిప్ కోసం దరఖాస్తు",
+      "hi": "कॉलेज / स्कूल छात्रवृत्ति के लिए आवेदन"
+    },
+    "icon": "🎓",
+    "docsNeeded": {
+      "en": [
+        "Aadhaar Card",
+        "Income Certificate (<1 yr)",
+        "Caste Certificate / EWS",
+        "Bank Account with NPCI DBT mapping",
+        "Previous Marksheet & Bonafide"
+      ],
+      "te": [
+        "ఆధార్ కార్డు",
+        "ఆదాయ ధ్రువీకరణ పత్రం (<1 సం)",
+        "కుల / EWS ధ్రువీకరణ పత్రం",
+        "NPCI డీబీటీ లింక్ అయిన బ్యాంక్ ఖాతా",
+        "మునుపటి మార్కుల జాబితా & బోనఫైడ్"
+      ],
+      "hi": [
+        "आधार कार्ड",
+        "आय प्रमाण पत्र (<1 वर्ष)",
+        "जाति प्रमाण पत्र / ईडब्ल्यूएस",
+        "एनपीसीआई डीबीटी लिंक्ड बैंक खाता",
+        "पिछली अंकतालिका एवं बोनाफाइड"
+      ]
+    },
+    "description": {
+      "en": "Central (NSP) and State scholarships (AP Vidya Deevena, Telangana ePASS) require active NPCI bank seeding.",
+      "te": "కేంద్ర (NSP) మరియు రాష్ట్ర స్కాలర్‌షిప్‌లకు యాక్టివ్ NPCI బ్యాంక్ సీడింగ్ తప్పనిసరి.",
+      "hi": "केंद्रीय (एनएसपी) और राज्य छात्रवृत्तियों के लिए सक्रिय एनपीसीआई बैंक सीडिंग आवश्यक है।"
+    }
+  },
+  {
+    "id": "passport",
+    "label": {
+      "en": "Apply for Fresh Passport",
+      "te": "కొత్త పాస్‌పోర్ట్ కోసం దరఖాస్తు",
+      "hi": "नए पासपोर्ट के लिए आवेदन"
+    },
+    "icon": "✈️",
+    "docsNeeded": {
+      "en": [
+        "Aadhaar Card",
+        "Active Bank Passbook with branch seal",
+        "Birth Certificate / 10th Board Certificate",
+        "Electricity Bill (<3 months)"
+      ],
+      "te": [
+        "ఆధార్ కార్డు",
+        "బ్యాంక్ పాస్‌బుక్ (బ్రాంచ్ సీలుతో)",
+        "జనన ధ్రువీకరణ / 10వ తరగతి సర్టిఫికేట్",
+        "కరెంట్ బిల్లు (<3 నెలలు)"
+      ],
+      "hi": [
+        "आधार कार्ड",
+        "सक्रिय बैंक पासबुक (शाखा मुहर सहित)",
+        "जन्म प्रमाण पत्र / 10वीं बोर्ड प्रमाण पत्र",
+        "बिजली का बिल (<3 महीने)"
+      ]
+    },
+    "description": {
+      "en": "Ensure exact matching spellings between your 10th Board marksheet and Aadhaar card to qualify for Non-ECR status.",
+      "te": "నాన్-ఈసీఆర్ హోదా పొందడానికి 10వ తరగతి సర్టిఫికేట్ మరియు ఆధార్‌లో పేర్లు సరిగ్గా సరిపోలాలి.",
+      "hi": "नॉन-ईसीआर स्थिति के लिए 10वीं बोर्ड अंकतालिका और आधार कार्ड में नाम की स्पेलिंग बिल्कुल समान होनी चाहिए।"
+    }
+  },
+  {
+    "id": "govt_job",
+    "label": {
+      "en": "Apply for Central / State Government Jobs (UPSC, SSC, RRB)",
+      "te": "ప్రభుత్వ ఉద్యోగాల కోసం దరఖాస్తు (UPSC, SSC, RRB)",
+      "hi": "सरकारी नौकरियों के लिए आवेदन (यूपीएससी, एसएससी, रेलवे)"
+    },
+    "icon": "💼",
+    "docsNeeded": {
+      "en": [
+        "Aadhaar / Voter ID",
+        "Graduation or 10th/12th Board Certificates",
+        "Caste / OBC-NCL / EWS Certificate (Central Format)",
+        "Live Digital Photograph & Signature"
+      ],
+      "te": [
+        "ఆధార్ / ఓటర్ ఐడీ",
+        "డిగ్రీ లేదా 10వ/12వ తరగతి సర్టిఫికెట్లు",
+        "కుల / OBC-NCL / EWS సర్టిఫికేట్ (కేంద్ర ఫార్మాట్)",
+        "డిజిటల్ ఫోటో & సంతకం"
+      ],
+      "hi": [
+        "आधार / वोटर आईडी",
+        "स्नातक या 10वीं/12वीं प्रमाण पत्र",
+        "जाति / ओबीसी-एनसीएल / ईडब्ल्यूएस प्रमाण पत्र",
+        "डिजिटल फोटो एवं हस्ताक्षर"
+      ]
+    },
+    "description": {
+      "en": "Central bodies like UPSC and SSC require OBC-NCL and EWS certificates issued in the financial year of recruitment.",
+      "te": "UPSC మరియు SSC రిక్రూట్‌మెంట్ జరిగే ఆర్థిక సంవత్సరంలో జారీ చేసిన OBC-NCL మరియు EWS సర్టిఫికెట్లను కోరుతాయి.",
+      "hi": "यूपीएससी और एसएससी भर्ती के वित्तीय वर्ष में जारी ओबीसी-एनसीएल और ईडब्ल्यूएस प्रमाण पत्र मांगते हैं।"
+    }
+  },
+  {
+    "id": "college_admission",
+    "label": {
+      "en": "Engineering / Medical College Admissions (JoSAA / NEET / State)",
+      "te": "ఇంజనీరింగ్ / మెడికల్ కాలేజీ ప్రవేశాలు (JoSAA / NEET / EAPCET)",
+      "hi": "इंजीनियरिंग / मेडिकल कॉलेज प्रवेश (जोसा / नीट / राज्य)"
+    },
+    "icon": "🏛️",
+    "docsNeeded": {
+      "en": [
+        "Entrance Exam Scorecard & Admit Card",
+        "10th & 12th Passing Certificates",
+        "Transfer / Migration Certificate",
+        "Domicile / Residence Certificate",
+        "Category / PwD Certificate (if applicable)"
+      ],
+      "te": [
+        "ప్రవేశ పరీక్ష ర్యాంక్ కార్డు & హాల్ టికెట్",
+        "10వ & 12వ ఉత్తీర్ణత సర్టిఫికెట్లు",
+        "టీసీ / మైగ్రేషన్ సర్టిఫికేట్",
+        "నివాస ధ్రువీకరణ పత్రం",
+        "కేటగిరీ / PwD సర్టిఫికేట్"
+      ],
+      "hi": [
+        "प्रवेश परीक्षा स्कोरकार्ड एवं एडमिट कार्ड",
+        "10वीं एवं 12वीं उत्तीर्ण प्रमाण पत्र",
+        "स्थानांतरण (टीसी) / माइग्रेशन प्रमाण पत्र",
+        "मूल निवास / डोमिसाइल प्रमाण पत्र",
+        "आरक्षण / दिव्यांग प्रमाण पत्र"
+      ]
+    },
+    "description": {
+      "en": "Keep 5 sets of self-attested photocopies ready before physical reporting rounds.",
+      "te": "రిపోర్టింగ్ సమయానికి 5 సెట్ల జిరాక్స్ ప్రతులను సిద్ధంగా ఉంచుకోండి.",
+      "hi": "दस्तावेज सत्यापन के लिए स्व-प्रमाणित 5 फोटोकॉपी सेट तैयार रखें।"
+    }
+  }
+]

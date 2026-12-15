@@ -1,0 +1,71 @@
+# Aarambh by ProgVision
+
+> Aarambh is an independent, money-first government scheme checker and citizen assistance platform for Indian families, built and maintained by ProgVision. In a 2-minute check with zero login and no Aadhaar requirement, families discover their exact annual cash entitlements, healthcare cover, scholarships, and verified step-by-step application guides. All data is manually compiled from official public gazettes and ministry portals (.gov.in / .nic.in) with explicit verification dates and audit cycles.
+
+## Core Pages
+- [Home & Money Checker](https://aarambh.sbs/): Calculate family annual government benefits in 2 minutes.
+- [All Schemes Directory](https://aarambh.sbs/schemes): Directory of all 34 verified central and state welfare schemes.
+- [Documents & Identity Guides](https://aarambh.sbs/documents): Official guidance to obtain and fix 12 essential citizen identity documents.
+- [Services Hub](https://aarambh.sbs/services): Citizen services directory including e-PAN, Passport, DigiLocker, and Land records.
+- [Scholarships Explorer](https://aarambh.sbs/scholarships): National and state student scholarship finder.
+- [Exams & 10-Year Cutoffs](https://aarambh.sbs/exams): Official eligibility, patterns, and historical rank predictor.
+- [Careers & Govt Jobs](https://aarambh.sbs/jobs): Verified government employment alerts and notifications.
+- [Application Tracker](https://aarambh.sbs/tracker): Offline-first, browser-local tracking tool for citizen applications.
+
+## All 34 Verified Government Schemes
+- [PM-KISAN Samman Nidhi](https://aarambh.sbs/schemes/pm-kisan-samman-nidhi): ₹6,000 / year (Central • Agriculture)
+- [Annadata Sukhibhava (AP State Support)](https://aarambh.sbs/schemes/annadata-sukhibhava-ap): ₹14,000 / year (State portion) (Andhra Pradesh • Agriculture)
+- [Rythu Bharosa (Telangana)](https://aarambh.sbs/schemes/rythu-bharosa-telangana): ₹12,000 per acre / year (Telangana • Agriculture)
+- [Ayushman Bharat PM-JAY](https://aarambh.sbs/schemes/ayushman-bharat-pm-jay): ₹5,00,000 cover / family / year (Central • Healthcare)
+- [Dr NTR Vaidya Seva (AP)](https://aarambh.sbs/schemes/dr-ntr-vaidya-seva-ap): Up to ₹25,00,000 cover / family (Andhra Pradesh • Healthcare)
+- [PM Awas Yojana - Gramin](https://aarambh.sbs/schemes/pm-awas-yojana-gramin): ₹1,20,000 (Plain) / ₹1,30,000 (Hilly) (Central • Housing)
+- [PM Awas Yojana - Urban 2.0](https://aarambh.sbs/schemes/pm-awas-yojana-urban-2): Up to ₹2,50,000 subsidy (Central • Housing)
+- [Talliki Vandanam (AP)](https://aarambh.sbs/schemes/talliki-vandanam-ap): ₹15,000 per school child / year (Andhra Pradesh • Education)
+- [Deepam 2.0 - Free LPG Cylinders (AP)](https://aarambh.sbs/schemes/deepam-2-free-lpg-ap): 3 free LPG cylinders / year (~₹2,550 value) (Andhra Pradesh • Women & Child)
+- [PM Ujjwala Yojana (PMUY)](https://aarambh.sbs/schemes/pm-ujjwala-yojana): Free 1st LPG connection + stove (~₹1,600 value) (Central • Women & Child)
+- [Stree Shakti - Free Bus Travel (AP)](https://aarambh.sbs/schemes/stree-shakti-free-bus-travel-ap): Free APSRTC bus travel (~₹6,000 / year value) (Andhra Pradesh • Women & Child)
+- [Mukhyamantri Ladli Behna Yojana (MP)](https://aarambh.sbs/schemes/ladli-behna-yojana-mp): ₹1,250 / month = ₹15,000 / year (Madhya Pradesh • Women & Child)
+- [Mukhyamantri Majhi Ladki Bahin Yojana (MH)](https://aarambh.sbs/schemes/mukhyamantri-majhi-ladki-bahin-maharashtra): ₹1,500 / month = ₹18,000 / year (Maharashtra • Women & Child)
+- [Gruha Lakshmi (Karnataka)](https://aarambh.sbs/schemes/gruha-lakshmi-karnataka): ₹2,000 / month = ₹24,000 / year (Karnataka • Women & Child)
+- [Kalaignar Magalir Urimai Thittam (TN)](https://aarambh.sbs/schemes/kalaignar-magalir-urimai-thittam-tn): ₹1,000 / month = ₹12,000 / year (Tamil Nadu • Women & Child)
+- [Lakshmir Bhandar (West Bengal)](https://aarambh.sbs/schemes/lakshmir-bhandar-west-bengal): ₹1,000 - ₹1,200 / month (₹12,000 - ₹14,400 / yr) (West Bengal • Women & Child)
+- [Central Sector Scholarship for College/University (NSP)](https://aarambh.sbs/schemes/central-sector-scholarship-nsp): ₹12,000 (UG) to ₹20,000 (PG) / year (Central • Education)
+- [Post-Matric Scholarship for SC / ST / OBC](https://aarambh.sbs/schemes/post-matric-scholarship-sc-st-obc): Course fees + up to ₹13,500 / year allowance (Central • Education)
+- [AICTE Pragati Scholarship for Girls](https://aarambh.sbs/schemes/aicte-pragati-scholarship-girls): ₹50,000 / year for degree/diploma (Central • Education)
+- [PM Internship Scheme (Top 500 Companies)](https://aarambh.sbs/schemes/pm-internship-scheme-mca): ₹5,000 / month + ₹6,000 one-time (₹66,000/yr) (Central • Education)
+- [Pradhan Mantri Matru Vandana Yojana (PMMVY)](https://aarambh.sbs/schemes/pradhan-mantri-matru-vandana-yojana): ₹5,000 (1st child) / ₹6,000 (2nd girl child) (Central • Women & Child)
+- [Kalyana Lakshmi / Shaadi Mubarak (Telangana)](https://aarambh.sbs/schemes/kalyana-lakshmi-shaadi-mubarak-telangana): ₹1,00,116 one-time marriage assistance (Telangana • Women & Child)
+- [NTR Bharosa Pension - Old Age / Widow (AP)](https://aarambh.sbs/schemes/ntr-bharosa-pension-ap): ₹4,000 / month = ₹48,000 / year (Andhra Pradesh • Social Security & Pension)
+- [NTR Bharosa Pension - Disability (AP)](https://aarambh.sbs/schemes/ntr-bharosa-disability-pension-ap): ₹6,000 to ₹15,000 / month (₹72,000 - ₹1,80,000/yr) (Andhra Pradesh • Social Security & Pension)
+- [National Social Assistance Programme (IGNOAPS / IGNWPS)](https://aarambh.sbs/schemes/national-social-assistance-programme-nsap): ₹200 - ₹500 / month (Central share) + State top-up (Central • Social Security & Pension)
+- [Atal Pension Yojana (APY)](https://aarambh.sbs/schemes/atal-pension-yojana-apy): Guaranteed ₹1,000 - ₹5,000 / month pension after 60 (Central • Social Security & Pension)
+- [PM Jeevan Jyoti Bima Yojana (PMJJBY)](https://aarambh.sbs/schemes/pm-jeevan-jyoti-bima-yojana): ₹2,00,000 life cover for ₹436 / year premium (Central • Insurance)
+- [PM Suraksha Bima Yojana (PMSBY)](https://aarambh.sbs/schemes/pm-suraksha-bima-yojana): ₹2,00,000 accident cover for ₹20 / year premium (Central • Insurance)
+- [Sukanya Samriddhi Yojana (SSA)](https://aarambh.sbs/schemes/sukanya-samriddhi-yojana): Highest Govt interest (~8.2% tax-free) for girl child (Central • Women & Child)
+- [PM Fasal Bima Yojana (PMFBY)](https://aarambh.sbs/schemes/pm-fasal-bima-yojana-pmfby): Full crop loss protection; farmer pays only 1.5% - 2% (Central • Agriculture)
+- [Kisan Credit Card (KCC)](https://aarambh.sbs/schemes/kisan-credit-card-kcc): Crop loan up to ₹3,00,000 at ~4% effective interest (Central • Agriculture)
+- [PM Mudra Yojana (PMMY)](https://aarambh.sbs/schemes/pradhan-mantri-mudra-yojana-pmmy): Collateral-free loans up to ₹10 Lakh (₹20 Lakh Tarun Plus) (Central • Livelihood & Business)
+- [PM Vishwakarma Scheme](https://aarambh.sbs/schemes/pm-vishwakarma-yojana): ₹15,000 toolkit + ₹500/day stipend + loans at 5% (Central • Livelihood & Business)
+- [Fishermen Ban-Period Relief (AP)](https://aarambh.sbs/schemes/fishermen-ban-period-relief-ap): ₹20,000 during marine fishing ban (Andhra Pradesh • Livelihood & Business)
+
+## 12 Essential Document & ID Guides
+- [Aadhaar Card](https://aarambh.sbs/documents/aadhaar): Official fee Free for new enrollment; ₹50 for demographic/address update; ₹100 for biometric update.. Touchpoint: Aadhaar Seva Kendra (ASK), Head Post Offices, Grama/Ward Sachivalayam or designated bank branches.
+- [PAN Card (Free Instant e-PAN in 10 Mins)](https://aarambh.sbs/documents/pan_card): Official fee ₹0 (100% Free for Instant e-PAN); ₹50 for reprint PVC card delivery.. Touchpoint: For physical plastic card, apply at NSDL / UTIITSL centres (₹107 fee).
+- [Ration Card / Rice Card / Food Security Card](https://aarambh.sbs/documents/ration_card): Official fee Official application charge ₹35 to ₹50 only.. Touchpoint: Grama / Ward Sachivalayam, MeeSeva, Tehsil / Taluk Food & Civil Supplies Office.
+- [Bank Account & Aadhaar DBT Seeding (NPCI)](https://aarambh.sbs/documents/bank_account): Official fee ₹0 (Completely free for Jan Dhan accounts).. Touchpoint: Any Public/Private Bank branch, India Post Payments Bank (IPPB), or Bank Mitra CSP kiosk.
+- [Caste / Community Certificate (SC / ST / OBC / EWS)](https://aarambh.sbs/documents/caste_certificate): Official fee ₹35 to ₹50 statutory citizen service fee.. Touchpoint: MeeSeva / CSC Centre / Tahsildar Office.
+- [Income Certificate](https://aarambh.sbs/documents/income_certificate): Official fee ₹35 to ₹50.. Touchpoint: Tehsildar Office, MeeSeva, or CSC centre.
+- [Voter ID (EPIC Card)](https://aarambh.sbs/documents/voter_id): Official fee ₹0 (100% Free of charge).. Touchpoint: Local Booth Level Officer (BLO) or Voter Facilitation Centre at Taluk office.
+- [Birth Certificate](https://aarambh.sbs/documents/birth_certificate): Official fee Free within 21 days of birth; nominal late registration fee of ₹20-50 afterwards.. Touchpoint: Gram Panchayat Secretary / Municipal Corporation Birth Registration Desk.
+- [Disability Certificate & UDID Card](https://aarambh.sbs/documents/disability_certificate): Official fee ₹0 (100% Free of cost).. Touchpoint: District Headquarters Hospital Medical Board / SADAREM Camp.
+- [Ayushman Card (PM-JAY Gold Card)](https://aarambh.sbs/documents/ayushman_card): Official fee ₹0 (100% Free download and generation).. Touchpoint: Nearest CSC Centre, Village Sachivalayam, or Ayushman Mitra desk at Government Hospitals.
+- [Land Records (Pattadar Passbook / RoR 1B / Pahani / 7-12)](https://aarambh.sbs/documents/land_records): Official fee ₹25 to ₹35 for certified signed copy.. Touchpoint: Tahsildar / Taluk Revenue Office or Village Revenue Officer.
+- [Domicile / Residence Certificate](https://aarambh.sbs/documents/domicile_certificate): Official fee ₹35 to ₹50.. Touchpoint: MeeSeva / CSC / Tehsil Office.
+
+## Transparency, Verification & Legal Policies
+- [How We Verify](https://aarambh.sbs/how-we-verify): Rigorous methodology for data verification from primary government sources.
+- [DPDP Privacy Policy](https://aarambh.sbs/legal/privacy): Full compliance with India's Digital Personal Data Protection Act, 2023. Zero server data storage.
+- [Independent Disclaimer](https://aarambh.sbs/legal/disclaimer): Independent non-government citizen initiative disclosure.
+- [Terms of Use](https://aarambh.sbs/legal/terms): Platform usage and anti-agent policies.
+- [Grievance Redressal](https://aarambh.sbs/legal/grievance): Grievance officer contact details under IT Rules 2021.
+- [My Data Portal (Erasure)](https://aarambh.sbs/my-data): One-click local data export and complete browser erasure.
