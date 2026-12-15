@@ -1,6 +1,8 @@
-import { useEffect } from 'react';
+import { Suspense, lazy, useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router';
 import { Footer, Header, MobileNav } from './components/Brand';
+
+const Sahayak = lazy(() => import('./components/Sahayak'));
 
 export default function App() {
   const { pathname } = useLocation();
@@ -16,6 +18,7 @@ export default function App() {
       </main>
       <Footer />
       <MobileNav />
+      <Suspense fallback={null}><Sahayak /></Suspense>
     </>
   );
 }

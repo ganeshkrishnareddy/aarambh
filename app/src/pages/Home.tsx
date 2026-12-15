@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import { Link, useNavigate } from 'react-router';
+import { openSahayak } from '../assistant/open';
 import { Ribbon } from '../components/Brand';
 import { Passbook } from '../components/Passbook';
 import { SCHEMES } from '../data/schemes';
@@ -56,6 +57,13 @@ export default function Home() {
                 <Link to="/check" className="btn btn-primary shrink-0 px-6">Check my family →</Link>
               </div>
               <p className="mt-2 text-xs text-muted">About 2 minutes. Your answers stay on this phone.</p>
+              <button
+                type="button" onClick={() => openSahayak()}
+                className="mt-4 inline-flex items-center gap-2 rounded-full border border-line bg-white py-1.5 pl-1.5 pr-4 text-sm font-semibold text-ink hover:border-ink-2"
+              >
+                <img src="/brand/sahayak.svg" alt="" className="h-7 w-7" />
+                Rather talk? Ask Sahayak by voice, in 11 languages
+              </button>
             </div>
           </div>
 
