@@ -105,6 +105,17 @@ Wrong amounts are the biggest risk; a judge only needs to catch one. So:
 Order for 3 days: day 1 = foundation, engine, design, core pages with the existing 34 schemes; day 2 = all-India data +
 Sahayak AI; day 3 = Benefit Passport, polish, preview deploy, your review, live deploy, demo script.
 
+## Progress
+
+**Day 1 done (16 Dec):** git repo; legacy data extracted to `legacy-data/` (35 schemes, 12 document guides,
+27 scholarships, 12 exams, 10 services, 11-language strings); new rule-based engine with 16 tests; adaptive
+questions; live benefit passbook (sticky on phones); home, checker/results, scheme directory, scheme pages,
+how-we-verify, real 404. Run locally: `npm --prefix app run dev`.
+
+**Still open for days 2–3:** all-India scheme research; Sahayak AI; Benefit Passport print/PDF; UI translations
+(UI is English only so far; scheme names already have Hindi/Telugu); documents / scholarships / exams / Seva Desk
+pages from the extracted data; per-page titles + pre-rendering for SEO; sitemap, robots, llms.txt; deploy.
+
 ## 8. Things I need from you
 
 - ~~Round 2 date~~ (answered: within 3 days).
