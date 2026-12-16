@@ -59,28 +59,44 @@ export function MobileNav() {
 }
 
 export function Footer() {
+  const col = 'text-sm leading-relaxed';
+  const head = 'mb-2 text-xs font-bold uppercase tracking-widest text-sun';
+  const link = 'block py-1 underline-offset-4 hover:text-white hover:underline';
   return (
     <footer data-noprint className="mt-20 bg-ink pb-24 text-white/80 md:pb-0">
       <Ribbon className="-mt-px h-4 w-full" />
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3">
-        <div>
-          <p className="font-display text-2xl font-bold text-white">Aarambh</p>
-          <p className="mt-1 text-sm">by ProgVision. An independent citizen help tool. <strong className="text-white">Not a government website.</strong></p>
+      <div className="mx-auto grid max-w-6xl gap-x-6 gap-y-8 px-4 py-10 grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.3fr]">
+        <div className={`${col} col-span-2 lg:col-span-1`}>
+          <img src="/brand/aarambh-logo.png" alt="Aarambh by ProgVision" width="150" height="50" className="h-12 w-auto rounded-lg bg-white p-1.5" loading="lazy" />
+          <p className="mt-3">An independent, free citizen help tool by ProgVision. <strong className="text-white">Not a government website.</strong></p>
+          <p className="mt-2">Your answers stay on this device. No login, no trackers, and we never ask for Aadhaar, phone or bank details.</p>
         </div>
-        <div className="text-sm leading-relaxed">
-          <p className="font-semibold text-sun">Applying for a government scheme is always free.</p>
-          <p className="mt-1">Never pay an agent and never share an OTP. Aarambh links only to official .gov.in / .nic.in portals.</p>
+        <nav aria-label="Families" className={col}>
+          <p className={head}>For families</p>
+          {[['/check', 'Check my family'], ['/schemes', 'All schemes'], ['/passport', 'Benefit Passport'], ['/documents', 'Documents'], ['/services', 'Citizen services']].map(([to, l]) => <Link key={to} className={link} to={to}>{l}</Link>)}
+        </nav>
+        <nav aria-label="Students" className={col}>
+          <p className={head}>For students</p>
+          {[['/scholarships', 'Scholarships'], ['/exams', 'Exam cutoffs'], ['/tools/rank-predictor', 'JEE rank predictor'], ['/tools/photo-resizer', 'Photo resizer']].map(([to, l]) => <Link key={to} className={link} to={to}>{l}</Link>)}
+        </nav>
+        <div className={`${col} col-span-2 lg:col-span-1`}>
+          <p className={head}>Stay safe</p>
+          <p><strong className="text-white">Applying is always free.</strong> Never pay an agent or share an OTP.</p>
+          <p className="mt-2">Cheated online? Call the national cyber-fraud helpline <a className="font-bold text-sun underline" href="tel:1930">1930</a> or report at <a className="underline" href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a>.</p>
+          <p className="mt-2">Need help in person? Your nearest <a className="underline" href="https://locator.csccloud.in" target="_blank" rel="noopener noreferrer">Common Service Centre</a> can file applications.</p>
         </div>
-        <div className="text-sm leading-relaxed">
-          <p>Your answers stay on this device. No login, no trackers, and we never ask for Aadhaar, phone or bank details.</p>
-          <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
-            {[['/schemes', 'All schemes'], ['/documents', 'Documents'], ['/services', 'Services'], ['/scholarships', 'Scholarships'], ['/exams', 'Exams'], ['/tools/photo-resizer', 'Photo resizer'], ['/how-we-verify', 'How we verify'], ['/about', 'About & privacy']].map(([to, l]) => (
-              <Link key={to} className="underline underline-offset-4 hover:text-white" to={to}>{l}</Link>
-            ))}
+      </div>
+      <div className="border-t border-white/10">
+        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
+          <p>© 2026 Aarambh by ProgVision · Amounts checked against official sources, see each scheme's date.</p>
+          <p className="flex flex-wrap gap-x-4 gap-y-1">
+            <Link className="hover:text-white" to="/how-we-verify">How we verify</Link>
+            <Link className="hover:text-white" to="/about#contact">Report a correction</Link>
+            <Link className="hover:text-white" to="/about#privacy">Privacy</Link>
+            <Link className="hover:text-white" to="/about#my-data">Delete my answers</Link>
           </p>
         </div>
       </div>
-      <p className="border-t border-white/10 py-4 text-center text-xs text-white/50">© 2026 Aarambh by ProgVision</p>
     </footer>
   );
 }

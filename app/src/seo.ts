@@ -104,6 +104,11 @@ export function metaFor(path: string): Meta {
       jsonLd: [crumbs([['Home', '/'], ['Exams', '/exams'], [short, `/exams/${e.id}`]])],
     };
   }
+  if (p === '/tools/rank-predictor') return {
+    title: `JEE Main rank predictor: percentile to rank & NIT CSE chances | ${BRAND}`,
+    description: 'Turn your JEE Main percentile into an approximate rank, check JEE Advanced eligibility by category, and see which NITs\' CSE closed at that rank in JoSAA 2024.',
+    jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'JEE Main rank predictor', applicationCategory: 'EducationalApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, url: `${SITE}/tools/rank-predictor` }],
+  };
   if (p === '/tools/photo-resizer') return {
     title: `Free exam photo & signature resizer (JEE, NEET, UPSC, SSC) | ${BRAND}`,
     description: 'Resize your photo and signature to the exact pixels and KB for JEE Main, NEET, UPSC, SSC and bank exams. Works in your browser; nothing is uploaded.',
@@ -133,7 +138,7 @@ export function allRoutes(): string[] {
     '/', '/check', '/schemes', ...SCHEMES.map((s) => `/schemes/${s.slug}`),
     '/documents', ...DOCS.map((d) => `/documents/${d.id}`),
     '/services', '/scholarships', '/exams', ...EXAMS.map((e) => `/exams/${e.id}`),
-    '/tools/photo-resizer', '/how-we-verify', '/about',
+    '/tools/rank-predictor', '/tools/photo-resizer', '/how-we-verify', '/about',
   ];
 }
 

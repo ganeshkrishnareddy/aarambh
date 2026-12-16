@@ -6,6 +6,7 @@ const TABS = [
   { to: '/services', label: 'Citizen services' },
   { to: '/scholarships', label: 'Scholarships' },
   { to: '/exams', label: 'Exams & cutoffs' },
+  { to: '/tools/rank-predictor', label: 'Rank predictor' },
   { to: '/tools/photo-resizer', label: 'Photo resizer' },
 ];
 

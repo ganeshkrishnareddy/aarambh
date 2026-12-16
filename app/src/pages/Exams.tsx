@@ -15,7 +15,17 @@ export function ExamsList() {
         title="Exams, cutoffs and up to 10 years of trends"
         intro="Eligibility, pattern, dates, fees and the official qualifying cutoffs year by year, with free official prep resources. Plus a free tool to resize your photo and signature to each exam's rules."
       />
-      <ul className="mx-auto mt-6 grid max-w-6xl gap-3 px-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mx-auto mt-6 grid max-w-6xl gap-3 px-4 sm:grid-cols-2">
+        <Link to="/tools/rank-predictor" className="card flex items-center gap-4 border-ink/20 bg-ink p-5 text-white transition hover:-translate-y-0.5">
+          <span className="font-display text-4xl font-extrabold text-sun">#</span>
+          <span><span className="block text-lg font-bold">JEE Main rank predictor</span><span className="text-sm text-white/75">Percentile → rank, JEE Advanced eligibility and NIT CSE chances</span></span>
+        </Link>
+        <Link to="/tools/photo-resizer" className="card flex items-center gap-4 p-5 transition hover:-translate-y-0.5 hover:border-ink-2">
+          <span className="font-display text-4xl font-extrabold text-saffron">◱</span>
+          <span><span className="block text-lg font-bold">Photo & signature resizer</span><span className="text-sm text-muted">Exact pixels and KB for JEE, NEET, UPSC, SSC and bank forms</span></span>
+        </Link>
+      </div>
+      <ul className="mx-auto mt-3 grid max-w-6xl gap-3 px-4 sm:grid-cols-2 lg:grid-cols-3">
         {EXAMS.map((e) => {
           const c = cutoffFor(e.id);
           return (
@@ -152,6 +162,12 @@ export function ExamDetail() {
         <Fact label="Application fee">{e.application_fee}</Fact>
       </dl>
 
+      {e.id === 'jee-main' && (
+        <Link to="/tools/rank-predictor" className="mt-6 flex items-center justify-between gap-3 rounded-2xl bg-ink p-4 text-white">
+          <span><strong className="block">Predict your rank</strong><span className="text-sm text-white/75">Percentile → approximate rank and the NITs it could get you</span></span>
+          <span className="btn btn-sun shrink-0">Open →</span>
+        </Link>
+      )}
       {c && <CutoffTable series={c} />}
       {!c && (
         <p className="mt-8 rounded-xl bg-check-soft p-4 text-sm text-check">

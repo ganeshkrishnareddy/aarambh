@@ -27,6 +27,7 @@ const router = createBrowserRouter([
       { path: '/scholarships', lazy: () => import('./pages/Scholarships').then((m) => ({ Component: m.default })) },
       { path: '/exams', lazy: () => import('./pages/Exams').then((m) => ({ Component: m.ExamsList })) },
       { path: '/exams/:id', lazy: () => import('./pages/Exams').then((m) => ({ Component: m.ExamDetail })) },
+      { path: '/tools/rank-predictor', lazy: () => import('./pages/RankPredictor').then((m) => ({ Component: m.default })) },
       { path: '/tools/photo-resizer', lazy: () => import('./pages/PhotoResizer').then((m) => ({ Component: m.default })) },
       { path: '/how-we-verify', lazy: () => import('./pages/HowWeVerify').then((m) => ({ Component: m.default })) },
       { path: '/passport', lazy: () => import('./pages/Passport').then((m) => ({ Component: m.default })) },

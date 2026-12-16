@@ -95,10 +95,26 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-6xl px-4 pb-16">
+        <h2 className="max-w-2xl text-3xl font-bold sm:text-4xl">More than schemes</h2>
+        <p className="mt-2 max-w-2xl text-muted">Free tools for the papers, exams and forms that families deal with every year.</p>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {TOOLS.map((t) => (
+            <Link key={t.to} to={t.to} className="card group flex gap-4 p-5 transition hover:-translate-y-0.5 hover:border-ink-2">
+              <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-saffron-soft font-display text-2xl font-extrabold text-saffron-deep">{t.icon}</span>
+              <span>
+                <span className="block text-lg font-bold leading-snug group-hover:text-ink-2">{t.title}</span>
+                <span className="mt-0.5 block text-sm text-muted">{t.desc}</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       <section className="mx-auto max-w-6xl px-4">
         <div className="grid gap-6 rounded-[1.75rem] bg-ink p-8 text-white sm:p-10 md:grid-cols-3">
           <Stat n={String(SCHEMES.length)} l="schemes checked for you" />
-          <Stat n={String(states + 1)} l="states with their own schemes, plus central" />
+          <Stat n={String(states)} l="states and UTs with their own schemes, plus all central schemes" />
           <Stat n="100%" l="amounts linked to an official source" />
         </div>
       </section>
@@ -118,6 +134,15 @@ export default function Home() {
     </>
   );
 }
+
+const TOOLS = [
+  { to: '/passport', icon: '▤', title: 'Benefit Passport', desc: 'One printable page with your total, papers to carry and QR codes to each official portal.' },
+  { to: '/tools/rank-predictor', icon: '#', title: 'JEE rank predictor', desc: 'Percentile to rank, JEE Advanced eligibility and NIT CSE chances.' },
+  { to: '/exams', icon: '↗', title: 'Exam cutoffs, 10 years', desc: 'UPSC, JEE Main, NEET and GATE cutoffs by category, with trend charts.' },
+  { to: '/tools/photo-resizer', icon: '◱', title: 'Photo & signature resizer', desc: 'Exact size and KB for exam forms. Works on your phone; nothing is uploaded.' },
+  { to: '/scholarships', icon: '✦', title: 'Scholarships', desc: 'Central, state and private scholarships with the real income and marks rules.' },
+  { to: '/documents', icon: '✓', title: 'Get your documents right', desc: 'Aadhaar, ration card, income and caste certificates: fees, steps and common mistakes.' },
+];
 
 function Stat({ n, l }: { n: string; l: string }) {
   return (
