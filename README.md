@@ -99,6 +99,7 @@ app/
 ```bash
 cd app
 npm install
+cp .env.example .env.local   # fill in your Firebase web app config
 npm run dev      # http://localhost:5173
 npm test         # unit tests
 npm run build    # type-check, bundle, prerender every page

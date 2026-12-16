@@ -6,13 +6,15 @@ import type { Lang, Profile } from '../data/types';
 import { cleanFacts, toolCheckFamily, toolSearchSchemes, type Reply } from './tools';
 import { SCHEMES } from '../data/schemes';
 
+// Firebase web config comes from .env.local (not in Git). See .env.example.
+const env = import.meta.env;
 const firebaseConfig = {
-  apiKey: 'REMOVED_API_KEY',
-  authDomain: 'aarambh-showcase.firebaseapp.com',
-  projectId: 'aarambh-showcase',
-  storageBucket: 'aarambh-showcase.firebasestorage.app',
-  messagingSenderId: '475662853902',
-  appId: '1:475662853902:web:7281001c9ac4cae0f6995f',
+  apiKey: env.VITE_FIREBASE_API_KEY as string,
+  authDomain: env.VITE_FIREBASE_AUTH_DOMAIN as string,
+  projectId: env.VITE_FIREBASE_PROJECT_ID as string,
+  storageBucket: env.VITE_FIREBASE_STORAGE_BUCKET as string,
+  messagingSenderId: env.VITE_FIREBASE_MESSAGING_SENDER_ID as string,
+  appId: env.VITE_FIREBASE_APP_ID as string,
 };
 
 /** Newest first; if one is not available on the project we try the next. */
