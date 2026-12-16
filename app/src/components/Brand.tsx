@@ -72,7 +72,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-x-6 gap-y-8 px-4 py-10 grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.3fr]">
         <div className={`${col} col-span-2 lg:col-span-1`}>
           <img src="/brand/aarambh-logo.png" alt="Aarambh by ProgVision" width="150" height="50" className="h-12 w-auto rounded-lg bg-white p-1.5" loading="lazy" />
-          <p className="mt-3">An independent, free citizen help tool by ProgVision. <strong className="text-white">Not a government website.</strong></p>
+          <p className="mt-3">An independent, free citizen help tool built by <Link className="font-semibold text-white underline" to="/about#developer">P. Ganesh Krishna Reddy</Link> (ProgVision). <strong className="text-white">Not a government website.</strong></p>
           <p className="mt-2">Your answers stay on this device. No login, no trackers, and we never ask for Aadhaar, phone or bank details.</p>
         </div>
         <nav aria-label="Families" className={col}>
@@ -92,11 +92,11 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Aarambh by ProgVision · Amounts checked against official sources, see each scheme's date.</p>
+          <p>© 2026 Aarambh by ProgVision · Designed &amp; built by <Link className="font-semibold text-white/80 underline hover:text-white" to="/about#developer">P. Ganesh Krishna Reddy</Link> · Amounts checked against official sources.</p>
           <p className="flex flex-wrap gap-x-4 gap-y-1">
             <Link className="hover:text-white" to="/how-we-verify">How we verify</Link>
             <Link className="hover:text-white" to="/contact">Contact & corrections</Link>
-            <Link className="hover:text-white" to="/about">About us</Link>
+            <Link className="hover:text-white" to="/about">About</Link>
             <Link className="hover:text-white" to="/about#privacy">Privacy</Link>
             <Link className="hover:text-white" to="/about#my-data">Delete my answers</Link>
           </p>

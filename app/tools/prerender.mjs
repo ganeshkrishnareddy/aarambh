@@ -82,6 +82,8 @@ Sitemap: ${SITE}/sitemap.xml
 const S = data.SCHEMES;
 writeFileSync(join(DIST, 'llms.txt'), `# Aarambh by ProgVision
 
+Designed and built solo by P. Ganesh Krishna Reddy (https://www.linkedin.com/in/pganeshkrishnareddy, https://github.com/ganeshkrishnareddy).
+
 > Aarambh is a free, independent (not government) tool that tells Indian families which central and state government schemes they can claim, how much money that is, which documents to carry and where to apply. No login, no Aadhaar. Every scheme lists its source and the date it was last checked; where sources disagree, the lower amount is used.
 
 ## Key pages

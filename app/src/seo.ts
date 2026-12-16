@@ -20,6 +20,13 @@ export interface Meta {
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization', name: 'Aarambh by ProgVision', url: SITE,
   logo: `${SITE}/brand/aarambh-logo.png`,
+  founder: { '@id': `${SITE}/about#developer` },
+};
+/** The developer, for search engines' knowledge panels and author credit. */
+const developer = {
+  '@context': 'https://schema.org', '@type': 'Person', '@id': `${SITE}/about#developer`, name: 'P. Ganesh Krishna Reddy',
+  jobTitle: 'Software developer, founder of ProgVision', url: `${SITE}/about#developer`,
+  sameAs: ['https://www.linkedin.com/in/pganeshkrishnareddy', 'https://github.com/ganeshkrishnareddy', 'https://progvision.online'],
 };
 const crumbs = (items: [string, string][]) => ({
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -48,7 +55,7 @@ function rawMeta(path: string): Meta {
   if (p === '/') return {
     title: `${BRAND}: the government money your family can claim`,
     description: `Free, honest check of ${SCHEMES.length} central and state government schemes for Indian families: how much you can get, papers to carry and where to apply. No Aadhaar, no signup.`,
-    jsonLd: [org, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Aarambh', url: SITE, inLanguage: ['en', 'hi', 'te'],
+    jsonLd: [org, developer, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Aarambh', url: SITE, creator: { '@id': `${SITE}/about#developer` }, inLanguage: ['en', 'hi', 'te'],
       potentialAction: { '@type': 'SearchAction', target: `${SITE}/schemes?q={query}`, 'query-input': 'required name=query' } }],
   };
   if (p === '/check') return {
@@ -161,8 +168,9 @@ function rawMeta(path: string): Meta {
     jsonLd: [{ '@context': 'https://schema.org', '@type': 'ContactPage', name: 'Contact Aarambh', url: `${SITE}/contact` }],
   };
   if (p === '/about') return {
-    title: `About Aarambh: why we built it, privacy and disclaimer`,
-    description: 'Aarambh is an independent, free citizen help tool by ProgVision. Not a government website. Your answers stay on your device.',
+    title: `About Aarambh: built by P. Ganesh Krishna Reddy`,
+    description: 'Aarambh is a free, independent citizen help tool designed and built solo by P. Ganesh Krishna Reddy (ProgVision). Not a government website. Your answers stay on your device.',
+    jsonLd: [developer, crumbs([['Home', '/'], ['About', '/about']])],
   };
   return notFound();
 }

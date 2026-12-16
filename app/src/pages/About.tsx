@@ -88,10 +88,22 @@ export default function About() {
 
         <section className="grid gap-8 py-14 md:grid-cols-2">
           <div>
-            <h2 className="text-2xl font-bold">Who we are</h2>
-            <p className="mt-3 text-muted">
-              Aarambh is built by <strong className="text-ink">ProgVision</strong>, an independent team that builds technology for public good.
-              <strong className="text-ink"> Aarambh is not a government website</strong> and is not linked to any ministry or department. We link only to
+            <h2 id="developer" className="scroll-mt-24 text-2xl font-bold">Who built it</h2>
+            <div className="card mt-4 flex items-start gap-4 p-5">
+              <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-ink font-display text-xl font-extrabold text-sun" aria-hidden>GK</span>
+              <div className="min-w-0">
+                <p className="text-lg font-bold leading-tight">P. Ganesh Krishna Reddy</p>
+                <p className="text-sm text-muted">Solo developer and founder, ProgVision</p>
+                <p className="mt-2 text-sm">Designed, researched and built every part of Aarambh alone: the scheme data and its checks, the rule engine, the 11-language interface, Sahayak and this website.</p>
+                <p className="mt-3 flex flex-wrap gap-2">
+                  <a className="btn btn-ghost min-h-11 px-4 py-2 text-sm" href="https://www.linkedin.com/in/pganeshkrishnareddy" target="_blank" rel="noopener noreferrer me">LinkedIn ↗</a>
+                  <a className="btn btn-ghost min-h-11 px-4 py-2 text-sm" href="https://github.com/ganeshkrishnareddy" target="_blank" rel="noopener noreferrer me">GitHub ↗</a>
+                  <a className="btn btn-ghost min-h-11 px-4 py-2 text-sm" href="https://progvision.online" target="_blank" rel="noopener noreferrer me">Portfolio ↗</a>
+                </p>
+              </div>
+            </div>
+            <p className="mt-4 text-muted">
+              <strong className="text-ink">Aarambh is not a government website</strong> and is not linked to any ministry or department. We link only to
               official portals, so the money always goes straight from the government to you.
             </p>
             <p className="mt-3 text-muted">The core tool is free and will stay free. The optional, paid <Link to="/services#seva-desk" className="font-semibold text-ink-2 underline">Seva Desk</Link> is clearly labelled, for families who want someone to fill forms for them.</p>
