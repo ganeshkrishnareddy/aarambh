@@ -123,6 +123,10 @@ export function metaFor(path: string): Meta {
     description: 'A one-page summary of the schemes a family can claim, the papers to carry and where to apply, with QR codes. Print it or show it at the CSC.',
     noindex: true, // personal page
   };
+  if (p === '/free-services') return {
+    title: `Free government services in minutes: e-PAN, voter ID, Ayushman card | ${BRAND}`,
+    description: 'Official services that cost nothing and work from your phone: e-Aadhaar, free Aadhaar document update, instant e-PAN, e-EPIC, ABHA, Ayushman card, eSanjeevani, PF balance, Sanchar Saathi and free helplines.',
+  };
   if (p === '/deadlines') return {
     title: `Deadline reminders: scholarships, PM-KISAN, JEE & NEET dates | ${BRAND}`,
     description: 'Upcoming last dates for NSP scholarships, PM-KISAN e-KYC and instalments, crop insurance and JEE/NEET exam windows. Add any of them to your phone calendar, free, no login.',
@@ -151,7 +155,7 @@ export function allRoutes(): string[] {
     '/', '/check', '/schemes', ...SCHEMES.map((s) => `/schemes/${s.slug}`),
     '/documents', ...DOCS.map((d) => `/documents/${d.id}`),
     '/services', '/scholarships', '/exams', ...EXAMS.map((e) => `/exams/${e.id}`),
-    '/tools/rank-predictor', '/tools/photo-resizer', '/deadlines', '/resources', '/how-we-verify', '/about', '/contact',
+    '/tools/rank-predictor', '/tools/photo-resizer', '/free-services', '/deadlines', '/resources', '/how-we-verify', '/about', '/contact',
   ];
 }
 

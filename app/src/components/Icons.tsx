@@ -3,12 +3,18 @@ import type { ReactNode } from 'react';
 
 export type IconName =
   | 'passport' | 'rank' | 'cutoffs' | 'photo' | 'scholarship' | 'documents'
-  | 'deadlines' | 'resources' | 'services' | 'helpline' | 'schemes' | 'check';
+  | 'deadlines' | 'resources' | 'services' | 'helpline' | 'schemes' | 'check' | 'instant';
 
 const ACCENT = 'var(--color-saffron, #ef8a17)';
 const SOFT = 'var(--color-sun, #fdb515)';
 
 const PATHS: Record<IconName, ReactNode> = {
+  // Phone with a lightning bolt: done in minutes
+  instant: <>
+    <rect x="8" y="3" width="16" height="26" rx="3" />
+    <path d="M14 25.5h4" />
+    <path d="M17.5 7.5L12 17h4l-1.5 6.5L20.5 14h-4z" fill={SOFT} stroke={ACCENT} />
+  </>,
   // A booklet with a stamp circle
   passport: <>
     <rect x="7" y="4" width="18" height="24" rx="2.5" />

@@ -101,7 +101,7 @@ export default function Home() {
       <section className="mx-auto max-w-6xl px-4 pb-16">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <h2 className="text-2xl font-bold sm:text-3xl">Most searched schemes</h2>
-          <Link to="/schemes" className="text-sm font-semibold text-ink-2 underline">All {SCHEMES.length} schemes →</Link>
+          <Link to="/schemes" className="inline-flex min-h-11 items-center text-sm font-semibold text-ink-2 underline">All {SCHEMES.length} schemes →</Link>
         </div>
         <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {POPULAR.map((s) => (
@@ -163,6 +163,7 @@ const POPULAR = ['pm-kisan-samman-nidhi', 'ayushman-bharat-pm-jay', 'pm-awas-yoj
 
 const TOOLS: { to: string; icon: IconName; title: string; desc: string }[] = [
   { to: '/passport', icon: 'passport', title: 'Benefit Passport', desc: 'One printable page with your total, papers to carry and QR codes to each official portal.' },
+  { to: '/free-services', icon: 'instant', title: 'Free in minutes', desc: 'e-PAN, voter ID, Ayushman card, ABHA, PF balance, lost-phone block: official, free, on your phone.' },
   { to: '/deadlines', icon: 'deadlines', title: 'Deadline reminders', desc: 'Scholarship last dates, PM-KISAN checks and exam windows, added to your phone calendar.' },
   { to: '/tools/rank-predictor', icon: 'rank', title: 'Rank predictor', desc: 'JEE Main & Advanced, NEET, MHT CET, CAT, CLAT, GATE, AP & TG EAPCET, every source shown.' },
   { to: '/exams', icon: 'cutoffs', title: 'Exam cutoffs, 10 years', desc: 'UPSC, JEE Main, NEET and GATE cutoffs by category, with trend charts.' },
@@ -170,7 +171,6 @@ const TOOLS: { to: string; icon: IconName; title: string; desc: string }[] = [
   { to: '/scholarships', icon: 'scholarship', title: 'Scholarships', desc: 'Central, state and private scholarships with the real income and marks rules.' },
   { to: '/documents', icon: 'documents', title: 'Get your documents right', desc: 'Aadhaar, ration card, income and caste certificates: fees, steps and common mistakes.' },
   { to: '/resources', icon: 'resources', title: 'Free official resources', desc: 'NCERT, NPTEL, SWAYAM, DigiLocker, loans and skills: only government and IIT links.' },
-  { to: '/services', icon: 'services', title: 'Citizen services', desc: 'Step-by-step help for certificates, pensions and everyday government services.' },
 ];
 
 function Stat({ n, l }: { n: string; l: string }) {

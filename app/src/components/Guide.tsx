@@ -3,6 +3,7 @@ import { Icon, type IconName } from './Icons';
 import { NavLink } from 'react-router';
 
 const TABS: { to: string; label: string; icon: IconName }[] = [
+  { to: '/free-services', label: 'Free in minutes', icon: 'instant' },
   { to: '/documents', label: 'Documents', icon: 'documents' },
   { to: '/services', label: 'Citizen services', icon: 'services' },
   { to: '/scholarships', label: 'Scholarships', icon: 'scholarship' },

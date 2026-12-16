@@ -41,7 +41,7 @@ export function Header() {
             </NavLink>
           ))}
         </nav>
-        <div className="flex items-center gap-2"><LanguagePicker /><Link to="/check" className="btn btn-sun min-h-11 px-4 py-2 text-sm md:hidden">{t('Check now')}</Link></div>
+        <div className="flex items-center gap-2"><LanguagePicker /><Link to="/check" className="btn btn-sun hidden min-h-11 whitespace-nowrap px-4 py-2 text-sm sm:inline-flex md:hidden">{t('Check now')}</Link></div>
       </div>
     </header>
   );
@@ -77,7 +77,7 @@ export function Footer() {
         </div>
         <nav aria-label="Families" className={col}>
           <p className={head}>For families</p>
-          {[['/check', 'Check my family'], ['/schemes', 'All schemes'], ['/passport', 'Benefit Passport'], ['/documents', 'Documents'], ['/services', 'Citizen services']].map(([to, l]) => <Link key={to} className={link} to={to}>{t(l)}</Link>)}
+          {[['/check', 'Check my family'], ['/schemes', 'All schemes'], ['/free-services', 'Free in minutes'], ['/passport', 'Benefit Passport'], ['/documents', 'Documents'], ['/services', 'Citizen services']].map(([to, l]) => <Link key={to} className={link} to={to}>{t(l)}</Link>)}
         </nav>
         <nav aria-label="Students" className={col}>
           <p className={head}>For students</p>

@@ -31,6 +31,7 @@ const router = createBrowserRouter([
       { path: '/tools/photo-resizer', lazy: () => import('./pages/PhotoResizer').then((m) => ({ Component: m.default })) },
       { path: '/how-we-verify', lazy: () => import('./pages/HowWeVerify').then((m) => ({ Component: m.default })) },
       { path: '/passport', lazy: () => import('./pages/Passport').then((m) => ({ Component: m.default })) },
+      { path: '/free-services', lazy: () => import('./pages/FreeServices').then((m) => ({ Component: m.default })) },
       { path: '/deadlines', lazy: () => import('./pages/Deadlines').then((m) => ({ Component: m.default })) },
       { path: '/resources', lazy: () => import('./pages/Resources').then((m) => ({ Component: m.default })) },
       { path: '/contact', lazy: () => import('./pages/Contact').then((m) => ({ Component: m.default })) },
