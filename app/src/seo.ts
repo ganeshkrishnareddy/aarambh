@@ -105,8 +105,8 @@ export function metaFor(path: string): Meta {
     };
   }
   if (p === '/tools/rank-predictor') return {
-    title: `Rank predictor: JEE Main, NEET, CAT, GATE, AP & TG EAPCET | ${BRAND}`,
-    description: 'Estimate your rank for JEE Main, NEET UG, CAT, GATE CS, AP EAPCET and TG EAPCET from published result data, with every source shown side by side, plus NIT CSE chances for JEE.',
+    title: `Rank predictor: JEE Main, JEE Advanced, NEET, MHT CET, CAT, CLAT, GATE, EAPCET | ${BRAND}`,
+    description: 'Estimate your rank for JEE Main, NEET UG, MHT CET, CAT, CLAT, GATE CS, AP and TG EAPCET from published data with every source side by side, plus an official JEE Advanced qualifying check.',
     jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Exam rank predictor', applicationCategory: 'EducationalApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, url: `${SITE}/tools/rank-predictor` }],
   };
   if (p === '/tools/photo-resizer') return {
@@ -122,6 +122,14 @@ export function metaFor(path: string): Meta {
     title: `Benefit Passport | ${BRAND}`,
     description: 'A one-page summary of the schemes a family can claim, the papers to carry and where to apply, with QR codes. Print it or show it at the CSC.',
     noindex: true, // personal page
+  };
+  if (p === '/deadlines') return {
+    title: `Deadline reminders: scholarships, PM-KISAN, JEE & NEET dates | ${BRAND}`,
+    description: 'Upcoming last dates for NSP scholarships, PM-KISAN e-KYC and instalments, crop insurance and JEE/NEET exam windows. Add any of them to your phone calendar, free, no login.',
+  };
+  if (p === '/resources') return {
+    title: `Free official resources: NCERT, NPTEL, SWAYAM, DigiLocker | ${BRAND}`,
+    description: 'Only government and IIT-run free resources: NCERT books, DIKSHA, SWAYAM, NPTEL, scholarships, education loans, skills and job portals.',
   };
   if (p === '/contact') return {
     title: `Contact Aarambh: report a correction or get help | ${BRAND}`,
@@ -143,7 +151,7 @@ export function allRoutes(): string[] {
     '/', '/check', '/schemes', ...SCHEMES.map((s) => `/schemes/${s.slug}`),
     '/documents', ...DOCS.map((d) => `/documents/${d.id}`),
     '/services', '/scholarships', '/exams', ...EXAMS.map((e) => `/exams/${e.id}`),
-    '/tools/rank-predictor', '/tools/photo-resizer', '/how-we-verify', '/about', '/contact',
+    '/tools/rank-predictor', '/tools/photo-resizer', '/deadlines', '/resources', '/how-we-verify', '/about', '/contact',
   ];
 }
 

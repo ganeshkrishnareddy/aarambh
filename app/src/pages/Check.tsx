@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { useT } from '../i18n';
 import { Link } from 'react-router';
 import { MatchCard } from '../components/MatchCard';
 import { Passbook, PassbookBar } from '../components/Passbook';
@@ -10,6 +11,7 @@ import { nextQuestions, questionFor } from '../engine/questions';
 import { useProfile } from '../state/profile';
 
 export default function Check() {
+  const t = useT();
   const { profile, set, reset, answered } = useProfile();
   const [skipped, setSkipped] = useState<Fact[]>([]);
   const [history, setHistory] = useState<Fact[]>([]);
@@ -46,17 +48,17 @@ export default function Check() {
         <div>
           {done ? (
             <div className="card rise p-6 sm:p-8">
-              <span className="chip bg-leaf-soft text-leaf">All done</span>
-              <h1 className="mt-3 text-3xl font-bold">Here is what your family can claim</h1>
+              <span className="chip bg-leaf-soft text-leaf">{t('All done')}</span>
+              <h1 className="mt-3 text-3xl font-bold">{t('Here is what your family can claim')}</h1>
               <p className="mt-2 text-muted">
                 {skipped.length
                   ? `You skipped ${skipped.length} question${skipped.length > 1 ? 's' : ''}; schemes that depend on them are marked "Likely, check below".`
-                  : 'Every scheme below was checked against your answers.'}
+                  : t('Every scheme below was checked against your answers.')}
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
-                {skipped.length > 0 && <button className="btn btn-primary" onClick={() => setSkipped([])}>Answer skipped questions</button>}
-                <Link to="/passport" className="btn btn-sun">Get my Benefit Passport</Link>
-                <button className="btn btn-ghost" onClick={startOver}>Start over</button>
+                {skipped.length > 0 && <button className="btn btn-primary" onClick={() => setSkipped([])}>{t('Answer skipped questions')}</button>}
+                <Link to="/passport" className="btn btn-sun">{t('Get my Benefit Passport')}</Link>
+                <button className="btn btn-ghost" onClick={startOver}>{t('Start over')}</button>
               </div>
             </div>
           ) : (

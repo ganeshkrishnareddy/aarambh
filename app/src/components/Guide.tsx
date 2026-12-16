@@ -1,13 +1,16 @@
 import type { ReactNode } from 'react';
+import { Icon, type IconName } from './Icons';
 import { NavLink } from 'react-router';
 
-const TABS = [
-  { to: '/documents', label: 'Documents' },
-  { to: '/services', label: 'Citizen services' },
-  { to: '/scholarships', label: 'Scholarships' },
-  { to: '/exams', label: 'Exams & cutoffs' },
-  { to: '/tools/rank-predictor', label: 'Rank predictor' },
-  { to: '/tools/photo-resizer', label: 'Photo resizer' },
+const TABS: { to: string; label: string; icon: IconName }[] = [
+  { to: '/documents', label: 'Documents', icon: 'documents' },
+  { to: '/services', label: 'Citizen services', icon: 'services' },
+  { to: '/scholarships', label: 'Scholarships', icon: 'scholarship' },
+  { to: '/exams', label: 'Exams & cutoffs', icon: 'cutoffs' },
+  { to: '/tools/rank-predictor', label: 'Rank predictor', icon: 'rank' },
+  { to: '/tools/photo-resizer', label: 'Photo resizer', icon: 'photo' },
+  { to: '/deadlines', label: 'Deadlines', icon: 'deadlines' },
+  { to: '/resources', label: 'Resources', icon: 'resources' },
 ];
 
 /** Shared header for the guide pages, with tabs between them. */
@@ -18,9 +21,9 @@ export function GuideHead({ kicker, title, intro, children }: { kicker: string; 
         {TABS.map((t) => (
           <NavLink
             key={t.to} to={t.to}
-            className={({ isActive }) => `shrink-0 rounded-full border px-4 py-2.5 text-sm font-semibold ${isActive ? 'border-ink bg-ink text-white' : 'border-line bg-white text-ink hover:border-ink-2'}`}
+            className={({ isActive }) => `inline-flex shrink-0 items-center gap-1.5 rounded-full border py-2 pl-2.5 pr-4 text-sm font-semibold ${isActive ? 'border-ink bg-ink text-white' : 'border-line bg-white text-ink hover:border-ink-2'}`}
           >
-            {t.label}
+            <Icon name={t.icon} size={22} />{t.label}
           </NavLink>
         ))}
       </nav>

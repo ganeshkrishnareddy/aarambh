@@ -5,7 +5,7 @@
 //    Every source is kept separately and shown side by side, so disagreement is visible, never averaged away.
 // Points are copied as published (bands become their two end points). Checked 16 Dec 2026.
 
-export type Kind = 'result' | 'estimate';
+export type Kind = 'result' | 'trend' | 'estimate';
 export interface RankSource {
   label: string; url: string; year: number; kind: Kind;
   /** [marks, rank] pairs, any order. */
@@ -18,7 +18,13 @@ export interface PercentileExam extends Base {
 export interface TableExam extends Base {
   method: 'table'; maxMarks: number; marksLabel: string; sources: RankSource[];
 }
-export type RankExam = PercentileExam | TableExam;
+export interface QualifyExam extends Base {
+  method: 'qualify'; maxMarks: number; subjects: string[]; subjectMax: number;
+  /** Official minimums per category: [each subject, aggregate]. */
+  cutoffs: Record<string, [number, number]>;
+  stats: string; year: number; source: { label: string; url: string };
+}
+export type RankExam = PercentileExam | TableExam | QualifyExam;
 
 const CD = 'CollegeDekho';
 
@@ -28,6 +34,22 @@ export const RANK_EXAMS: RankExam[] = [
     candidates: 1_475_103, candidatesYear: 2025,
     candidatesSource: { label: 'Careers360: JEE Main 2025 candidates appeared', url: 'https://engineering.careers360.com/articles/how-many-students-appeared-for-jee-mains-2025-april-session' },
     official: 'https://jeemain.nta.nic.in', examPage: '/exams/jee-main',
+  },
+  {
+    id: 'jee-advanced', name: 'JEE Advanced (IIT entrance): do I qualify?', short: 'JEE Advanced', body: 'IITs', method: 'qualify',
+    maxMarks: 360, subjects: ['Physics', 'Chemistry', 'Mathematics'], subjectMax: 120, year: 2025,
+    cutoffs: { 'Common Rank List (General)': [7, 74], 'GEN-EWS': [6, 66], 'OBC-NCL': [6, 66], SC: [3, 37], ST: [3, 37], 'Any PwD list': [3, 37] },
+    stats: '1,80,422 candidates appeared in both papers; 54,378 qualified.',
+    source: { label: 'IIT Kanpur: JEE (Advanced) 2025 results', url: 'https://iitk.ac.in/jee-advanced-2025-results' },
+    note: 'IITs do not publish a marks-vs-rank list, so this checks the official qualifying marks instead of guessing a rank.',
+    official: 'https://jeeadv.ac.in',
+  },
+  {
+    id: 'mht-cet', name: 'MHT CET (Maharashtra) – PCM group', short: 'MHT CET', body: 'State CET Cell, Maharashtra', method: 'percentile',
+    candidates: 422_663, candidatesYear: 2025,
+    candidatesSource: { label: 'Free Press Journal: MHT CET 2025 PCM results (4,22,663 of 4,64,263 appeared)', url: 'https://www.freepressjournal.in/education/mht-cet-2025-pcm-group-results-declared-22-candidates-score-perfect-100-percentile' },
+    note: 'Some reports say 4,22,863 appeared; the 200-candidate difference does not change your rank meaningfully. CAP merit also uses tie-breaks.',
+    official: 'https://cetcell.mahacet.org',
   },
   {
     id: 'cat', name: 'CAT (IIM MBA entrance)', short: 'CAT', body: 'IIMs', method: 'percentile',
@@ -79,14 +101,24 @@ export const RANK_EXAMS: RankExam[] = [
         points: [[91, 1], [83.33, 4], [80, 13], [75, 39], [70, 129], [65, 335], [60, 652], [55, 1127], [50, 1854], [45, 2989], [41.33, 4226]] },
     ],
   },
+  {
+    id: 'clat', name: 'CLAT UG (National Law Universities)', short: 'CLAT', body: 'Consortium of NLUs', method: 'table', maxMarks: 120, marksLabel: 'marks out of 120',
+    official: 'https://consortiumofnlus.ac.in',
+    note: 'Three past years are shown so you can see how much the same marks moved between an easy and a hard paper.',
+    sources: [2024, 2025, 2026].map((year, i) => ({
+      label: `Careers360: CLAT marks at key ranks, ${year}`, url: 'https://law.careers360.com/articles/clat-2027-marks-to-rank-converter', year, kind: 'trend' as Kind,
+      points: ([[500, 95, 90, 95.5], [1000, 90, 87.5, 91.5], [1500, 88.5, 85.5, 88.75], [2000, 86.75, 84, 86.5], [3000, 84, 81, 83], [4000, 81.5, 79, 80.25], [5000, 79.5, 77, 78], [10000, 72, 70, 69.75], [15000, 65.5, 64, 63.5], [20000, 59.5, 58.5, 58], [30000, 48, 49, 50], [40000, 35.5, 38, 40.75]] as const)
+        .map((r) => [r[i + 1], r[0]] as [number, number]),
+    })),
+  },
 ];
 
 /** Exams people ask for that are not added yet, and the honest reason. */
 export const NOT_YET: { name: string; why: string }[] = [
-  { name: 'KCET (Karnataka)', why: 'Only "expected" tables exist and they contradict themselves; rank also mixes 50% PUC marks.' },
-  { name: 'MHT CET (Maharashtra)', why: 'We could not confirm the official number of candidates for each group.' },
-  { name: 'WBJEE (West Bengal)', why: 'Published tables are unlabelled or estimates that disagree with each other.' },
-  { name: 'GATE (other papers)', why: 'Each paper needs its own data; only Computer Science is checked so far.' },
+  { name: 'KCET (Karnataka)', why: 'KEA prints ranks only on each student\'s rank card, and the rank mixes 50% PUC marks. Only pre-result guesses exist (3.31 lakh appeared in 2025).' },
+  { name: 'WBJEE (West Bengal)', why: 'No published marks-vs-rank list after results; only estimates (about 1.02 lakh appeared in 2025).' },
+  { name: 'COMEDK UGET', why: 'Only pre-result estimates that disagree with each other; ranks are on individual rank cards.' },
+  { name: 'GATE (papers other than CS)', why: 'Each paper needs its own checked data; only Computer Science is added so far.' },
 ];
 
 export const rankFromPercentile = (p: number, n: number) =>

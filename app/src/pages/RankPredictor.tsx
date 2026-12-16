@@ -4,7 +4,7 @@ import { GuideHead } from '../components/Guide';
 import { cutoffFor, type Cat } from '../data/guides/cutoffs';
 import { JOSAA_SOURCES, JOSAA_YEAR, NIT_CSE } from '../data/guides/josaa';
 import {
-  estimateTable, NOT_YET, RANK_EXAMS, rankFromPercentile, type PercentileExam, type RankExam, type TableExam,
+  estimateTable, NOT_YET, RANK_EXAMS, rankFromPercentile, type PercentileExam, type QualifyExam, type RankExam, type TableExam,
 } from '../data/guides/ranks';
 
 const CATS: [Cat, string][] = [['GEN', 'General'], ['EWS', 'EWS'], ['OBC', 'OBC-NCL'], ['SC', 'SC'], ['ST', 'ST']];
@@ -16,17 +16,22 @@ export default function RankPredictor() {
   const [raw, setRaw] = useState(params.get('v') ?? params.get('p') ?? '');
   const [cat, setCat] = useState<Cat>((params.get('c') as Cat) ?? 'GEN');
   const [shown, setShown] = useState(raw !== '');
+  const [subj, setSubj] = useState<string[]>(['', '', '']);
+  const [qcat, setQcat] = useState('Common Rank List (General)');
 
   const max = exam.method === 'percentile' ? 100 : exam.maxMarks;
   const v = Number(raw);
-  const valid = raw.trim() !== '' && Number.isFinite(v) && v >= 0 && v <= max;
+  const subjNums = subj.map(Number);
+  const valid = exam.method === 'qualify'
+    ? subj.every((s, i) => s.trim() !== '' && Number.isFinite(subjNums[i]) && subjNums[i] >= -60 && subjNums[i] <= exam.subjectMax)
+    : raw.trim() !== '' && Number.isFinite(v) && v >= 0 && v <= max;
 
-  const pick = (id: string) => { setRaw(''); setShown(false); setParams({ exam: id }, { replace: true }); };
+  const pick = (id: string) => { setRaw(''); setSubj(['', '', '']); setShown(false); setParams({ exam: id }, { replace: true }); };
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!valid) return;
     setShown(true);
-    setParams({ exam: exam.id, v: String(v), ...(exam.id === 'jee-main' ? { c: cat } : {}) }, { replace: true });
+    if (exam.method !== 'qualify') setParams({ exam: exam.id, v: String(v), ...(exam.id === 'jee-main' ? { c: cat } : {}) }, { replace: true });
   };
 
   return (
@@ -47,6 +52,24 @@ export default function RankPredictor() {
         </div>
 
         <form onSubmit={submit} className="card mt-3 grid gap-4 p-5 sm:grid-cols-[1fr_auto_auto] sm:items-end">
+          {exam.method === 'qualify' ? (
+            <div className="grid gap-3 sm:col-span-2 sm:grid-cols-4">
+              {exam.subjects.map((s, i) => (
+                <label key={s} className="block">
+                  <span className="text-sm font-bold">{s}</span>
+                  <input inputMode="decimal" value={subj[i]} placeholder={`of ${exam.subjectMax}`}
+                    onChange={(e) => { const n = [...subj]; n[i] = e.target.value; setSubj(n); setShown(false); }}
+                    className="mt-1 w-full rounded-full border-[1.5px] border-line bg-white px-4 py-3 text-lg font-semibold outline-none focus:border-ink" />
+                </label>
+              ))}
+              <label className="block">
+                <span className="text-sm font-bold">Rank list</span>
+                <select value={qcat} onChange={(e) => { setQcat(e.target.value); setShown(false); }} className="mt-1 w-full rounded-full border-[1.5px] border-line bg-white px-4 py-3">
+                  {Object.keys(exam.cutoffs).map((k) => <option key={k}>{k}</option>)}
+                </select>
+              </label>
+            </div>
+          ) : (
           <label className="block">
             <span className="text-sm font-bold">{exam.method === 'percentile' ? `Your ${exam.short} percentile` : `Your ${exam.short} score (${exam.marksLabel})`}</span>
             <input
@@ -56,6 +79,7 @@ export default function RankPredictor() {
               aria-invalid={raw !== '' && !valid}
             />
           </label>
+          )}
           {exam.id === 'jee-main' && (
             <label className="block">
               <span className="text-sm font-bold">Category</span>
@@ -65,13 +89,15 @@ export default function RankPredictor() {
             </label>
           )}
           <button className="btn btn-primary min-h-12">Predict</button>
-          {raw !== '' && !valid && <p className="text-sm font-semibold text-no sm:col-span-3">Enter a number between 0 and {max}.</p>}
+          {exam.method !== 'qualify' && raw !== '' && !valid && <p className="text-sm font-semibold text-no sm:col-span-3">Enter a number between 0 and {max}.</p>}
           <p className="text-xs text-muted sm:col-span-3">{exam.name} · conducted by {exam.body}{exam.note ? `. ${exam.note}` : ''}</p>
         </form>
 
         {shown && valid && (exam.method === 'percentile'
           ? <PercentileResult exam={exam} p={v} cat={cat} />
-          : <TableResult exam={exam} marks={v} />)}
+          : exam.method === 'qualify'
+            ? <QualifyResult exam={exam} marks={subjNums} list={qcat} />
+            : <TableResult exam={exam} marks={v} />)}
 
         <section className="mt-10">
           <h2 className="text-lg font-bold">Not added yet, and why</h2>
@@ -167,7 +193,7 @@ function TableResult({ exam, marks }: { exam: TableExam; marks: number }) {
             <li key={s.label} className="flex items-start justify-between gap-3 py-2.5">
               <div className="min-w-0 text-sm">
                 <a className="font-semibold underline-offset-2 hover:underline" href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a>
-                <span className="block text-xs text-muted">{s.year} · {s.kind === 'result' ? 'from published result data' : 'estimate made before results'}</span>
+                <span className="block text-xs text-muted">{s.year} · {s.kind === 'result' ? 'from published result data' : s.kind === 'trend' ? 'approximate past-year data' : 'estimate made before results'}</span>
               </div>
               <p className="money shrink-0 text-right font-bold">
                 {rank != null ? `≈ ${fmt(rank)}` : bound === 'better-than' ? `better than ${fmt(edge!)}` : `beyond ${fmt(edge!)}`}
@@ -175,6 +201,28 @@ function TableResult({ exam, marks }: { exam: TableExam; marks: number }) {
             </li>
           ))}
         </ul>
+      </section>
+    </Shell>
+  );
+}
+
+function QualifyResult({ exam, marks, list }: { exam: QualifyExam; marks: number[]; list: string }) {
+  const [each, agg] = exam.cutoffs[list];
+  const total = marks.reduce((a, b) => a + b, 0);
+  const subjOk = marks.map((m) => m >= each);
+  const ok = subjOk.every(Boolean) && total >= agg;
+  return (
+    <Shell exam={exam}>
+      <section className="card p-5">
+        <p className="text-xs font-bold uppercase tracking-wide text-muted">{list} · official {exam.year} qualifying marks</p>
+        <p className={`mt-1 text-3xl font-extrabold ${ok ? 'text-leaf' : 'text-no'}`}>{ok ? '✓ You would have qualified' : 'Not enough to qualify'}</p>
+        <ul className="mt-4 divide-y divide-line text-sm">
+          {exam.subjects.map((s, i) => (
+            <li key={s} className="flex justify-between py-2"><span>{s}: {marks[i]} / {exam.subjectMax}</span><span className={`font-bold ${subjOk[i] ? 'text-leaf' : 'text-no'}`}>{subjOk[i] ? '✓' : '✕'} needs {each}</span></li>
+          ))}
+          <li className="flex justify-between py-2 font-semibold"><span>Total: {total} / {exam.maxMarks}</span><span className={total >= agg ? 'text-leaf' : 'text-no'}>{total >= agg ? '✓' : '✕'} needs {agg}</span></li>
+        </ul>
+        <p className="mt-3 text-sm text-muted">{exam.stats} Source: <a className="underline" href={exam.source.url} target="_blank" rel="noopener noreferrer">{exam.source.label}</a>.</p>
       </section>
     </Shell>
   );

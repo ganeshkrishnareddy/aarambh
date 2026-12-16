@@ -3,15 +3,8 @@ import { Link } from 'react-router';
 import type { Lang, Profile, Scheme } from '../data/types';
 import { offlineReply, type Reply } from '../assistant/tools';
 import { useProfile } from '../state/profile';
+import { LANGS, setLang, useLang } from '../i18n';
 
-const LANGS: { code: Lang; label: string; bcp: string }[] = [
-  { code: 'en', label: 'English', bcp: 'en-IN' }, { code: 'hi', label: 'हिन्दी', bcp: 'hi-IN' },
-  { code: 'te', label: 'తెలుగు', bcp: 'te-IN' }, { code: 'ta', label: 'தமிழ்', bcp: 'ta-IN' },
-  { code: 'kn', label: 'ಕನ್ನಡ', bcp: 'kn-IN' }, { code: 'ml', label: 'മലയാളം', bcp: 'ml-IN' },
-  { code: 'mr', label: 'मराठी', bcp: 'mr-IN' }, { code: 'bn', label: 'বাংলা', bcp: 'bn-IN' },
-  { code: 'gu', label: 'ગુજરાતી', bcp: 'gu-IN' }, { code: 'pa', label: 'ਪੰਜਾਬੀ', bcp: 'pa-IN' },
-  { code: 'or', label: 'ଓଡ଼ିଆ', bcp: 'or-IN' },
-];
 
 const HELLO: Partial<Record<Lang, string>> = {
   en: 'Namaste! I am Sahayak. Ask me about any government scheme, or tell me about your family and I will find what you can claim.',
@@ -61,20 +54,17 @@ function Rich({ text }: { text: string }) {
     : n)}</>;
 }
 
-const plain = (t: string) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_#`]/g, '').replace(/₹/g, 'rupees ');
-
 type SR = { lang: string; interimResults: boolean; start(): void; stop(): void; onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null; onend: (() => void) | null; onerror: (() => void) | null };
 const SpeechRec = (typeof window !== 'undefined' ? (window as unknown as { SpeechRecognition?: new () => SR; webkitSpeechRecognition?: new () => SR }).SpeechRecognition ?? (window as unknown as { webkitSpeechRecognition?: new () => SR }).webkitSpeechRecognition : undefined);
 
 export default function Sahayak() {
   const { profile, merge } = useProfile();
   const [open, setOpen] = useState(false);
-  const [lang, setLang] = useState<Lang>(() => (localStorage.getItem('aarambh.lang') as Lang) || 'en');
+  const lang = useLang();
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [input, setInput] = useState('');
   const [busy, setBusy] = useState(false);
   const [listening, setListening] = useState(false);
-  const [speak, setSpeak] = useState(false);
   const [aiDownUntil, setAiDownUntil] = useState(0);
   const pendingRef = useRef<Reply['pending']>(null);
   const listRef = useRef<HTMLDivElement>(null);
@@ -82,20 +72,7 @@ export default function Sahayak() {
   const profileRef = useRef(profile);
   profileRef.current = profile;
 
-  useEffect(() => { localStorage.setItem('aarambh.lang', lang); }, [lang]);
   useEffect(() => { listRef.current?.scrollTo({ top: listRef.current.scrollHeight, behavior: 'smooth' }); }, [msgs, busy]);
-
-  const say = useCallback((text: string) => {
-    if (!speak || !('speechSynthesis' in window)) return;
-    const u = new SpeechSynthesisUtterance(plain(text));
-    const bcp = LANGS.find((l) => l.code === lang)!.bcp;
-    u.lang = bcp;
-    const v = speechSynthesis.getVoices().find((x) => x.lang === bcp) ?? speechSynthesis.getVoices().find((x) => x.lang.startsWith(lang));
-    if (v) u.voice = v;
-    u.rate = 0.95;
-    speechSynthesis.cancel();
-    speechSynthesis.speak(u);
-  }, [speak, lang]);
 
   const send = useCallback(async (raw: string) => {
     const text = raw.trim();
@@ -128,8 +105,7 @@ export default function Sahayak() {
     pendingRef.current = reply.pending ?? null;
     setMsgs((m) => [...m, { who: 'bot', text: reply.text, schemes: reply.schemes, offline: reply.offline, saved: [...new Set(saved)] }]);
     setBusy(false);
-    say(reply.text);
-  }, [busy, lang, aiDownUntil, merge, say]);
+  }, [busy, lang, aiDownUntil, merge]);
 
   useEffect(() => {
     const h = (e: Event) => {
@@ -191,14 +167,7 @@ export default function Sahayak() {
             >
               {LANGS.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}
             </select>
-            <button
-              onClick={() => { setSpeak((s) => !s); window.speechSynthesis?.cancel(); }}
-              aria-pressed={speak} aria-label={speak ? 'Stop reading answers aloud' : 'Read answers aloud'}
-              className={`grid h-9 w-9 place-items-center rounded-full ${speak ? 'bg-sun text-ink' : 'bg-white/10'}`}
-            >
-              <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2"><path d="M11 5 6 9H3v6h3l5 4V5z" />{speak && <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" />}</svg>
-            </button>
-            <button onClick={() => { setOpen(false); window.speechSynthesis?.cancel(); }} aria-label="Close Sahayak" className="grid h-9 w-9 place-items-center rounded-full bg-white/10 text-xl">×</button>
+            <button onClick={() => setOpen(false)} aria-label="Close Sahayak" className="grid h-9 w-9 place-items-center rounded-full bg-white/10 text-xl">×</button>
           </header>
 
           <div ref={listRef} className="flex-1 space-y-3 overflow-y-auto px-4 py-4" aria-live="polite">

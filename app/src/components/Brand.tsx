@@ -1,4 +1,5 @@
 import { Link, NavLink, useLocation } from 'react-router';
+import { LanguagePicker, useT } from '../i18n';
 
 /** The tricolour ribbon from the logo, used as a divider. */
 export function Ribbon({ className = '' }: { className?: string }) {
@@ -20,6 +21,7 @@ const nav = [
 
 export function Header() {
   const location = useLocation();
+  const t = useT();
   return (
     <header data-noprint className="sticky top-0 z-30 border-b border-line/70 bg-paper/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2.5">
@@ -35,11 +37,11 @@ export function Header() {
                 `rounded-full px-3.5 py-2 text-sm font-semibold transition lg:px-4 ${isActive || n.also?.some((p) => location.pathname.startsWith(p)) ? 'bg-ink text-white' : 'text-ink hover:bg-ink-soft'}`
               }
             >
-              {n.label}
+              {t(n.label)}
             </NavLink>
           ))}
         </nav>
-        <Link to="/check" className="btn btn-sun min-h-11 px-4 py-2 text-sm md:hidden">Check now</Link>
+        <div className="flex items-center gap-2"><LanguagePicker /><Link to="/check" className="btn btn-sun min-h-11 px-4 py-2 text-sm md:hidden">{t('Check now')}</Link></div>
       </div>
     </header>
   );
@@ -47,11 +49,12 @@ export function Header() {
 
 export function MobileNav() {
   const location = useLocation();
+  const t = useT();
   return (
     <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 border-t border-line bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden" aria-label="Quick">
       {nav.filter((n) => n.short).map((n) => (
         <NavLink key={n.to} to={n.to} className={({ isActive }) => `relative py-3.5 text-center text-xs font-bold ${isActive || n.also?.some((p) => location.pathname.startsWith(p)) ? 'text-ink after:absolute after:inset-x-6 after:top-0 after:h-0.5 after:rounded-full after:bg-saffron' : 'text-muted'}`}>
-          {n.short}
+          {t(n.short)}
         </NavLink>
       ))}
     </nav>
@@ -59,6 +62,7 @@ export function MobileNav() {
 }
 
 export function Footer() {
+  const t = useT();
   const col = 'text-sm leading-relaxed';
   const head = 'mb-2 text-xs font-bold uppercase tracking-widest text-sun';
   const link = 'block py-1 underline-offset-4 hover:text-white hover:underline';
@@ -73,11 +77,11 @@ export function Footer() {
         </div>
         <nav aria-label="Families" className={col}>
           <p className={head}>For families</p>
-          {[['/check', 'Check my family'], ['/schemes', 'All schemes'], ['/passport', 'Benefit Passport'], ['/documents', 'Documents'], ['/services', 'Citizen services']].map(([to, l]) => <Link key={to} className={link} to={to}>{l}</Link>)}
+          {[['/check', 'Check my family'], ['/schemes', 'All schemes'], ['/passport', 'Benefit Passport'], ['/documents', 'Documents'], ['/services', 'Citizen services']].map(([to, l]) => <Link key={to} className={link} to={to}>{t(l)}</Link>)}
         </nav>
         <nav aria-label="Students" className={col}>
           <p className={head}>For students</p>
-          {[['/scholarships', 'Scholarships'], ['/exams', 'Exam cutoffs'], ['/tools/rank-predictor', 'JEE rank predictor'], ['/tools/photo-resizer', 'Photo resizer']].map(([to, l]) => <Link key={to} className={link} to={to}>{l}</Link>)}
+          {[['/scholarships', 'Scholarships'], ['/exams', 'Exam cutoffs'], ['/tools/rank-predictor', 'Rank predictor'], ['/tools/photo-resizer', 'Photo resizer'], ['/deadlines', 'Deadline reminders'], ['/resources', 'Free resources']].map(([to, l]) => <Link key={to} className={link} to={to}>{t(l)}</Link>)}
         </nav>
         <div className={`${col} col-span-2 lg:col-span-1`}>
           <p className={head}>Stay safe</p>

@@ -31,6 +31,8 @@ const router = createBrowserRouter([
       { path: '/tools/photo-resizer', lazy: () => import('./pages/PhotoResizer').then((m) => ({ Component: m.default })) },
       { path: '/how-we-verify', lazy: () => import('./pages/HowWeVerify').then((m) => ({ Component: m.default })) },
       { path: '/passport', lazy: () => import('./pages/Passport').then((m) => ({ Component: m.default })) },
+      { path: '/deadlines', lazy: () => import('./pages/Deadlines').then((m) => ({ Component: m.default })) },
+      { path: '/resources', lazy: () => import('./pages/Resources').then((m) => ({ Component: m.default })) },
       { path: '/contact', lazy: () => import('./pages/Contact').then((m) => ({ Component: m.default })) },
       { path: '/about', lazy: () => import('./pages/About').then((m) => ({ Component: m.default })) },
       // Old URLs from the first Aarambh (also 301-redirected by Firebase Hosting).

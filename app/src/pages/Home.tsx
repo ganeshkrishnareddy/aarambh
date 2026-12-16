@@ -1,4 +1,6 @@
 import { useMemo } from 'react';
+import { useT } from '../i18n';
+import { Icon, type IconName } from '../components/Icons';
 import { Link, useNavigate } from 'react-router';
 import { openSahayak } from '../assistant/open';
 import { Ribbon } from '../components/Brand';
@@ -22,6 +24,8 @@ export default function Home() {
   const example = useMemo(() => matchAll(SCHEMES, EXAMPLE), []);
   const { profile, merge } = useProfile();
   const go = useNavigate();
+  const t = useT();
+  const tr = t;
   const states = new Set(SCHEMES.filter((s) => s.state).map((s) => s.state)).size;
 
   const pickState = (state: string) => { merge({ state }); go('/check'); };
@@ -32,18 +36,17 @@ export default function Home() {
         <Sunrise />
         <div className="relative mx-auto grid max-w-6xl gap-10 px-4 pb-14 pt-10 lg:grid-cols-[1.1fr_1fr] lg:pt-16">
           <div>
-            <p className="chip bg-white text-leaf ring-1 ring-line">Free · No Aadhaar · No signup</p>
+            <p className="chip bg-white text-leaf ring-1 ring-line">{t('Free · No Aadhaar · No signup')}</p>
             <h1 className="mt-5 text-[2.6rem] font-extrabold leading-[1.02] sm:text-6xl">
-              Every rupee your family is owed.
-              <span className="block text-saffron-deep">Counted honestly.</span>
+              {t('Every rupee your family is owed.')}
+              <span className="block text-saffron-deep">{t('Counted honestly.')}</span>
             </h1>
             <p className="mt-5 max-w-xl text-lg text-muted">
-              Answer a few simple questions. Aarambh checks {SCHEMES.length} central and state schemes, shows exactly
-              <em> why</em> you qualify, and never mixes loans or insurance into your cash total.
+              {t('Answer a few simple questions. Aarambh checks {n} central and state schemes, shows exactly why you qualify, and never mixes loans or insurance into your cash total.', SCHEMES.length)}
             </p>
 
             <div className="mt-7 max-w-xl">
-              <label htmlFor="state" className="text-sm font-bold">Start with your state</label>
+              <label htmlFor="state" className="text-sm font-bold">{t('Start with your state')}</label>
               <div className="mt-2 flex flex-col gap-3 sm:flex-row">
                 <select
                   id="state"
@@ -51,12 +54,12 @@ export default function Home() {
                   onChange={(e) => e.target.value && pickState(e.target.value)}
                   className="w-full rounded-full border-[1.5px] border-line bg-white px-5 py-3.5 text-base font-semibold outline-none focus:border-ink"
                 >
-                  <option value="" disabled>Choose state / UT…</option>
+                  <option value="" disabled>{t('Choose state / UT…')}</option>
                   {STATES.map((s) => <option key={s}>{s}</option>)}
                 </select>
-                <Link to="/check" className="btn btn-primary shrink-0 px-6">Check my family →</Link>
+                <Link to="/check" className="btn btn-primary shrink-0 px-6">{t('Check my family →')}</Link>
               </div>
-              <p className="mt-2 text-xs text-muted">About 2 minutes. Your answers stay on this phone.</p>
+              <p className="mt-2 text-xs text-muted">{t('About 2 minutes. Your answers stay on this phone.')}</p>
               <button
                 type="button" onClick={() => openSahayak()}
                 className="mt-4 inline-flex items-center gap-2 rounded-full border border-line bg-white py-1.5 pl-1.5 pr-4 text-sm font-semibold text-ink hover:border-ink-2"
@@ -113,14 +116,14 @@ export default function Home() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 pb-16">
-        <h2 className="max-w-2xl text-3xl font-bold sm:text-4xl">More than schemes</h2>
-        <p className="mt-2 max-w-2xl text-muted">Free tools for the papers, exams and forms that families deal with every year.</p>
+        <h2 className="max-w-2xl text-3xl font-bold sm:text-4xl">{t('More than schemes')}</h2>
+        <p className="mt-2 max-w-2xl text-muted">{t('Free tools for the papers, exams and forms that families deal with every year.')}</p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {TOOLS.map((t) => (
             <Link key={t.to} to={t.to} className="card group flex gap-4 p-5 transition hover:-translate-y-0.5 hover:border-ink-2">
-              <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-saffron-soft font-display text-2xl font-extrabold text-saffron-deep">{t.icon}</span>
+              <span aria-hidden className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-saffron-soft text-ink transition group-hover:-rotate-3 group-hover:bg-paper-2"><Icon name={t.icon} size={34} /></span>
               <span>
-                <span className="block text-lg font-bold leading-snug group-hover:text-ink-2">{t.title}</span>
+                <span className="block text-lg font-bold leading-snug group-hover:text-ink-2">{tr(t.title)}</span>
                 <span className="mt-0.5 block text-sm text-muted">{t.desc}</span>
               </span>
             </Link>
@@ -158,13 +161,16 @@ export default function Home() {
 const POPULAR = ['pm-kisan-samman-nidhi', 'ayushman-bharat-pm-jay', 'pm-awas-yojana-gramin', 'pm-ujjwala-yojana', 'sukanya-samriddhi-yojana', 'central-sector-scholarship-nsp']
   .map((slug) => SCHEMES.find((s) => s.slug === slug)).filter((s): s is NonNullable<typeof s> => !!s);
 
-const TOOLS = [
-  { to: '/passport', icon: '▤', title: 'Benefit Passport', desc: 'One printable page with your total, papers to carry and QR codes to each official portal.' },
-  { to: '/tools/rank-predictor', icon: '#', title: 'Rank predictor', desc: 'JEE Main, NEET, CAT, GATE, AP & TG EAPCET, with every source shown side by side.' },
-  { to: '/exams', icon: '↗', title: 'Exam cutoffs, 10 years', desc: 'UPSC, JEE Main, NEET and GATE cutoffs by category, with trend charts.' },
-  { to: '/tools/photo-resizer', icon: '◱', title: 'Photo & signature resizer', desc: 'Exact size and KB for exam forms. Works on your phone; nothing is uploaded.' },
-  { to: '/scholarships', icon: '✦', title: 'Scholarships', desc: 'Central, state and private scholarships with the real income and marks rules.' },
-  { to: '/documents', icon: '✓', title: 'Get your documents right', desc: 'Aadhaar, ration card, income and caste certificates: fees, steps and common mistakes.' },
+const TOOLS: { to: string; icon: IconName; title: string; desc: string }[] = [
+  { to: '/passport', icon: 'passport', title: 'Benefit Passport', desc: 'One printable page with your total, papers to carry and QR codes to each official portal.' },
+  { to: '/deadlines', icon: 'deadlines', title: 'Deadline reminders', desc: 'Scholarship last dates, PM-KISAN checks and exam windows, added to your phone calendar.' },
+  { to: '/tools/rank-predictor', icon: 'rank', title: 'Rank predictor', desc: 'JEE Main & Advanced, NEET, MHT CET, CAT, CLAT, GATE, AP & TG EAPCET, every source shown.' },
+  { to: '/exams', icon: 'cutoffs', title: 'Exam cutoffs, 10 years', desc: 'UPSC, JEE Main, NEET and GATE cutoffs by category, with trend charts.' },
+  { to: '/tools/photo-resizer', icon: 'photo', title: 'Photo & signature resizer', desc: 'Exact size and KB for exam forms. Works on your phone; nothing is uploaded.' },
+  { to: '/scholarships', icon: 'scholarship', title: 'Scholarships', desc: 'Central, state and private scholarships with the real income and marks rules.' },
+  { to: '/documents', icon: 'documents', title: 'Get your documents right', desc: 'Aadhaar, ration card, income and caste certificates: fees, steps and common mistakes.' },
+  { to: '/resources', icon: 'resources', title: 'Free official resources', desc: 'NCERT, NPTEL, SWAYAM, DigiLocker, loans and skills: only government and IIT links.' },
+  { to: '/services', icon: 'services', title: 'Citizen services', desc: 'Step-by-step help for certificates, pensions and everyday government services.' },
 ];
 
 function Stat({ n, l }: { n: string; l: string }) {

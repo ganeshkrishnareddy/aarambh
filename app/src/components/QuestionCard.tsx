@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useT } from '../i18n';
 import type { Profile } from '../data/types';
 import { STATES, type Question } from '../engine/questions';
 import { inrShort } from '../lib/format';
@@ -15,24 +16,25 @@ export function QuestionCard({
   onSkip?: () => void;
   onBack?: () => void;
 }) {
+  const t = useT();
   return (
     <div key={q.fact} className="card rise p-5 sm:p-7">
       <div className="flex items-center justify-between gap-3">
-        <span className="chip bg-ink-soft text-ink">Question {step}</span>
+        <span className="chip bg-ink-soft text-ink">{t('Question {n}', step)}</span>
         {stake && stake.schemes > 0 && (
           <span className="chip bg-saffron-soft text-saffron-deep">
-            {stake.cash > 0 ? `Decides up to ${inrShort(stake.cash)}` : `Affects ${stake.schemes} scheme${stake.schemes > 1 ? 's' : ''}`}
+            {stake.cash > 0 ? t('Decides up to {n}', inrShort(stake.cash)) : `Affects ${stake.schemes} scheme${stake.schemes > 1 ? 's' : ''}`}
           </span>
         )}
       </div>
-      <h1 className="mt-4 text-2xl font-bold leading-tight sm:text-[1.7rem]">{q.text}</h1>
-      {q.help && <p className="mt-1 text-sm text-muted">{q.help}</p>}
+      <h1 className="mt-4 text-2xl font-bold leading-tight sm:text-[1.7rem]">{t(q.text)}</h1>
+      {q.help && <p className="mt-1 text-sm text-muted">{t(q.help)}</p>}
       <div className="mt-5">
         {q.kind === 'state' && <StatePicker onPick={onAnswer} />}
         {q.kind === 'yesno' && (
           <div className="grid grid-cols-2 gap-3">
-            <button className="option justify-center py-4 text-lg font-bold" onClick={() => onAnswer(true)}>Yes</button>
-            <button className="option justify-center py-4 text-lg font-bold" onClick={() => onAnswer(false)}>No</button>
+            <button className="option justify-center py-4 text-lg font-bold" onClick={() => onAnswer(true)}>{t('Yes')}</button>
+            <button className="option justify-center py-4 text-lg font-bold" onClick={() => onAnswer(false)}>{t('No')}</button>
           </div>
         )}
         {q.kind === 'single' && (
@@ -40,8 +42,8 @@ export function QuestionCard({
             {q.options!.map((o) => (
               <button key={o.value} className="option" onClick={() => onAnswer(o.value)}>
                 <span>
-                  <span className="block font-semibold">{o.label}</span>
-                  {o.hint && <span className="block text-xs text-muted">{o.hint}</span>}
+                  <span className="block font-semibold">{t(o.label)}</span>
+                  {o.hint && <span className="block text-xs text-muted">{t(o.hint)}</span>}
                 </span>
               </button>
             ))}
@@ -51,10 +53,10 @@ export function QuestionCard({
         {q.kind === 'number' && <NumberPick q={q} onDone={onAnswer} />}
       </div>
       <div className="mt-5 flex items-center justify-between text-sm">
-        {onBack ? <button className="font-semibold text-muted hover:text-ink" onClick={onBack}>← Back</button> : <span />}
+        {onBack ? <button className="font-semibold text-muted hover:text-ink" onClick={onBack}>{t('← Back')}</button> : <span />}
         {onSkip && q.kind !== 'state' && (
           <button className="font-semibold text-muted underline-offset-4 hover:text-ink hover:underline" onClick={onSkip}>
-            Not sure, skip
+            {t('Not sure, skip')}
           </button>
         )}
       </div>
@@ -63,6 +65,7 @@ export function QuestionCard({
 }
 
 function StatePicker({ onPick }: { onPick: (s: string) => void }) {
+  const t = useT();
   const [q, setQ] = useState('');
   const list = STATES.filter((s) => s.toLowerCase().includes(q.trim().toLowerCase()));
   return (
@@ -71,7 +74,7 @@ function StatePicker({ onPick }: { onPick: (s: string) => void }) {
         autoFocus
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder="Type your state…"
+        placeholder={t('Type your state…')}
         aria-label="Search state"
         className="w-full rounded-xl border-[1.5px] border-line bg-white px-4 py-3 text-lg outline-none focus:border-ink"
       />
@@ -85,6 +88,7 @@ function StatePicker({ onPick }: { onPick: (s: string) => void }) {
 }
 
 function Multi({ q, onDone }: { q: Question; onDone: (v: string[]) => void }) {
+  const t = useT();
   const [sel, setSel] = useState<string[]>([]);
   const toggle = (v: string) =>
     setSel((s) => (v === 'none' ? ['none'] : s.includes(v) ? s.filter((x) => x !== v) : [...s.filter((x) => x !== 'none'), v]));
@@ -97,14 +101,14 @@ function Multi({ q, onDone }: { q: Question; onDone: (v: string[]) => void }) {
               {sel.includes(o.value) && <svg viewBox="0 0 12 12" className="size-3"><path d="M2 6.5 5 9l5-6" stroke="currentColor" strokeWidth="2" fill="none" /></svg>}
             </span>
             <span>
-              <span className="block font-semibold">{o.label}</span>
-              {o.hint && <span className="block text-xs text-muted">{o.hint}</span>}
+              <span className="block font-semibold">{t(o.label)}</span>
+              {o.hint && <span className="block text-xs text-muted">{t(o.hint)}</span>}
             </span>
           </button>
         ))}
       </div>
       <button className="btn btn-primary mt-4 w-full sm:w-auto" disabled={!sel.length} onClick={() => onDone(sel)}>
-        Continue
+        {t('Continue')}
       </button>
     </div>
   );

@@ -1,3 +1,4 @@
+import { LangNote } from './i18n/LangNote';
 import { Suspense, lazy, useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router';
 import { Footer, Header, MobileNav } from './components/Brand';
@@ -45,6 +46,7 @@ export default function App() {
         Skip to content
       </a>
       <Header />
+      <LangNote />
       <main id="main">
         <Outlet />
       </main>
