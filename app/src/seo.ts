@@ -105,9 +105,9 @@ export function metaFor(path: string): Meta {
     };
   }
   if (p === '/tools/rank-predictor') return {
-    title: `JEE Main rank predictor: percentile to rank & NIT CSE chances | ${BRAND}`,
-    description: 'Turn your JEE Main percentile into an approximate rank, check JEE Advanced eligibility by category, and see which NITs\' CSE closed at that rank in JoSAA 2024.',
-    jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'JEE Main rank predictor', applicationCategory: 'EducationalApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, url: `${SITE}/tools/rank-predictor` }],
+    title: `Rank predictor: JEE Main, NEET, CAT, GATE, AP & TG EAPCET | ${BRAND}`,
+    description: 'Estimate your rank for JEE Main, NEET UG, CAT, GATE CS, AP EAPCET and TG EAPCET from published result data, with every source shown side by side, plus NIT CSE chances for JEE.',
+    jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Exam rank predictor', applicationCategory: 'EducationalApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, url: `${SITE}/tools/rank-predictor` }],
   };
   if (p === '/tools/photo-resizer') return {
     title: `Free exam photo & signature resizer (JEE, NEET, UPSC, SSC) | ${BRAND}`,
@@ -115,16 +115,21 @@ export function metaFor(path: string): Meta {
     jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Exam photo & signature resizer', applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, url: `${SITE}/tools/photo-resizer` }],
   };
   if (p === '/how-we-verify') return {
-    title: `How we verify every scheme | ${BRAND}`,
-    description: 'Every amount is checked against an official or well-sourced public page, with the date we checked it. Where sources disagree, we show the lower amount.',
+    title: `How we verify: the story of one scheme, step by step | ${BRAND}`,
+    description: 'Follow PM-KISAN from a government web page to your phone: official source, cross-check, rules turned into checks, honest counting, dated links and corrections.',
   };
   if (p === '/passport') return {
     title: `Benefit Passport | ${BRAND}`,
     description: 'A one-page summary of the schemes a family can claim, the papers to carry and where to apply, with QR codes. Print it or show it at the CSC.',
     noindex: true, // personal page
   };
+  if (p === '/contact') return {
+    title: `Contact Aarambh: report a correction or get help | ${BRAND}`,
+    description: 'Report a wrong amount or broken link on WhatsApp, find free help in person, and call the right official helpline: cyber fraud 1930, PM-KISAN, Ayushman, UIDAI and more.',
+    jsonLd: [{ '@context': 'https://schema.org', '@type': 'ContactPage', name: 'Contact Aarambh', url: `${SITE}/contact` }],
+  };
   if (p === '/about') return {
-    title: `About Aarambh, privacy and disclaimer`,
+    title: `About Aarambh: why we built it, privacy and disclaimer`,
     description: 'Aarambh is an independent, free citizen help tool by ProgVision. Not a government website. Your answers stay on your device.',
   };
   return notFound();
@@ -138,7 +143,7 @@ export function allRoutes(): string[] {
     '/', '/check', '/schemes', ...SCHEMES.map((s) => `/schemes/${s.slug}`),
     '/documents', ...DOCS.map((d) => `/documents/${d.id}`),
     '/services', '/scholarships', '/exams', ...EXAMS.map((e) => `/exams/${e.id}`),
-    '/tools/rank-predictor', '/tools/photo-resizer', '/how-we-verify', '/about',
+    '/tools/rank-predictor', '/tools/photo-resizer', '/how-we-verify', '/about', '/contact',
   ];
 }
 
@@ -148,7 +153,7 @@ export function legacyRedirects(): [string, string][] {
   for (const [from, toSlug] of Object.entries(SLUG_REDIRECTS)) out.push([`/schemes/${from}`, `/schemes/${toSlug}`]);
   out.push(['/schemes/lakshmir-bhandar', '/schemes/annapurna-yojana-west-bengal']);
   for (const p of ['/jobs', '/tracker', '/community']) out.push([p, '/']);
-  out.push(['/my-data', '/about'], ['/help', '/about'], ['/feedback', '/about'], ['/legal/**', '/about']);
+  out.push(['/my-data', '/about'], ['/help', '/contact'], ['/feedback', '/contact'], ['/legal/**', '/about']);
   // Dedupe by source.
   return [...new Map(out).entries()];
 }

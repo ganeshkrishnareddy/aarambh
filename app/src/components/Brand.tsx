@@ -91,7 +91,8 @@ export function Footer() {
           <p>© 2026 Aarambh by ProgVision · Amounts checked against official sources, see each scheme's date.</p>
           <p className="flex flex-wrap gap-x-4 gap-y-1">
             <Link className="hover:text-white" to="/how-we-verify">How we verify</Link>
-            <Link className="hover:text-white" to="/about#contact">Report a correction</Link>
+            <Link className="hover:text-white" to="/contact">Contact & corrections</Link>
+            <Link className="hover:text-white" to="/about">About us</Link>
             <Link className="hover:text-white" to="/about#privacy">Privacy</Link>
             <Link className="hover:text-white" to="/about#my-data">Delete my answers</Link>
           </p>

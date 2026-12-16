@@ -96,6 +96,23 @@ export default function Home() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 pb-16">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <h2 className="text-2xl font-bold sm:text-3xl">Most searched schemes</h2>
+          <Link to="/schemes" className="text-sm font-semibold text-ink-2 underline">All {SCHEMES.length} schemes →</Link>
+        </div>
+        <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {POPULAR.map((s) => (
+            <li key={s.slug}>
+              <Link to={`/schemes/${s.slug}`} className="card flex h-full items-center justify-between gap-3 p-4 transition hover:-translate-y-0.5 hover:border-ink-2">
+                <span className="min-w-0"><span className="block font-bold leading-snug">{s.name.en}</span><span className="text-xs text-muted">{s.level === 'central' ? 'All India' : s.state}</span></span>
+                <span className="money shrink-0 text-right text-sm font-bold text-leaf">{s.amountLabel.split(' (')[0]}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pb-16">
         <h2 className="max-w-2xl text-3xl font-bold sm:text-4xl">More than schemes</h2>
         <p className="mt-2 max-w-2xl text-muted">Free tools for the papers, exams and forms that families deal with every year.</p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -128,16 +145,22 @@ export default function Home() {
               If someone does, it is a scam. Aarambh only links to official government portals.
             </p>
           </div>
-          <Link to="/schemes" className="btn btn-primary shrink-0">Browse all schemes</Link>
+          <div className="flex shrink-0 flex-wrap gap-2">
+            <Link to="/contact" className="btn btn-ghost bg-white">Official helplines</Link>
+            <Link to="/schemes" className="btn btn-primary">Browse all schemes</Link>
+          </div>
         </div>
       </section>
     </>
   );
 }
 
+const POPULAR = ['pm-kisan-samman-nidhi', 'ayushman-bharat-pm-jay', 'pm-awas-yojana-gramin', 'pm-ujjwala-yojana', 'sukanya-samriddhi-yojana', 'central-sector-scholarship-nsp']
+  .map((slug) => SCHEMES.find((s) => s.slug === slug)).filter((s): s is NonNullable<typeof s> => !!s);
+
 const TOOLS = [
   { to: '/passport', icon: '▤', title: 'Benefit Passport', desc: 'One printable page with your total, papers to carry and QR codes to each official portal.' },
-  { to: '/tools/rank-predictor', icon: '#', title: 'JEE rank predictor', desc: 'Percentile to rank, JEE Advanced eligibility and NIT CSE chances.' },
+  { to: '/tools/rank-predictor', icon: '#', title: 'Rank predictor', desc: 'JEE Main, NEET, CAT, GATE, AP & TG EAPCET, with every source shown side by side.' },
   { to: '/exams', icon: '↗', title: 'Exam cutoffs, 10 years', desc: 'UPSC, JEE Main, NEET and GATE cutoffs by category, with trend charts.' },
   { to: '/tools/photo-resizer', icon: '◱', title: 'Photo & signature resizer', desc: 'Exact size and KB for exam forms. Works on your phone; nothing is uploaded.' },
   { to: '/scholarships', icon: '✦', title: 'Scholarships', desc: 'Central, state and private scholarships with the real income and marks rules.' },

@@ -210,12 +210,12 @@
       },
       {
         "source": "/help",
-        "destination": "/about",
+        "destination": "/contact",
         "type": 301
       },
       {
         "source": "/feedback",
-        "destination": "/about",
+        "destination": "/contact",
         "type": 301
       },
       {
