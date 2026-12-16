@@ -50,7 +50,7 @@ export const JOSAA_SOURCES = [
   { label: 'Careers360: NIT CSE cut-offs 2024, round 1', url: 'https://news.careers360.com/nit-cut-off-2024-btech-cse-computer-science-engineering-josaa-opening-closing-ranks-karnataka-tiruchirappalli' },
   { label: 'NIT Trichy: JoSAA/CSAB 2024 opening & closing ranks', url: 'https://nitt.edu/home/admissions/btech/JoSAA_CSAB_Opening%20and%20Closing%20Rank%20(B.Tech.%20%20B.Arch.)%20%202024.pdf' },
   { label: 'Physics Wallah: NIT Warangal cut-off', url: 'https://www.pw.live/iit-jee/exams/nit-warangal-cut-off' },
-  { label: 'Careers360: JEE Main 2025 candidates appeared', url: 'https://engineering.careers360.com/articles/how-many-students-appeared-for-jee-mains-2025-april-session' },
+  { label: 'Adda247 (NTA figures): JEE Main 2025 unique candidates', url: 'https://www.adda247.com/school/jee-mains-result-2025-session-2-live-scorecard-download-link-at-jeemain-nta-nic-in/' },
 ];
 
 /** NTA percentile → approximate Common Rank: share of candidates who scored above you. */

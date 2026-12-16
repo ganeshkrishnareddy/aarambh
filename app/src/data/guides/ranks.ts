@@ -32,7 +32,7 @@ export const RANK_EXAMS: RankExam[] = [
   {
     id: 'jee-main', name: 'JEE Main (B.E./B.Tech)', short: 'JEE Main', body: 'NTA', method: 'percentile',
     candidates: 1_475_103, candidatesYear: 2025,
-    candidatesSource: { label: 'Careers360: JEE Main 2025 candidates appeared', url: 'https://engineering.careers360.com/articles/how-many-students-appeared-for-jee-mains-2025-april-session' },
+    candidatesSource: { label: 'Adda247 (NTA figures): JEE Main 2025 unique candidates', url: 'https://www.adda247.com/school/jee-mains-result-2025-session-2-live-scorecard-download-link-at-jeemain-nta-nic-in/' },
     official: 'https://jeemain.nta.nic.in', examPage: '/exams/jee-main',
   },
   {

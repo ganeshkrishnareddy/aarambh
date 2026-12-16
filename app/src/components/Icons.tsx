@@ -3,12 +3,20 @@ import type { ReactNode } from 'react';
 
 export type IconName =
   | 'passport' | 'rank' | 'cutoffs' | 'photo' | 'scholarship' | 'documents'
-  | 'deadlines' | 'resources' | 'services' | 'helpline' | 'schemes' | 'check' | 'instant';
+  | 'deadlines' | 'resources' | 'services' | 'helpline' | 'schemes' | 'check' | 'instant' | 'complaint';
 
 const ACCENT = 'var(--color-saffron, #ef8a17)';
 const SOFT = 'var(--color-sun, #fdb515)';
 
 const PATHS: Record<IconName, ReactNode> = {
+  // Megaphone with a tick: your complaint reaches the right desk
+  complaint: <>
+    <path d="M5 13v6h4l10 6V7L9 13z" />
+    <path d="M9 19l2 7h3l-1.5-7" />
+    <path d="M23 12.5a4 4 0 0 1 0 7" stroke={ACCENT} />
+    <circle cx="25" cy="7" r="4" fill={SOFT} stroke={ACCENT} />
+    <path d="M23.4 7l1.2 1.2 2-2.2" stroke={ACCENT} />
+  </>,
   // Phone with a lightning bolt: done in minutes
   instant: <>
     <rect x="8" y="3" width="16" height="26" rx="3" />

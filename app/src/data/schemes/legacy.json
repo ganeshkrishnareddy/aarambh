@@ -350,8 +350,8 @@
       "Rice card invalid or family member not listed in the digital eKYC roster"
     ],
     "portalName": "Dr NTR Vaidya Seva Trust Portal",
-    "officialUrl": "https://ysraarogyasri.ap.gov.in",
-    "sourceUrl": "https://ysraarogyasri.ap.gov.in",
+    "officialUrl": "https://drntrvaidyaseva.ap.gov.in",
+    "sourceUrl": "https://drntrvaidyaseva.ap.gov.in",
     "helpline": "104 / 1800-599-1111",
     "paymentNote": "Cashless treatment cover available 24/7 across network hospitals in AP, Hyderabad, Chennai & Bengaluru.",
     "lastVerified": "2026-11-20",
@@ -416,8 +416,8 @@
       "Geo-tagging photo rejection"
     ],
     "portalName": "PMAY-G Official Portal",
-    "officialUrl": "https://pmayg.nic.in",
-    "sourceUrl": "https://pmayg.nic.in",
+    "officialUrl": "https://pmayg.dord.gov.in",
+    "sourceUrl": "https://pmayg.dord.gov.in",
     "helpline": "1800-11-6446",
     "paymentNote": "Awaas+ scheme survey open for identified eligible homeless and kutcha-house families.",
     "lastVerified": "2026-11-20",
@@ -951,7 +951,7 @@
     ],
     "portalName": "Karnataka Seva Sindhu Portal",
     "officialUrl": "https://sevasindhugs.karnataka.gov.in",
-    "sourceUrl": "https://thesouthfirst.com/karnataka/karnataka-budget-2026-27-₹28608-crore-for-gruha-lakshmi-₹5300-crore-for-shakti/",
+    "sourceUrl": "https://thesouthfirst.com/karnataka/karnataka-budget-2026-27-%e2%82%b928608-crore-for-gruha-lakshmi-%e2%82%b95300-crore-for-shakti/",
     "helpline": "1902 / 080-22279954",
     "paymentNote": "Disbursed monthly to women designated as head of the family in ration cards.",
     "lastVerified": "2026-12-16",
@@ -1680,15 +1680,25 @@
       "Name missing from central BPL/SECC roster"
     ],
     "portalName": "NSAP Official Portal",
-    "officialUrl": "https://nsap.nic.in",
-    "sourceUrl": "https://nsap.nic.in",
+    "officialUrl": "https://nsap.dord.gov.in",
+    "sourceUrl": "https://nsap.dord.gov.in",
     "helpline": "011-24360652",
     "paymentNote": "Central baseline pension credited alongside respective state top-up schemes.",
     "lastVerified": "2026-11-20",
     "confidence": "listed",
     "includedIn": [
       "ntr-bharosa-pension-oap",
-      "ntr-bharosa-disability"
+      "ntr-bharosa-disability",
+      "kerala-welfare-pension",
+      "cheyutha-telangana",
+      "ganga-swarupa-gujarat",
+      "dsss-goa",
+      "up-old-age-pension",
+      "up-widow-pension",
+      "uk-old-age-pension",
+      "puducherry-old-age-pension",
+      "mvpy-bihar",
+      "niradhar-shravanbal-maharashtra"
     ]
   },
   {

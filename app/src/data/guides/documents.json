@@ -212,7 +212,7 @@
       "Submitting expired temporary certificates when life-long digital caste certificates are required.",
       "Sub-caste spelling discrepancies with official gazette notified list."
     ],
-    "official_link": "https://services.india.gov.in",
+    "official_link": "https://www.india.gov.in",
     "portal_name": "National Services / State e-District Portal",
     "last_verified": "2026-11-20"
   },
@@ -250,7 +250,7 @@
       "Using an Income Certificate older than 1 year (most schemes require validity within 12 months).",
       "Declaring individual income instead of comprehensive total family income."
     ],
-    "official_link": "https://services.india.gov.in",
+    "official_link": "https://www.india.gov.in",
     "portal_name": "State e-District / Revenue Portal",
     "last_verified": "2026-11-20"
   },
@@ -463,7 +463,7 @@
     "common_mistakes": [
       "Interrupted school certificates not covering the minimum statutory year threshold."
     ],
-    "official_link": "https://services.india.gov.in",
+    "official_link": "https://www.india.gov.in",
     "portal_name": "State e-District Portal",
     "last_verified": "2026-11-20"
   }

@@ -410,7 +410,7 @@
     "renewal_rules": "Minimum 55% marks in Class 9 & 11, and 60% in Class 10 board exams for renewal.",
     "official_portal_name": "National Scholarship Portal (NSP)",
     "official_url": "https://scholarships.gov.in",
-    "source_url": "https://dsel.education.gov.in/nmmss",
+    "source_url": "https://www.myscheme.gov.in/schemes/nmmss",
     "last_verified": "2026-11-28"
   },
   {
@@ -731,7 +731,7 @@
     "renewal_rules": "Submit renewal application on MahaDBT with passing marksheet.",
     "official_portal_name": "MahaDBT Official Portal",
     "official_url": "https://mahadbt.maharashtra.gov.in",
-    "source_url": "https://dhe.maharashtra.gov.in",
+    "source_url": "https://mahadbt.maharashtra.gov.in",
     "last_verified": "2026-11-28"
   },
   {
@@ -1235,7 +1235,7 @@
     "renewal_rules": "Fresh application required each academic year with passed semester marksheets.",
     "official_portal_name": "Tata Trusts Education Portal",
     "official_url": "https://www.tatatrusts.org",
-    "source_url": "https://igpedu.tatatrusts.org",
+    "source_url": "https://www.tatatrusts.org/our-work/education",
     "last_verified": "2026-11-28"
   },
   {
@@ -1477,7 +1477,7 @@
     "renewal_rules": "Funded for up to 2 years of Master degree studies in the United States.",
     "official_portal_name": "USIEF Official Portal",
     "official_url": "https://www.usief.org.in",
-    "source_url": "https://www.usief.org.in/Fellowships/Fulbright-Nehru-Masters-Fellowships.aspx",
+    "source_url": "https://usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/fulbright-nehru-masters-fellowships/",
     "last_verified": "2026-11-28"
   },
   {

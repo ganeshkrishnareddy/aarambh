@@ -110,7 +110,6 @@ export const CUTOFFS: CutoffSeries[] = [
     sources: [
       { label: 'Shiksha: GATE CSE cutoff', url: 'https://www.shiksha.com/engineering/articles/gate-cutoff-mark-for-cse-blogId-225445' },
       { label: 'CollegeDekho: GATE qualifying marks', url: 'https://www.collegedekho.com/articles/gate-qualifying-marks' },
-      { label: 'IMS: GATE qualifying marks', url: 'https://www.imsindia.com/gate-qualifying-marks/' },
     ],
     official: 'https://gate2026.iitg.ac.in',
   },

@@ -25,9 +25,23 @@ const crumbs = (items: [string, string][]) => ({
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + path })),
 });
+/** Google shows about 60 characters of a title: use the first candidate that fits. */
+const pick = (...titles: string[]) => titles.find((t) => t.length <= 60) ?? clip(titles.at(-1)!, 60);
 const clip = (s: string, n = 158) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 
+/** Every title and description, kept inside what search results show. */
 export function metaFor(path: string): Meta {
+  const m = rawMeta(path);
+  let title = m.title;
+  if (title.length > 60) title = title.replace(` | ${BRAND}`, '');
+  if (title.length > 60) title = clip(title, 60);
+  const p = path.replace(/\/+$/, '') || '/';
+  // Every inner page gets a breadcrumb trail, so results show "Aarambh › Page" instead of a bare URL.
+  const jsonLd = m.jsonLd ?? (p !== '/' && !m.noindex ? [crumbs([['Home', '/'], [title.replace(` | ${BRAND}`, '').split(':')[0], p]])] : undefined);
+  return { ...m, title, description: clip(m.description, 160), jsonLd };
+}
+
+function rawMeta(path: string): Meta {
   const p = path.replace(/\/+$/, '') || '/';
   const [, a, b] = p.split('/');
 
@@ -51,7 +65,7 @@ export function metaFor(path: string): Meta {
     if (!s) return notFound();
     const where = s.level === 'central' ? 'All India' : s.state;
     return {
-      title: `${s.name.en}: ${s.amountLabel} | ${BRAND}`,
+      title: pick(`${s.name.en}: ${s.amountLabel} | ${BRAND}`, `${s.name.en}: ${s.amountLabel}`, `${s.name.en}: eligibility, amount & how to apply`, `${s.name.en}: eligibility & how to apply`, `${s.name.en} | ${BRAND}`, s.name.en),
       description: clip(`${s.summary.en} ${where}. Who can apply, documents and how to apply. Last checked ${s.lastVerified}.`),
       body: `${s.summary.en}\n\nWhat it gives: ${s.amountLabel}\n\nHow to apply:\n${s.steps.map((x, i) => `${i + 1}. ${x}`).join('\n')}\n\nOfficial portal: ${s.officialUrl}`,
       jsonLd: [
@@ -71,7 +85,7 @@ export function metaFor(path: string): Meta {
     const d = DOCS.find((x) => x.id === b);
     if (!d) return notFound();
     return {
-      title: `${d.name.en}: how to apply, fees and mistakes to avoid | ${BRAND}`,
+      title: pick(`${d.name.en}: how to apply, fees & mistakes | ${BRAND}`, `${d.name.en}: how to apply, fees & mistakes`, `${d.name.en.split(' (')[0]}: how to apply, fees & mistakes`, `How to get ${d.name.en.split(' (')[0]}: fees & steps`, d.name.en),
       description: clip(`${d.summary.en} Fee: ${d.fees}. Step by step, with the official portal.`),
       body: `${d.summary.en}\n\n${d.steps.map((x, i) => `${i + 1}. ${x}`).join('\n')}`,
       jsonLd: [crumbs([['Home', '/'], ['Documents', '/documents'], [d.name.en, `/documents/${d.id}`]]),
@@ -96,7 +110,9 @@ export function metaFor(path: string): Meta {
     const c = CUTOFFS.find((x) => x.examId === e.id);
     const short = e.name.split(' (')[0];
     return {
-      title: c ? `${short} cutoff ${c.years.at(-1)!.year}–${c.years[0].year}, eligibility & dates | ${BRAND}` : `${short}: eligibility, pattern, dates & fees | ${BRAND}`,
+      title: c
+        ? pick(`${short} cutoff ${c.years.at(-1)!.year}–${c.years[0].year}, eligibility & dates | ${BRAND}`, `${short} cutoff ${c.years.at(-1)!.year}–${c.years[0].year}, eligibility & dates`, `${short.split(" ").slice(0, 3).join(" ")} cutoff ${c.years.at(-1)!.year}–${c.years[0].year} & eligibility`, `${short} cutoffs by year`)
+        : pick(`${short}: eligibility, pattern, dates & fees | ${BRAND}`, `${short}: eligibility, pattern, dates & fees`, `${short}: eligibility & exam pattern`),
       description: clip(c
         ? `${short} qualifying cutoff for every year from ${c.years.at(-1)!.year} to ${c.years[0].year}, by category, with trend chart. Plus eligibility, pattern, fees and photo size rules.`
         : `${short} by ${e.conducting_body}: eligibility, pattern, exam dates, fees and how to apply.`),
@@ -105,7 +121,7 @@ export function metaFor(path: string): Meta {
     };
   }
   if (p === '/tools/rank-predictor') return {
-    title: `Rank predictor: JEE Main, JEE Advanced, NEET, MHT CET, CAT, CLAT, GATE, EAPCET | ${BRAND}`,
+    title: `Rank predictor: JEE Main, NEET, CAT, CLAT, GATE, EAPCET`,
     description: 'Estimate your rank for JEE Main, NEET UG, MHT CET, CAT, CLAT, GATE CS, AP and TG EAPCET from published data with every source side by side, plus an official JEE Advanced qualifying check.',
     jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Exam rank predictor', applicationCategory: 'EducationalApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, url: `${SITE}/tools/rank-predictor` }],
   };
@@ -124,15 +140,19 @@ export function metaFor(path: string): Meta {
     noindex: true, // personal page
   };
   if (p === '/free-services') return {
-    title: `Free government services in minutes: e-PAN, voter ID, Ayushman card | ${BRAND}`,
+    title: `Free govt services in minutes: e-PAN, voter ID, Ayushman`,
     description: 'Official services that cost nothing and work from your phone: e-Aadhaar, free Aadhaar document update, instant e-PAN, e-EPIC, ABHA, Ayushman card, eSanjeevani, PF balance, Sanchar Saathi and free helplines.',
   };
+  if (p === '/complaints') return {
+    title: `File a government complaint: CPGRAMS, 1930, RBI, 1915`,
+    description: 'Where to complain, directly to the department that must act: CPGRAMS public grievance, cyber fraud 1930, RBI Ombudsman, consumer helpline 1915, EPFO, insurance, ration 1967, RTI, women and child helplines. Free, official links only.',
+  };
   if (p === '/deadlines') return {
-    title: `Deadline reminders: scholarships, PM-KISAN, JEE & NEET dates | ${BRAND}`,
+    title: `Scholarship, PM-KISAN, JEE & NEET deadlines | ${BRAND}`,
     description: 'Upcoming last dates for NSP scholarships, PM-KISAN e-KYC and instalments, crop insurance and JEE/NEET exam windows. Add any of them to your phone calendar, free, no login.',
   };
   if (p === '/resources') return {
-    title: `Free official resources: NCERT, NPTEL, SWAYAM, DigiLocker | ${BRAND}`,
+    title: `Free official resources: NCERT, NPTEL, SWAYAM, DigiLocker`,
     description: 'Only government and IIT-run free resources: NCERT books, DIKSHA, SWAYAM, NPTEL, scholarships, education loans, skills and job portals.',
   };
   if (p === '/contact') return {
@@ -155,7 +175,7 @@ export function allRoutes(): string[] {
     '/', '/check', '/schemes', ...SCHEMES.map((s) => `/schemes/${s.slug}`),
     '/documents', ...DOCS.map((d) => `/documents/${d.id}`),
     '/services', '/scholarships', '/exams', ...EXAMS.map((e) => `/exams/${e.id}`),
-    '/tools/rank-predictor', '/tools/photo-resizer', '/free-services', '/deadlines', '/resources', '/how-we-verify', '/about', '/contact',
+    '/tools/rank-predictor', '/tools/photo-resizer', '/free-services', '/complaints', '/deadlines', '/resources', '/how-we-verify', '/about', '/contact',
   ];
 }
 

@@ -166,12 +166,15 @@ const POPULAR = ['pm-kisan-samman-nidhi', 'ayushman-bharat-pm-jay', 'pm-awas-yoj
 const TOOLS: { to: string; icon: IconName; title: string; desc: string }[] = [
   { to: '/passport', icon: 'passport', title: 'Benefit Passport', desc: 'One printable page with your total, papers to carry and QR codes to each official portal.' },
   { to: '/free-services', icon: 'instant', title: 'Free in minutes', desc: 'e-PAN, voter ID, Ayushman card, ABHA, PF balance, lost-phone block: official, free, on your phone.' },
+  { to: '/complaints', icon: 'complaint', title: 'File a complaint', desc: 'CPGRAMS, cyber fraud 1930, RBI Ombudsman, consumer 1915, ration 1967: straight to the department that must act.' },
   { to: '/deadlines', icon: 'deadlines', title: 'Deadline reminders', desc: 'Scholarship last dates, PM-KISAN checks and exam windows, added to your phone calendar.' },
   { to: '/tools/rank-predictor', icon: 'rank', title: 'Rank predictor', desc: 'JEE Main & Advanced, NEET, MHT CET, CAT, CLAT, GATE, AP & TG EAPCET, every source shown.' },
   { to: '/exams', icon: 'cutoffs', title: 'Exam cutoffs, 10 years', desc: 'UPSC, JEE Main, NEET and GATE cutoffs by category, with trend charts.' },
   { to: '/tools/photo-resizer', icon: 'photo', title: 'Photo & signature resizer', desc: 'Exact size and KB for exam forms. Works on your phone; nothing is uploaded.' },
   { to: '/scholarships', icon: 'scholarship', title: 'Scholarships', desc: 'Central, state and private scholarships with the real income and marks rules.' },
   { to: '/documents', icon: 'documents', title: 'Get your documents right', desc: 'Aadhaar, ration card, income and caste certificates: fees, steps and common mistakes.' },
+  { to: '/services', icon: 'services', title: 'Citizen services', desc: 'Aadhaar, PAN, passport, DigiLocker and more: the official steps, real fees and why forms get rejected.' },
+  { to: '/contact', icon: 'helpline', title: 'Helplines', desc: 'The right official number for fraud, health, pensions, women and children, and how to reach us.' },
   { to: '/resources', icon: 'resources', title: 'Free official resources', desc: 'NCERT, NPTEL, SWAYAM, DigiLocker, loans and skills: only government and IIT links.' },
 ];
 

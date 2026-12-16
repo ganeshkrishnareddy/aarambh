@@ -45,7 +45,7 @@ export default function Check() {
   return (
     <div className="mx-auto max-w-6xl px-4 pt-6">
       {profile.state && <PassbookBar matches={matches} />}
-      <div className="grid gap-6 lg:grid-cols-[1fr_380px] lg:items-start">
+      <div className="grid gap-6 lg:grid-cols-[1fr_380px] lg:items-start [&>*]:min-w-0">
         <div>
           {done ? (
             <div className="card rise p-6 sm:p-8">

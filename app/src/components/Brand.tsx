@@ -77,7 +77,7 @@ export function Footer() {
         </div>
         <nav aria-label="Families" className={col}>
           <p className={head}>For families</p>
-          {[['/check', 'Check my family'], ['/schemes', 'All schemes'], ['/free-services', 'Free in minutes'], ['/passport', 'Benefit Passport'], ['/documents', 'Documents'], ['/services', 'Citizen services']].map(([to, l]) => <Link key={to} className={link} to={to}>{t(l)}</Link>)}
+          {[['/check', 'Check my family'], ['/schemes', 'All schemes'], ['/free-services', 'Free in minutes'], ['/complaints', 'File a complaint'], ['/passport', 'Benefit Passport'], ['/documents', 'Documents'], ['/services', 'Citizen services']].map(([to, l]) => <Link key={to} className={link} to={to}>{t(l)}</Link>)}
         </nav>
         <nav aria-label="Students" className={col}>
           <p className={head}>For students</p>

@@ -341,7 +341,7 @@
     "correction_or_lost_doc_process": "Download certified digitally signed copies from DigiLocker or state portal archive using original application number.",
     "helpline": "1902 (AP) / 1800-599-4455 / State Social Welfare Helpline",
     "official_portal_name": "National Services / State e-District Portal",
-    "official_url": "https://services.india.gov.in",
+    "official_url": "https://www.india.gov.in",
     "source_url": "https://socialjustice.gov.in",
     "last_verified": "2026-11-20"
   },
@@ -411,7 +411,7 @@
     "correction_or_lost_doc_process": "Re-download verified EWS record via DigiLocker using Revenue Certificate registration ID.",
     "helpline": "State Revenue Department Helpline",
     "official_portal_name": "National Government Services Portal",
-    "official_url": "https://services.india.gov.in",
+    "official_url": "https://www.india.gov.in",
     "source_url": "https://dopt.gov.in",
     "last_verified": "2026-11-20"
   },
@@ -652,7 +652,7 @@
     "helpline": "State Land Revenue Grievance Helpline",
     "official_portal_name": "State Land Records Portal (Meebhoomi / Dharani)",
     "official_url": "https://meebhoomi.ap.gov.in",
-    "source_url": "https://landrecords.gov.in",
+    "source_url": "https://dilrmp.gov.in",
     "last_verified": "2026-11-20"
   }
 ]

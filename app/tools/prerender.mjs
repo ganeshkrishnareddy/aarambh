@@ -3,7 +3,7 @@
 // Also writes 404.html (served with a real 404 status by Firebase), sitemap.xml, robots.txt and llms.txt.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { runnerImport } from 'vite';
+import { createServer, runnerImport } from 'vite';
 
 const DIST = new URL('../dist/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
 const { module: seo } = await runnerImport('/src/seo.ts');
@@ -11,9 +11,12 @@ const { module: data } = await runnerImport('/src/data/schemes.ts');
 const { SITE, metaFor, allRoutes, legacyRedirects } = seo;
 
 const shell = readFileSync(join(DIST, 'index.html'), 'utf8');
+// Real page HTML, rendered with the app's own routes (a dev-mode server lets lazy pages load).
+const ssr = await createServer({ server: { middlewareMode: true, hmr: false }, appType: 'custom', logLevel: 'error' });
+const { render } = await ssr.ssrLoadModule('/src/entry-server.tsx');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-function page(path, meta) {
+async function page(path, meta) {
   const url = SITE + (path === '/' ? '/' : path);
   let h = shell
     .replace(/<title>[^<]*<\/title>/, `<title>${esc(meta.title)}</title>`)
@@ -27,28 +30,33 @@ function page(path, meta) {
     ...(meta.jsonLd ?? []).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].join('\n    ');
   h = h.replace('</head>', `    ${extra}\n  </head>`);
-  const body = `<noscript><main style="font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px"><h1>${esc(meta.title)}</h1><p>${esc(meta.description)}</p>${meta.body ? `<pre style="white-space:pre-wrap;font-family:inherit">${esc(meta.body)}</pre>` : ''}<p><a href="/">Aarambh home</a> · <a href="/schemes">All schemes</a> · <a href="/check">Check my family</a></p></main></noscript>`;
-  return h.replace('<div id="root"></div>', `<div id="root"></div>\n    ${body}`);
+  const html = await render(path === '/404' ? '/__missing__' : path);
+  if (!html || /Unexpected Application Error/.test(html)) throw new Error('prerender failed for ' + path);
+  return h.replace('<div id="root"></div>', `<div id="root">${html}</div>`);
 }
 
 const routes = allRoutes();
 for (const r of routes) {
   const file = r === '/' ? join(DIST, 'index.html') : join(DIST, r.slice(1), 'index.html');
   mkdirSync(dirname(file), { recursive: true });
-  writeFileSync(file, page(r, metaFor(r)));
+  writeFileSync(file, await page(r, metaFor(r)));
 }
 // Pages that must exist as files but stay out of the sitemap (personal / no-index).
 for (const r of ['/passport']) {
   mkdirSync(join(DIST, r.slice(1)), { recursive: true });
-  writeFileSync(join(DIST, r.slice(1), 'index.html'), page(r, metaFor(r)));
+  writeFileSync(join(DIST, r.slice(1), 'index.html'), await page(r, metaFor(r)));
 }
-writeFileSync(join(DIST, '404.html'), page('/404', metaFor('/__missing__')));
+writeFileSync(join(DIST, '404.html'), await page('/404', metaFor('/__missing__')));
+await ssr.close();
 
 const today = new Date().toISOString().slice(0, 10);
+// A scheme page changes when we re-check it; everything else is rebuilt with each release.
+const checked = new Map(data.SCHEMES.map((s) => [`/schemes/${s.slug}`, s.lastVerified]));
+const lastmod = (r) => checked.get(r) ?? today;
 const prio = (r) => (r === '/' ? '1.0' : r === '/check' || r === '/schemes' ? '0.9' : r.split('/').length > 2 ? '0.7' : '0.8');
 writeFileSync(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${routes.map((r) => `  <url><loc>${SITE}${r === '/' ? '/' : r}</loc><lastmod>${today}</lastmod><priority>${prio(r)}</priority></url>`).join('\n')}
+${routes.map((r) => `  <url><loc>${SITE}${r === '/' ? '/' : r}</loc><lastmod>${lastmod(r)}</lastmod><priority>${prio(r)}</priority></url>`).join('\n')}
 </urlset>
 `);
 
