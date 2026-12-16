@@ -76,7 +76,7 @@ Wrong amounts are the biggest risk; a judge only needs to catch one. So:
 - **Pre-rendered pages** for every scheme, so Google and AI search engines see real content (keeps your SEO work).
 - **Same URLs** (`/schemes/:slug`, `/documents/:slug`, …) so existing links and search rankings keep working.
 - **Chatbot:** Firebase AI Logic with the Gemini Developer API free tier, which runs on your **free Spark plan**, no
-  server and no billing. Protected with Firebase App Check (now required for AI Logic). Claude or other paid APIs
+  server and no billing. Protected with Firebase App Check (now required for AI Logic). Other paid APIs
   would need a server (Blaze plan), so Gemini is the practical choice here.
 - **Analytics:** keep Google Analytics (G-8JNS7HXC5N), privacy wording made accurate ("we count page visits; your
   answers never leave your device").
