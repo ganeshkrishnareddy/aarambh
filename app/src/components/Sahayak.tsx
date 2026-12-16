@@ -1,4 +1,5 @@
 import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { useName } from '../i18n';
 import { Link } from 'react-router';
 import type { Lang, Profile, Scheme } from '../data/types';
 import { offlineReply, type Reply } from '../assistant/tools';
@@ -58,6 +59,7 @@ type SR = { lang: string; interimResults: boolean; start(): void; stop(): void; 
 const SpeechRec = (typeof window !== 'undefined' ? (window as unknown as { SpeechRecognition?: new () => SR; webkitSpeechRecognition?: new () => SR }).SpeechRecognition ?? (window as unknown as { webkitSpeechRecognition?: new () => SR }).webkitSpeechRecognition : undefined);
 
 export default function Sahayak() {
+  const nm = useName();
   const { profile, merge } = useProfile();
   const [open, setOpen] = useState(false);
   const lang = useLang();
@@ -187,7 +189,7 @@ export default function Sahayak() {
                     {m.schemes.map((s) => (
                       <li key={s.id}>
                         <Link to={`/schemes/${s.slug}`} onClick={() => window.innerWidth < 768 && setOpen(false)} className="block rounded-xl border border-line bg-paper px-3 py-2 hover:border-ink-2">
-                          <span className="block text-sm font-bold text-ink">{s.name.en}</span>
+                          <span className="block text-sm font-bold text-ink">{nm(s.name)}</span>
                           <span className="block text-xs text-muted">{s.level === 'central' ? 'All India' : s.state} · {s.amountLabel}</span>
                         </Link>
                       </li>

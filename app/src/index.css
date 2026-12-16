@@ -93,3 +93,6 @@
   .passport-row, section { break-inside: avoid; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* Indic scripts break apart with wide tracking: keep letter-spacing normal outside English. */
+html:not([lang^="en"]) [class*="tracking-"] { letter-spacing: normal; }

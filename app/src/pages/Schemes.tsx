@@ -1,9 +1,11 @@
 import { useMemo, useState } from 'react';
+import { useName } from '../i18n';
 import { Link } from 'react-router';
 import { BUCKET_LABEL, SCHEMES } from '../data/schemes';
 import type { Bucket } from '../data/types';
 
 export default function Schemes() {
+  const nm = useName();
   const [q, setQ] = useState('');
   const [state, setState] = useState('');
   const [bucket, setBucket] = useState<Bucket | ''>('');
@@ -50,7 +52,7 @@ export default function Schemes() {
                 <span className="chip bg-ink-soft text-ink">{s.level === 'central' ? 'Central' : s.state}</span>
                 <span className="chip border border-line text-muted">{s.category}</span>
               </span>
-              <span className="font-display text-lg font-bold leading-snug">{s.name.en}</span>
+              <span className="font-display text-lg font-bold leading-snug">{nm(s.name)}</span>
               <span className="mt-auto text-sm font-semibold text-leaf">{s.amountLabel}</span>
             </Link>
           </li>

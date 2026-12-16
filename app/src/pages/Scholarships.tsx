@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { useName } from '../i18n';
 import { GuideHead, Steps } from '../components/Guide';
 import { SCHOLARSHIPS, type Scholarship } from '../data/guides';
 import { inrShort } from '../lib/format';
@@ -10,6 +11,7 @@ const LEVELS: Record<string, string> = { school: 'School', UG: 'Degree (UG)', PG
 const STATUS: Record<Scholarship['deadline_status'], string> = { open: 'Open', closed: 'Closed', upcoming: 'Opens soon' };
 
 export default function Scholarships() {
+  const nm = useName();
   const [level, setLevel] = useState('');
   const [prov, setProv] = useState('');
   const [openOnly, setOpenOnly] = useState(false);
@@ -50,7 +52,7 @@ export default function Scholarships() {
               </span>
               {s.levels.map((l) => <span key={l} className="chip border border-line text-muted">{LEVELS[l] ?? l}</span>)}
             </div>
-            <h2 className="mt-2 text-lg font-bold leading-snug">{s.name.en}</h2>
+            <h2 className="mt-2 text-lg font-bold leading-snug">{nm(s.name)}</h2>
             <p className="text-sm text-muted">{s.provider_name}</p>
             <p className="money mt-2 text-lg font-extrabold text-leaf">{s.amount_label}</p>
             <dl className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">

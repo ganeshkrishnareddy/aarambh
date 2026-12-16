@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { useName } from '../i18n';
 import { useT } from '../i18n';
 import { Icon, type IconName } from '../components/Icons';
 import { Link, useNavigate } from 'react-router';
@@ -21,6 +22,7 @@ const EXAMPLE: Profile = {
 };
 
 export default function Home() {
+  const nm = useName();
   const example = useMemo(() => matchAll(SCHEMES, EXAMPLE), []);
   const { profile, merge } = useProfile();
   const go = useNavigate();
@@ -107,7 +109,7 @@ export default function Home() {
           {POPULAR.map((s) => (
             <li key={s.slug}>
               <Link to={`/schemes/${s.slug}`} className="card flex h-full items-center justify-between gap-3 p-4 transition hover:-translate-y-0.5 hover:border-ink-2">
-                <span className="min-w-0"><span className="block font-bold leading-snug">{s.name.en}</span><span className="text-xs text-muted">{s.level === 'central' ? 'All India' : s.state}</span></span>
+                <span className="min-w-0"><span className="block font-bold leading-snug">{nm(s.name)}</span><span className="text-xs text-muted">{s.level === 'central' ? 'All India' : s.state}</span></span>
                 <span className="money shrink-0 text-right text-sm font-bold text-leaf">{s.amountLabel.split(' (')[0]}</span>
               </Link>
             </li>

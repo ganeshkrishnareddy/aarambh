@@ -2,7 +2,18 @@ import type { Scheme } from './types';
 import { INDIA } from './schemes/india';
 import legacy from './schemes/legacy.json';
 
-export const SCHEMES: Scheme[] = [...(legacy as Scheme[]), ...INDIA];
+import { CENTRAL_NAMES, NAME_ORDER } from './schemeNames';
+
+/** Fill missing scheme-name translations from the central-name table (never overwrites). */
+function withNames(s: Scheme): Scheme {
+  const row = CENTRAL_NAMES[s.id];
+  if (!row) return s;
+  const name = { ...s.name } as Record<string, string>;
+  NAME_ORDER.forEach((l, i) => { if (!name[l]) name[l] = row[i]; });
+  return { ...s, name: name as Scheme['name'] };
+}
+
+export const SCHEMES: Scheme[] = [...(legacy as Scheme[]), ...INDIA].map(withNames);
 
 /** Old URLs that moved (kept so links shared from the old site still work). */
 export const SLUG_REDIRECTS: Record<string, string> = {

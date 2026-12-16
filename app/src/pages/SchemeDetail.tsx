@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { useName } from '../i18n';
 import { Link, useParams } from 'react-router';
 import { BUCKET_LABEL, schemeBySlug } from '../data/schemes';
 import { describeRule } from '../engine/describe';
@@ -9,6 +10,7 @@ import { DOC_LABEL } from '../data/docLabels';
 
 
 export default function SchemeDetail() {
+  const nm = useName();
   const { slug } = useParams();
   const s = schemeBySlug(slug ?? '');
   const { profile, answered } = useProfile();
@@ -25,7 +27,8 @@ export default function SchemeDetail() {
         <span className="chip border border-line text-muted">{s.category}</span>
         <span className="chip border border-line text-muted">{BUCKET_LABEL[s.bucket].title}</span>
       </div>
-      <h1 className="mt-3 text-4xl font-extrabold leading-tight sm:text-5xl">{s.name.en}</h1>
+      <h1 className="mt-3 text-4xl font-extrabold leading-tight sm:text-5xl">{nm(s.name)}</h1>
+      {nm(s.name) !== s.name.en && <p className="mt-1 text-lg font-semibold text-muted">{s.name.en}</p>}
       {s.name.hi && <p className="mt-1 text-lg text-muted">{s.name.hi}{s.name.te ? ` · ${s.name.te}` : ''}</p>}
 
       <div className="mt-6 grid gap-4 sm:grid-cols-[1.3fr_1fr]">

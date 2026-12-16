@@ -4,6 +4,7 @@ import { Link } from 'react-router';
 import { MatchCard } from '../components/MatchCard';
 import { Passbook, PassbookBar } from '../components/Passbook';
 import { QuestionCard } from '../components/QuestionCard';
+import { ShareCard } from '../components/ShareCard';
 import { BUCKET_LABEL, SCHEMES } from '../data/schemes';
 import type { Fact, Profile } from '../data/types';
 import { matchAll, rank } from '../engine/eligibility';
@@ -60,6 +61,7 @@ export default function Check() {
                 <Link to="/passport" className="btn btn-sun">{t('Get my Benefit Passport')}</Link>
                 <button className="btn btn-ghost" onClick={startOver}>{t('Start over')}</button>
               </div>
+              <ShareCard matches={matches} state={profile.state} />
             </div>
           ) : (
             <QuestionCard
@@ -85,14 +87,14 @@ export default function Check() {
       {profile.state && (
         <section className="mt-12" aria-labelledby="list">
           <div className="flex flex-wrap items-end justify-between gap-3">
-            <h2 id="list" className="text-3xl font-bold">Your schemes <span className="text-muted">({live.length})</span></h2>
-            <p className="text-sm text-muted">✓ matched · ? not yet checked · ✕ not met</p>
+            <h2 id="list" className="text-3xl font-bold">{t('Your schemes')} <span className="text-muted">({live.length})</span></h2>
+            <p className="text-sm text-muted">{t('✓ matched · ? not yet checked · ✕ not met')}</p>
           </div>
           {groups.map(({ b, items }) => (
             <div key={b} className="mt-8">
               <h3 className="mb-3 flex items-center gap-2 text-lg font-bold">
                 <span className="h-5 w-1.5 rounded-full bg-saffron" aria-hidden />
-                {BUCKET_LABEL[b].title}
+                {t(BUCKET_LABEL[b].title)}
               </h3>
               <div className="grid gap-4 md:grid-cols-2">
                 {items.map((m) => <MatchCard key={m.scheme.id} m={m} />)}
@@ -117,6 +119,7 @@ export default function Check() {
 }
 
 function Answers({ profile, onEdit }: { profile: Profile; onEdit: (f: Fact) => void }) {
+  const tr = useT();
   const entries = (Object.entries(profile) as [Fact, Profile[Fact]][]).filter(([, v]) => v !== null);
   const show = (f: Fact, v: Profile[Fact]) => {
     const q = questionFor(f);
@@ -126,7 +129,7 @@ function Answers({ profile, onEdit }: { profile: Profile; onEdit: (f: Fact) => v
   };
   return (
     <details className="mt-4 rounded-2xl border border-line bg-white/60 px-5 py-3">
-      <summary className="flex min-h-11 cursor-pointer items-center text-sm font-semibold">Your answers ({entries.length}), tap to change</summary>
+      <summary className="flex min-h-11 cursor-pointer items-center text-sm font-semibold">{tr('Your answers ({n}), tap to change', entries.length)}</summary>
       <ul className="mt-3 divide-y divide-line text-sm">
         {entries.map(([f, v]) => (
           <li key={f} className="flex items-center justify-between gap-3 py-2">

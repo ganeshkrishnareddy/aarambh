@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react';
-import type { Lang } from '../data/types';
+import type { Lang, Localized } from '../data/types';
 import { STRINGS } from './strings';
 
 export const LANGS: { code: Lang; label: string; bcp: string }[] = [
@@ -65,4 +65,10 @@ export function LanguagePicker({ className = '' }: { className?: string }) {
       </select>
     </label>
   );
+}
+
+/** A scheme / document name in the chosen language, English when missing. */
+export function useName() {
+  const lang = useLang();
+  return (l: Localized) => (l as Record<string, string | undefined>)[lang] || l.en;
 }

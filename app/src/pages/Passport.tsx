@@ -1,4 +1,5 @@
 import QRCode from 'qrcode';
+import { useName } from '../i18n';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { DOC_LABEL } from '../data/docLabels';
@@ -45,6 +46,7 @@ function QR({ text, label, size = 88 }: { text: string; label: string; size?: nu
 }
 
 export default function Passport() {
+  const nm = useName();
   const { profile: mine, merge, answered } = useProfile();
   const [params] = useSearchParams();
   const shared = useMemo(() => (params.get('f') ? decode(params.get('f')!) : null), [params]);
@@ -133,7 +135,7 @@ export default function Passport() {
             <ul className="mt-2 space-y-1.5 text-sm">
               {likely.map((m) => {
                 const open = m.checks.filter((c) => c.result === 'unknown').map((c) => describeRule(c.rule));
-                return <li key={m.scheme.id}><strong>{m.scheme.name.en}</strong> ({m.scheme.amountLabel}): check {open.join('; ').toLowerCase()}</li>;
+                return <li key={m.scheme.id}><strong>{nm(m.scheme.name)}</strong> ({m.scheme.amountLabel}): check {open.join('; ').toLowerCase()}</li>;
               })}
             </ul>
           </section>
@@ -149,13 +151,14 @@ export default function Passport() {
 }
 
 function Row({ m, n }: { m: Match; n: number }) {
+  const nm = useName();
   const s = m.scheme;
   const value = s.bucket === 'yearly' ? `${inrRange(m.value.min, m.value.max)} / year` : s.bucket === 'once' ? `${inr(m.value.max)} once` : s.amountLabel;
   return (
     <li className="passport-row flex gap-3 rounded-xl border border-line p-3">
       <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-ink text-xs font-bold text-white print:border print:border-ink print:bg-white print:text-ink">{n}</span>
       <div className="min-w-0 flex-1">
-        <p className="font-bold leading-snug">{s.name.en}</p>
+        <p className="font-bold leading-snug">{nm(s.name)}</p>
         <p className="money text-sm font-semibold text-leaf">{value}</p>
         <p className="mt-1 text-sm"><strong>Apply:</strong> {s.steps[0]}</p>
         <p className="text-xs text-muted">{s.portalName}{s.helpline ? ` · Helpline ${s.helpline}` : ''}</p>
